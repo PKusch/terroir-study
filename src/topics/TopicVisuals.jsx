@@ -1,7 +1,7 @@
 // ─── Tasting, price and health, in pictures ──────────────────────────────────
-import { SatFlow PickOne } from "./SatFlow PickOne.jsx";
+import { SatFlow PickOne AromaLayers } from "./SatFlow PickOne AromaLayers.jsx";
 const BY_TOPIC = {
-  tasting: [SatFlow, PickOne],
+  tasting: [SatFlow, PickOne, AromaLayers],
   price: [],
   health: []
 };
