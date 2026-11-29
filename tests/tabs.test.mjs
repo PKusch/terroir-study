@@ -34,3 +34,9 @@ test("a link can name part of a tab after a slash", async () => {
   assert.equal(subFromHash("#principles"), "");
   assert.equal(tabFromHash("#nowhere/law"), "home");
 });
+
+test("the home page's question count matches the bank", async () => {
+  const { QUIZ_COUNT } = await import("../src/data/quizCount.js");
+  const { QUIZ_QUESTIONS } = await import("../src/data/quiz.js");
+  assert.equal(QUIZ_COUNT, QUIZ_QUESTIONS.length);
+});

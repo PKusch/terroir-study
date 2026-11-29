@@ -1,5 +1,5 @@
 import { COUNTRIES, REGIONS } from "./data/regions.js";
-import { QUIZ_QUESTIONS } from "./data/quiz.js";
+import { QUIZ_COUNT } from "./data/quizCount.js";
 import { GRAPES } from "./data/grapes.js";
 import { PLACES } from "./data/places.js";
 import { SYLLABUS, SPEC_SOURCE, SAT_SOURCE, EXAM_FACTS } from "./data/syllabus.js";
@@ -30,7 +30,7 @@ const STATS = [
   [COUNTRY_CARDS.length, "countries"],
   [Object.keys(REGIONS).length, "regions"],
   [placeCount, "places on the map"],
-  [QUIZ_QUESTIONS.length.toLocaleString("en-GB"), "quiz questions"],
+  [QUIZ_COUNT.toLocaleString("en-GB"), "quiz questions"],
   [Object.keys(GRAPES).length, "grapes"]
 ];
 
