@@ -2,13 +2,14 @@ import { useRef, useState } from "react";
 import { loadProgress, saveProgress } from "./progress.js";
 import { loadTasteResults, saveTasteResults } from "./taste.js";
 import { loadDays, saveDays, mergeDays, loadExamDate, saveExamDate } from "./studyplan.js";
-import { QUIZ_QUESTIONS } from "./data/quiz.js";
 import {
   makeBackup, readBackup, mergeProgress, mergeTaste, describeBackup,
   backupFileName, loadLastBackup, saveLastBackup, lastBackupLabel, MAX_BACKUP_BYTES
 } from "./backup.js";
 
-const KNOWN_IDS = new Set(QUIZ_QUESTIONS.map((q) => q.id));
+// The question ids are needed only when a backup is restored, so the large
+// question bank is fetched then, not on every page load.
+const knownIds = () => import("./data/quiz.js").then((m) => new Set(m.QUIZ_QUESTIONS.map((q) => q.id)));
 
 const quietButton = {
   background: "none", border: "1px solid #3a3530", color: "#B8B0A0",
@@ -40,7 +41,7 @@ export const BackupPanel = ({ onRestored }) => {
       setMessage({ kind: "error", text: "That file could not be read." });
       return;
     }
-    const result = readBackup(text, KNOWN_IDS);
+    const result = readBackup(text, await knownIds());
     if (result.ok) setPending(result);
     else setMessage({ kind: "error", text: result.reason });
   };
