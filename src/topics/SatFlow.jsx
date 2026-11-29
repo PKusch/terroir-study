@@ -20,17 +20,14 @@ export const SatFlow = () => {
       source={{ title: "WSET Level 3 Systematic Approach to Tasting (2022)", url: "https://www.wsetglobal.com/media/11766/wset_l3wines_sat_en_may2022_issue2.pdf" }}>
       <ol style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))", gap: "8px" }}>
         {PARTS.map((p, i) => (
-          <li key={p.id}>
-            <button onClick={() => setOn(p.id)} aria-pressed={on === p.id} style={{
-              width: "100%", textAlign: "left", cursor: "pointer", borderRadius: "8px", padding: "10px 12px",
-              background: on === p.id ? "#2a2418" : "#151310", border: `1px solid ${on === p.id ? gold : "#2a2520"}`, color: ink.text
-            }}>
-              <div style={{ fontSize: "11px", color: ink.label }}>{i + 1} of 4</div>
-              <div style={{ fontSize: "17px", fontWeight: 700, color: on === p.id ? gold : ink.head }}><span aria-hidden="true">{p.icon} </span>{p.name}</div>
-              <ul style={{ margin: "6px 0 0", paddingLeft: "16px", fontSize: "12.5px", lineHeight: 1.5, color: on === p.id ? ink.text : ink.soft }}>
-                {p.items.map((x) => <li key={x}>{x}</li>)}
-              </ul>
+          <li key={p.id} style={{ borderRadius: "8px", padding: "10px 12px", background: on === p.id ? "#2a2418" : "#151310", border: `1px solid ${on === p.id ? gold : "#2a2520"}`, color: ink.text }}>
+            <button onClick={() => setOn(p.id)} aria-pressed={on === p.id} style={{ all: "unset", cursor: "pointer", display: "block", width: "100%" }}>
+              <span style={{ display: "block", fontSize: "11px", color: ink.label }}>{i + 1} of 4</span>
+              <span style={{ display: "block", fontSize: "17px", fontWeight: 700, color: on === p.id ? gold : ink.head }}><span aria-hidden="true">{p.icon} </span>{p.name}</span>
             </button>
+            <ul style={{ margin: "6px 0 0", paddingLeft: "16px", fontSize: "12.5px", lineHeight: 1.5, color: on === p.id ? ink.text : ink.soft }}>
+              {p.items.map((x) => <li key={x}>{x}</li>)}
+            </ul>
           </li>
         ))}
       </ol>
