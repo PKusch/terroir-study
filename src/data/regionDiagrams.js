@@ -1,0 +1,32 @@
+// ─── Region notes → the diagrams that explain them ───────────────────────────
+// Each entry: [button label, tab, part of the tab, diagram title]. The link
+// opens that page and scrolls to the diagram.
+const C = (t) => ["principles", "climate", t];
+const V = (t) => ["principles", "viticulture", t];
+const W = (t) => ["principles", "winemaking", t];
+const SP = (t) => ["styles", "sparkling", t];
+const FO = (t) => ["styles", "fortified", t];
+
+export const REGION_DIAGRAMS = {
+  bordeaux: [["Gravel and clay soils", ...C("Soil: heat and water")], ["A maritime climate", ...C("Maritime or continental?")], ["Noble rot (Sauternes)", ...V("Weather and disease")]],
+  burgundy: [["A continental climate (Dijon)", ...C("Maritime or continental?")]],
+  rhoneSouth: [["The pebbles of Châteauneuf-du-Pape", ...C("Soil: heat and water")], ["Vins Doux Naturels: when the spirit goes in", ...FO("When the spirit goes in")]],
+  languedocRoussillon: [["A Mediterranean climate (Montpellier)", ...C("Maritime or continental?")], ["Vins Doux Naturels: when the spirit goes in", ...FO("When the spirit goes in")]],
+  loire: [["Muscadet sur lie: lees", ...W("Lees: resting on the yeast")]],
+  beaujolais: [["Carbonic maceration", ...W("Carbonic maceration")]],
+  champagne: [["The traditional method, step by step", ...SP("The traditional method, step by step")], ["Sweetness on the label", ...SP("Sweetness on a sparkling label")]],
+  cava: [["The traditional method, step by step", ...SP("The traditional method, step by step")]],
+  franciacorta: [["The traditional method, step by step", ...SP("The traditional method, step by step")]],
+  veneto: [["Prosecco: the tank method", ...SP("Six ways to make bubbles")]],
+  piedmont: [["Asti: one fermentation, stopped early", ...SP("Six ways to make bubbles")]],
+  mosel: [["Steep slopes facing the sun", ...C("Slope and aspect")]],
+  sherry: [["The solera and flor", ...FO("Sherry: the solera and its styles")]],
+  douro: [["Port's ruby and tawny families", ...FO("Port's two families")], ["When the spirit goes in", ...FO("When the spirit goes in")]],
+  madeira: [["Estufagem and canteiro", ...FO("Heat and time: Madeira and Marsala")]],
+  tokaj: [["Noble rot: the weather it needs", ...V("Weather and disease")]],
+  argentina: [["Altitude in Mendoza", ...C("Altitude")], ["Mendoza's day and night", ...C("Day and night: diurnal range")]],
+  chile: [["The cold Humboldt Current", ...C("Oceans and currents")]],
+  southAfrica: [["The cold Benguela Current", ...C("Oceans and currents")]],
+  california: [["The California Current and fog", ...C("Oceans and currents")], ["A Napa grower's year", ...V("The grower's year")]],
+  australia: [["Rutherglen Muscat: when the spirit goes in", ...FO("When the spirit goes in")], ["Wide rows for machines", ...V("Planting density")]]
+};

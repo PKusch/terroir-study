@@ -6,7 +6,7 @@ import { SECTION_VISUALS } from "../src/data/sectionVisuals.js";
 
 // Diagram titles, read from the source so the test needs no React.
 const titles = new Set(["The vine's year"]);
-for (const dir of ["climate", "viticulture", "winemaking", "law"]) {
+for (const dir of ["climate", "viticulture", "winemaking", "law", "topics"]) {
   for (const f of readdirSync(new URL(`../src/${dir}/`, import.meta.url))) {
     if (!f.endsWith(".jsx")) continue;
     for (const m of readFileSync(new URL(`../src/${dir}/${f}`, import.meta.url), "utf8").matchAll(/title="([^"]+)"/g)) titles.add(m[1]);
@@ -21,6 +21,23 @@ test("every summary card on a visual page has an icon, and every link points to 
     for (const [title, v] of Object.entries(map)) {
       assert.ok(v.icon, `${topic}: ${title} has no icon`);
       for (const t of v.see) assert.ok(titles.has(t), `${topic}: '${t}' is not a diagram title`);
+    }
+  }
+});
+
+test("every region-to-diagram link points to a real diagram on the right page", async () => {
+  const { REGION_DIAGRAMS } = await import("../src/data/regionDiagrams.js");
+  const { REGIONS } = await import("../src/data/regions.js");
+  const styleTitles = new Set();
+  for (const f of readdirSync(new URL("../src/styles/", import.meta.url))) {
+    if (!f.endsWith(".jsx")) continue;
+    for (const m of readFileSync(new URL(`../src/styles/${f}`, import.meta.url), "utf8").matchAll(/title="([^"]+)"/g)) styleTitles.add(m[1]);
+  }
+  for (const [region, links] of Object.entries(REGION_DIAGRAMS)) {
+    assert.ok(REGIONS[region], `${region} is not a region`);
+    for (const [label, tab, part, title] of links) {
+      if (tab === "styles") assert.ok(styleTitles.has(title), `${region}: '${title}' is not a Styles diagram`);
+      else assert.ok(titles.has(title) && PRINCIPLES.some((p) => p.id === part), `${region}: '${title}' (${part})`);
     }
   }
 });

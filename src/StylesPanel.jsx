@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { subFromHash } from "./tabs.js";
+import { subFromHash, scrollToFigure } from "./tabs.js";
 import { StylesVisuals } from "./styles/StylesVisuals.jsx";
 import { STYLE_FAMILIES } from "./data/styles.js";
 import { REGIONS } from "./data/regions.js";
@@ -14,13 +14,14 @@ export const StylesPanel = ({ onStudyRegion }) => {
   // The family can come from the address (#styles/sparkling), and the address
   // follows it, so each family can be linked to.
   const fromHash = () => {
-    const sub = subFromHash(typeof window === "undefined" ? "" : window.location.hash);
+    const sub = subFromHash(typeof window === "undefined" ? "" : window.location.hash).split("/")[0];
     return families.some((f) => f.id === sub) ? sub : families[0]?.id;
   };
   const [familyId, setFamily] = useState(fromHash);
   const setFamilyId = (id) => { setFamily(id); window.history.replaceState(null, "", `#styles/${id}`); };
+  useEffect(() => { scrollToFigure(); }, [familyId]);
   useEffect(() => {
-    const follow = () => setFamily(fromHash());
+    const follow = () => { setFamily(fromHash()); setTimeout(scrollToFigure, 50); };
     window.addEventListener("hashchange", follow);
     return () => window.removeEventListener("hashchange", follow);
   }, []);

@@ -20,6 +20,25 @@ export const SECTION_VISUALS = {
     "Pests and diseases": { icon: "🍄", see: ["Weather and disease", "Grafting: the answer to phylloxera"] },
     "Concentrating sugar, and ways of farming": { icon: "🌾", see: ["Weather and disease", "Ways of farming", "Harvest: by hand or by machine"] }
   },
+  tasting: {
+    "How the grid works": { icon: "📋", see: ["A tasting note in four parts", "One word, and only one", "Where the aromas come from"] },
+    "Appearance and nose": { icon: "👃", see: ["A tasting note in four parts"] },
+    "Palate": { icon: "👅", see: ["A tasting note in four parts", "One word, and only one"] },
+    "Conclusions": { icon: "⚖️", see: ["Readiness for drinking"] }
+  },
+  price: {
+    "In the vineyard": { icon: "🍇", see: ["What builds a wine's price"] },
+    "In the winery": { icon: "🛢️", see: ["What builds a wine's price"] },
+    "After the winery": { icon: "🚚", see: ["What builds a wine's price"] }
+  },
+  health: {
+    "Units": { icon: "🍷", see: ["What 14 units a week looks like"] },
+    "Guidelines differ by country": { icon: "🌍", see: ["Guidelines and harms at a glance"] },
+    "Long-term health harms": { icon: "🫀", see: ["Guidelines and harms at a glance"] },
+    "Short-term risks": { icon: "⚠️", see: ["Guidelines and harms at a glance"] },
+    "Social harms": { icon: "👥", see: ["Guidelines and harms at a glance"] },
+    "Pregnancy, and serving responsibly": { icon: "🤰", see: [] }
+  },
   law: {
     "The EU's two levels": { icon: "🏛️", see: ["The EU quality pyramid", "What a label promises: the percentage rules"] },
     "The 85% rules in the EU": { icon: "🍾", see: ["What a label promises: the percentage rules", "Naming the grapes: build a blend"] },
