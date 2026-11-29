@@ -1,8 +1,9 @@
 // ─── Tasting, price and health, in pictures ──────────────────────────────────
 import { SatFlow PickOne AromaLayers Readiness } from "./SatFlow PickOne AromaLayers Readiness.jsx";
+import { PriceDial } from "./PriceDial.jsx";
 const BY_TOPIC = {
   tasting: [SatFlow, PickOne, AromaLayers, Readiness],
-  price: [],
+  price: [PriceDial],
   health: []
 };
 export const TopicVisuals = ({ topic }) => {
