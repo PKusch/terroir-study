@@ -1,7 +1,7 @@
 // ─── Tasting, price and health, in pictures ──────────────────────────────────
-import { SatFlow } from "./SatFlow.jsx";
+import { SatFlow PickOne } from "./SatFlow PickOne.jsx";
 const BY_TOPIC = {
-  tasting: [SatFlow],
+  tasting: [SatFlow, PickOne],
   price: [],
   health: []
 };
