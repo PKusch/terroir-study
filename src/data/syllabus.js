@@ -31,7 +31,7 @@ export const SYLLABUS = [
     title: "The still wines of the world",
     covers: "The principal regions of France, Germany, Austria, Hungary (Tokaj), Greece, Italy, Spain, Portugal, the USA, Canada, Chile, Argentina, South Africa, Australia and New Zealand, and the grapes, natural and human factors, law and commerce behind their style, quality and price.",
     marks: "28 of the 50 multiple-choice marks, and 70 of the 100 written marks",
-    links: [["Explore", "explore"], ["Quiz", "quiz"], ["Map drill", "drill"], ["Written", "written"], ["Principles › Wine law", "principles", "law"], ["Principles › Price", "principles", "price"]],
+    links: [["Explore", "explore"], ["Quiz", "quiz"], ["Map drill", "drill"], ["Written", "written"], ["Principles › Wine law", "principles", "law"], ["Quiz › Law", "quiz", "Law"], ["Principles › Price", "principles", "price"]],
     status: "covered"
   },
   {

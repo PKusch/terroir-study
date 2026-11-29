@@ -18798,5 +18798,565 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     explanation: "Grapes freeze on the vine and are pressed while frozen, so much of the water stays behind as ice (WSET Level 2)."
+  },
+  {
+    id: "lw-01",
+    type: "connection",
+    topic: "law",
+    question: "What share of the grapes must come from the named area for an EU PDO wine?",
+    options: [
+      "All of them",
+      "At least 85%",
+      "At least 75%",
+      "At least 51%"
+    ],
+    answer: 0,
+    explanation: "A PDO's grapes all come from the named area; a PGI needs at least 85% (EU Regulation 1308/2013, Article 93)."
+  },
+  {
+    id: "lw-02",
+    type: "connection",
+    topic: "law",
+    question: "What share of the grapes must come from the named area for an EU PGI wine?",
+    options: [
+      "All of them",
+      "At least 85%",
+      "At least 75%",
+      "At least 95%"
+    ],
+    answer: 1,
+    explanation: "A PGI needs at least 85% of its grapes from the named area, and allows crosses with other vine species (Regulation 1308/2013, Article 93)."
+  },
+  {
+    id: "lw-03",
+    type: "connection",
+    topic: "law",
+    question: "An EU wine shows a vintage on its label. What share must come from that year?",
+    options: [
+      "At least 75%",
+      "At least 85%",
+      "At least 95%",
+      "All of it"
+    ],
+    answer: 1,
+    explanation: "At least 85% of the grapes must be from the year shown (Regulation 2019/33, Article 49)."
+  },
+  {
+    id: "lw-04",
+    type: "connection",
+    topic: "law",
+    question: "An EU label names one grape variety. What share must be that grape?",
+    options: [
+      "At least 51%",
+      "At least 75%",
+      "At least 85%",
+      "All of it"
+    ],
+    answer: 2,
+    explanation: "One variety named means at least 85% of that variety (Regulation 2019/33, Article 50)."
+  },
+  {
+    id: "lw-05",
+    type: "connection",
+    topic: "law",
+    question: "An EU label names two grape varieties. What is the rule?",
+    options: [
+      "Together 100%, most first",
+      "Each must be at least 50%",
+      "Together at least 85%",
+      "The first must be 75%"
+    ],
+    answer: 0,
+    explanation: "Two or more varieties named must make up 100% of the wine, listed in order of quantity (Regulation 2019/33, Article 50)."
+  },
+  {
+    id: "lw-06",
+    type: "scenario",
+    topic: "law",
+    question: "An EU wine is 80% Merlot and 20% Cabernet Franc. What may its label say about grapes?",
+    options: [
+      "Merlot, as the main grape",
+      "Merlot–Cabernet Franc",
+      "Cabernet Franc–Merlot",
+      "Merlot (80% of the blend)"
+    ],
+    answer: 1,
+    explanation: "Merlot is under 85%, so it cannot stand alone; naming both is allowed because together they make 100%, most first."
+  },
+  {
+    id: "lw-07",
+    type: "connection",
+    topic: "law",
+    question: "An EU PDO label names a smaller place inside its area. What is the EU minimum from that place?",
+    options: [
+      "At least 51%",
+      "At least 75%",
+      "At least 85%",
+      "At least 95%"
+    ],
+    answer: 2,
+    explanation: "EU law sets at least 85% from the smaller place named (Regulation 2019/33, Article 55). A country's own rules may ask for more."
+  },
+  {
+    id: "lw-08",
+    type: "connection",
+    topic: "law",
+    question: "Pauillac lies within the Haut-Médoc district. What share of a Pauillac's grapes must come from the Pauillac appellation area?",
+    options: [
+      "At least 75%",
+      "At least 85%",
+      "At least 95%",
+      "All of them"
+    ],
+    answer: 3,
+    explanation: "Pauillac is a PDO in its own right, so all its grapes must come from its own appellation area. The 85% rule is for a smaller place named inside one PDO."
+  },
+  {
+    id: "lw-09",
+    type: "connection",
+    topic: "law",
+    question: "Which French term is the EU's PGI level?",
+    options: [
+      "AOP (Appellation Protégée)",
+      "IGP (Vin de Pays)",
+      "Vin de France (no GI)",
+      "VDQS (now abolished)"
+    ],
+    answer: 1,
+    explanation: "IGP, formerly Vin de Pays, is France's PGI; AOP/AOC is the PDO level and Vin de France has no geographical indication."
+  },
+  {
+    id: "lw-10",
+    type: "connection",
+    topic: "law",
+    question: "Which Italian terms sit at the EU's PDO level?",
+    options: [
+      "IGT only",
+      "DOC and IGT",
+      "DOCG and DOC",
+      "Vino and IGT"
+    ],
+    answer: 2,
+    explanation: "DOCG and DOC are Italy's PDO terms; IGT is its PGI, and Italy may keep using these words on labels (Federdoc)."
+  },
+  {
+    id: "lw-11",
+    type: "connection",
+    topic: "law",
+    question: "What is Spain's term for its PGI level?",
+    options: [
+      "DOCa (Calificada)",
+      "Vino de Pago (estate)",
+      "DO (Denominación)",
+      "Vino de la Tierra"
+    ],
+    answer: 3,
+    explanation: "Vino de la Tierra is Spain's PGI. DOCa, DO and Vino de Pago are all PDO categories."
+  },
+  {
+    id: "lw-12",
+    type: "connection",
+    topic: "law",
+    question: "In Germany, which term is the PGI level?",
+    options: [
+      "Landwein",
+      "Prädikatswein",
+      "Qualitätswein",
+      "Deutscher Wein"
+    ],
+    answer: 0,
+    explanation: "Landwein is Germany's PGI; Qualitätswein and Prädikatswein are PDO, and Deutscher Wein has no geographical indication (Wines of Germany)."
+  },
+  {
+    id: "lw-13",
+    type: "connection",
+    topic: "law",
+    question: "Which Austrian term is NOT a PDO category?",
+    options: [
+      "DAC",
+      "Landwein",
+      "Qualitätswein",
+      "Prädikatswein"
+    ],
+    answer: 1,
+    explanation: "Landwein is Austria's PGI. DAC, Qualitätswein and Prädikatswein are all PDO."
+  },
+  {
+    id: "lw-14",
+    type: "connection",
+    topic: "law",
+    question: "What is Portugal's PGI term?",
+    options: [
+      "DOC (Denominação)",
+      "Vinho (no GI)",
+      "Vinho Regional",
+      "Garrafeira (aged)"
+    ],
+    answer: 2,
+    explanation: "Vinho Regional is Portugal's PGI, needing at least 85% of its grapes from the region; DOC is the PDO (Wines of Portugal)."
+  },
+  {
+    id: "lw-15",
+    type: "connection",
+    topic: "law",
+    question: "Which French level replaced Vin de Table?",
+    options: [
+      "IGP (Vin de Pays)",
+      "AOP (Appellation)",
+      "VDQS (Délimité)",
+      "Vin de France"
+    ],
+    answer: 3,
+    explanation: "Vin de France replaced Vin de Table as the level without a geographical indication; VDQS ended in 2011."
+  },
+  {
+    id: "lw-16",
+    type: "connection",
+    topic: "law",
+    question: "Since 2021, what may an EU PDO's rules allow that they could not before?",
+    options: [
+      "Crosses with other vine species",
+      "Grapes from outside the named area",
+      "Adding water to the must",
+      "Blending red and white for rosé"
+    ],
+    answer: 0,
+    explanation: "Regulation 2021/2117 lets PDO rules accept crosses between Vitis vinifera and other species of the genus Vitis."
+  },
+  {
+    id: "lw-17",
+    type: "connection",
+    topic: "law",
+    question: "A US label names one grape variety. What is the usual minimum of that grape?",
+    options: [
+      "51%",
+      "75%",
+      "85%",
+      "95%"
+    ],
+    answer: 1,
+    explanation: "At least 75% of the named variety (27 CFR 4.23); labrusca grapes such as Concord need only 51%."
+  },
+  {
+    id: "lw-18",
+    type: "connection",
+    topic: "law",
+    question: "A US label names an AVA. What share of the grapes must come from it?",
+    options: [
+      "At least 75%",
+      "At least 85%",
+      "At least 95%",
+      "All of them"
+    ],
+    answer: 1,
+    explanation: "At least 85% from the American Viticultural Area named (27 CFR 4.25)."
+  },
+  {
+    id: "lw-19",
+    type: "connection",
+    topic: "law",
+    question: "Under US federal rules, a wine names a state or a county. What share must come from it?",
+    options: [
+      "At least 75%",
+      "At least 85%",
+      "At least 95%",
+      "All of it"
+    ],
+    answer: 0,
+    explanation: "Federal rules ask for at least 75% from a state or county named (27 CFR 4.25); some states set stricter rules of their own."
+  },
+  {
+    id: "lw-20",
+    type: "scenario",
+    topic: "law",
+    question: "A US wine shows both an AVA and a vintage. What share must come from that year?",
+    options: [
+      "At least 75%",
+      "At least 85%",
+      "At least 95%",
+      "All of it"
+    ],
+    answer: 2,
+    explanation: "With an AVA, a vintage needs at least 95% from that year; with a state, county or country, 85% (27 CFR 4.27)."
+  },
+  {
+    id: "lw-21",
+    type: "scenario",
+    topic: "law",
+    question: "A US wine is 76% Merlot and 24% Cabernet. May it be labelled 'Merlot'?",
+    options: [
+      "No: it needs 85% of Merlot",
+      "Yes: it passes the 75% rule",
+      "No: both grapes must be named",
+      "Only if it names a 95% AVA"
+    ],
+    answer: 1,
+    explanation: "The US minimum for one named variety is 75%, so 76% Merlot may be called Merlot. In the EU or Australia it would need 85%."
+  },
+  {
+    id: "lw-22",
+    type: "connection",
+    topic: "law",
+    question: "A US label names two grape varieties. What does it need?",
+    options: [
+      "Each grape at 50% or more",
+      "The larger grape at 85% or more",
+      "All grapes named, with shares",
+      "Only the larger grape is listed"
+    ],
+    answer: 2,
+    explanation: "All the grapes must be the named varieties, and each one's percentage must be shown (27 CFR 4.23)."
+  },
+  {
+    id: "lw-23",
+    type: "connection",
+    topic: "law",
+    question: "How does a US AVA differ from a European PDO?",
+    options: [
+      "It sets stricter limits on yields",
+      "It allows only one grape variety",
+      "It must include an oak-ageing rule",
+      "A place only, with no grape rules"
+    ],
+    answer: 3,
+    explanation: "An AVA defines a place only; unlike a PDO, it sets no rules on grape varieties or yields."
+  },
+  {
+    id: "lw-24",
+    type: "connection",
+    topic: "law",
+    question: "Which AVA sits inside the Napa Valley AVA?",
+    options: [
+      "Oakville",
+      "Sonoma Coast",
+      "Willamette Valley",
+      "Paso Robles"
+    ],
+    answer: 0,
+    explanation: "Oakville is a sub-appellation within the Napa Valley AVA (approved 1993)."
+  },
+  {
+    id: "lw-25",
+    type: "connection",
+    topic: "law",
+    question: "An Australian label names one variety. What is the minimum?",
+    options: [
+      "75%",
+      "80%",
+      "85%",
+      "95%"
+    ],
+    answer: 2,
+    explanation: "Australia's minimum for a named variety, vintage or region is 85% (Wine Australia)."
+  },
+  {
+    id: "lw-26",
+    type: "scenario",
+    topic: "law",
+    question: "An Australian blend is 70% Semillon, 20% Chardonnay, 10% Sauvignon Blanc. Which label is NOT allowed?",
+    options: [
+      "Semillon Chardonnay",
+      "Semillon Sauvignon Blanc",
+      "Semillon Chardonnay Sauvignon Blanc",
+      "Any of these is allowed"
+    ],
+    answer: 1,
+    explanation: "Named varieties go in order and none larger may be skipped: naming Sauvignon Blanc while leaving out the larger Chardonnay is not allowed (Wine Australia's own example)."
+  },
+  {
+    id: "lw-27",
+    type: "connection",
+    topic: "law",
+    question: "What order do Australia's geographical indications run in?",
+    options: [
+      "State, then district, then ward",
+      "Zone, region, sub-region",
+      "Region, district, then ward",
+      "AVA, then county, then state"
+    ],
+    answer: 1,
+    explanation: "Zone, region, sub-region: for example Barossa zone, Eden Valley region, High Eden sub-region (Wine Australia)."
+  },
+  {
+    id: "lw-28",
+    type: "connection",
+    topic: "law",
+    question: "In South Africa, what does 'W.O.' with an area name promise?",
+    options: [
+      "At least 75% from the area",
+      "At least 85% from the area",
+      "All the grapes from the area",
+      "Only that it was bottled there"
+    ],
+    answer: 2,
+    explanation: "Wine of Origin with an area name means all the grapes come from that area; vintage and variety need 85% (SAWIS)."
+  },
+  {
+    id: "lw-29",
+    type: "connection",
+    topic: "law",
+    question: "Which order runs from largest to smallest in South Africa's Wine of Origin scheme?",
+    options: [
+      "Ward, district, region",
+      "Region, district, ward",
+      "District, region, ward",
+      "Zone, region, sub-region"
+    ],
+    answer: 1,
+    explanation: "Region, district, ward, with single vineyards and estates below; for example Coastal Region, Paarl, Voor-Paardeberg (SAWIS)."
+  },
+  {
+    id: "lw-30",
+    type: "connection",
+    topic: "law",
+    question: "Which of these is compulsory on an EU still-wine label?",
+    options: [
+      "The vintage",
+      "The grape variety",
+      "The sweetness term",
+      "The actual alcohol"
+    ],
+    answer: 3,
+    explanation: "The actual alcohol strength is compulsory; vintage, variety and (for still wine) sweetness are optional (Regulation 1308/2013, Articles 119 and 120)."
+  },
+  {
+    id: "lw-31",
+    type: "connection",
+    topic: "law",
+    question: "Which of these is optional on an EU still-wine label?",
+    options: [
+      "The vintage",
+      "The bottler",
+      "The provenance",
+      "The PDO name"
+    ],
+    answer: 0,
+    explanation: "The vintage is optional, though if shown it must meet the 85% rule; bottler, provenance and the PDO or PGI name are compulsory."
+  },
+  {
+    id: "lw-32",
+    type: "connection",
+    topic: "law",
+    question: "Since December 2023, what must every new EU wine label provide?",
+    options: [
+      "The grape varieties used",
+      "Ingredients, nutrition",
+      "The vineyard's own name",
+      "The exact harvest date"
+    ],
+    answer: 1,
+    explanation: "Since 8 December 2023 the ingredients and a nutrition declaration are compulsory (Regulation 2021/2117)."
+  },
+  {
+    id: "lw-33",
+    type: "connection",
+    topic: "law",
+    question: "Which must stay on the bottle even when ingredients are on an e-label?",
+    options: [
+      "The full ingredient list",
+      "The full nutrition table",
+      "Allergens (sulphites)",
+      "The producer's website link"
+    ],
+    answer: 2,
+    explanation: "Allergens must be on the physical label; the ingredient list and nutrition table may go online, but the energy value stays on the label."
+  },
+  {
+    id: "lw-34",
+    type: "connection",
+    topic: "law",
+    question: "For an imported wine sold in the EU, who must the label also name?",
+    options: [
+      "The grape grower",
+      "The winemaker",
+      "The cork supplier",
+      "The importer"
+    ],
+    answer: 3,
+    explanation: "For imports the importer is a compulsory item, alongside the bottler (Regulation 1308/2013, Article 119)."
+  },
+  {
+    id: "lw-35",
+    type: "connection",
+    topic: "law",
+    question: "When is a sweetness term compulsory on an EU label?",
+    options: [
+      "For sparkling wine",
+      "For every wine",
+      "Only for sweet wine",
+      "Never"
+    ],
+    answer: 0,
+    explanation: "The sugar content term is compulsory for sparkling wines; for still wine it is optional (Regulation 1308/2013, Articles 119 and 120)."
+  },
+  {
+    id: "lw-36",
+    type: "connection",
+    topic: "law",
+    question: "When did France set up the body that became the INAO?",
+    options: [
+      "1855",
+      "1935",
+      "1963",
+      "2009"
+    ],
+    answer: 1,
+    explanation: "A decree of 30 July 1935 set it up; the first AOCs followed in 1936. 1855 was the Bordeaux classification, not a law of origin."
+  },
+  {
+    id: "lw-37",
+    type: "connection",
+    topic: "law",
+    question: "When did the EU bring PDO and PGI to wine?",
+    options: [
+      "1963",
+      "1992",
+      "2009",
+      "2021"
+    ],
+    answer: 2,
+    explanation: "Regulation 479/2008 brought PDO and PGI to wine from 1 August 2009."
+  },
+  {
+    id: "lw-38",
+    type: "connection",
+    topic: "law",
+    question: "Which became Spain's first DOCa, in 1991?",
+    options: [
+      "Priorat",
+      "Rioja",
+      "Ribera del Duero",
+      "Jerez"
+    ],
+    answer: 1,
+    explanation: "Rioja became Spain's first DOCa in 1991."
+  },
+  {
+    id: "lw-39",
+    type: "connection",
+    topic: "law",
+    question: "Wine without a geographical indication in the EU shows a vintage. What else is needed?",
+    options: [
+      "Nothing: it is always allowed",
+      "It must be 100% one grape",
+      "It must be certified",
+      "It must name a region"
+    ],
+    answer: 2,
+    explanation: "The member state must run a certification system that checks the vintage claim, and the 85% rule still applies (Regulation 1308/2013, Article 120)."
+  },
+  {
+    id: "lw-40",
+    type: "connection",
+    topic: "law",
+    question: "What does a European rosé made by blending red and white wine face?",
+    options: [
+      "It is allowed everywhere in Europe",
+      "It must be labelled 'blush' wine",
+      "It must be aged in oak first",
+      "Banned in many parts of Europe"
+    ],
+    answer: 3,
+    explanation: "WSET notes that blending red and white to make rosé is not permitted in many parts of Europe."
   }
 ];
