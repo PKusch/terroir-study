@@ -41,3 +41,20 @@ test("every region-to-diagram link points to a real diagram on the right page", 
     }
   }
 });
+
+test("every diagram has a title, the idea in a sentence, and a line to remember", () => {
+  const dirs = ["climate", "viticulture", "winemaking", "law", "styles", "topics"];
+  let n = 0;
+  for (const dir of dirs) {
+    for (const f of readdirSync(new URL(`../src/${dir}/`, import.meta.url))) {
+      if (!f.endsWith(".jsx")) continue;
+      const s = readFileSync(new URL(`../src/${dir}/${f}`, import.meta.url), "utf8");
+      // A diagram is a <Figure> (or the shared month chart, which passes the same props).
+      for (const m of s.matchAll(/<(Figure|YearChart)\b([\s\S]*?)>/g)) {
+        n++;
+        for (const prop of ["title=", "idea=", "remember="]) assert.ok(m[2].includes(prop), `${dir}/${f}: a diagram has no ${prop.slice(0, -1)}`);
+      }
+    }
+  }
+  assert.ok(n >= 55, `only ${n} diagrams found`);
+});
