@@ -21,7 +21,7 @@ export const PRINCIPLES = [
         title: "How the grid works",
         points: [
           "Four parts: appearance, nose, palate and conclusions.",
-          "Where the grid gives a scale, choose one word and only one: a range such as 'medium(+) to high' earns nothing.",
+          "Where the grid gives a scale, choose one word and only one: a range such as 'medium(+) to high' does not answer it.",
           "Some lines have five steps (for example acidity, tannin, body and finish, from low or light to high, full or long, with medium(-) and medium(+) between); alcohol and colour intensity have only three.",
           "Aromas and flavours are listed as primary (from the grape), secondary (from winemaking, such as oak or malolactic conversion) and tertiary (from ageing)."
         ]

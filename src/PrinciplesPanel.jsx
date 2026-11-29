@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { subFromHash } from "./tabs.js";
+import { subFromHash, scrollToFigure } from "./tabs.js";
 import { PRINCIPLES } from "./data/principles.js";
 import { UnitsCalculator } from "./UnitsCalculator.jsx";
 import { ClimateVisuals } from "./climate/ClimateVisuals.jsx";
@@ -7,6 +7,7 @@ import { WinemakingVisuals } from "./winemaking/WinemakingVisuals.jsx";
 import { ViticultureVisuals } from "./viticulture/ViticultureVisuals.jsx";
 import { SectionCards } from "./SectionCards.jsx";
 import { LawVisuals } from "./law/LawVisuals.jsx";
+import { TopicVisuals } from "./topics/TopicVisuals.jsx";
 import { SECTION_VISUALS } from "./data/sectionVisuals.js";
 
 // ─── Principles ──────────────────────────────────────────────────────────────
@@ -28,7 +29,7 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
   // The topic can come from the address (#principles/law), and the address
   // follows the topic, so any topic can be bookmarked or linked to.
   const fromHash = () => {
-    const sub = subFromHash(typeof window === "undefined" ? "" : window.location.hash);
+    const sub = subFromHash(typeof window === "undefined" ? "" : window.location.hash).split("/")[0];
     return PRINCIPLES.some((p) => p.id === sub) ? sub : PRINCIPLES[0].id;
   };
   const [id, setTopic] = useState(fromHash);
@@ -36,8 +37,10 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
     setTopic(next);
     window.history.replaceState(null, "", `#principles/${next}`);
   };
+  // A link can also name a diagram (#principles/climate/fig-altitude): scroll to it.
+  useEffect(() => { scrollToFigure(); }, [id]);
   useEffect(() => {
-    const follow = () => setTopic(fromHash());
+    const follow = () => { setTopic(fromHash()); setTimeout(scrollToFigure, 50); };
     window.addEventListener("hashchange", follow);
     return () => window.removeEventListener("hashchange", follow);
   }, []);
@@ -52,10 +55,11 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
         <button onClick={() => { window.location.hash = "styles/food"; }} style={pill(false)} title="Food and wine pairing is in the Styles tab">Food →</button>
       </div>
       <p style={{ color: "#B8B0A0", fontSize: "14px", lineHeight: 1.6, margin: "0 0 14px" }}>{topic.intro}</p>
+      <TopicVisuals topic={topic.id} />
       {topic.tool === "units" && <UnitsCalculator />}
       {topic.tool === "viticulture" && <ViticultureVisuals onQuiz={onQuizTopic ? () => onQuizTopic("Vineyard") : null} />}
       {topic.tool === "climate" && <ClimateVisuals onQuiz={onQuizTopic ? () => onQuizTopic("Vineyard") : null} />}
-      {topic.tool === "law" && <LawVisuals />}
+      {topic.tool === "law" && <LawVisuals onQuiz={onQuizTopic ? () => onQuizTopic("Law") : null} />}
       {topic.tool === "winemaking" && <WinemakingVisuals onQuiz={onQuizTopic ? () => onQuizTopic("Winery") : null} />}
 
       {SECTION_VISUALS[topic.id] ? <SectionCards topic={topic} /> : (
