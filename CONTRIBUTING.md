@@ -22,6 +22,26 @@ the region or question and what it should say, with a source if you have one.
   words count as one smell in the look-alike grape drill, and `src/fullwritten.js` for the
   service and food parts of the full written question. A new point in any of
   them needs a source, like a region fact.
+- The diagrams live in one folder per page: `src/climate/`, `src/viticulture/`,
+  `src/winemaking/`, `src/law/`, `src/styles/` and `src/topics/` (tasting,
+  price and health). Each is a `Figure` card from `src/Figure.jsx`, and the
+  numbers behind them sit in that folder's `data.js` or `logic.js`.
+
+## Adding a diagram
+
+1. Wrap it in `<Figure title idea remember source>` from `src/Figure.jsx`: the
+   idea in a sentence, the picture, then one line to remember for the exam.
+   A test fails if any of the three is missing.
+2. Give every number a source the reader can open, in `source`. Where a
+   drawing shows a direction rather than a measurement, say so on the card.
+3. Ask a second reviewer to check it against those sources before it ships,
+   as with new questions.
+4. Add it to its page's list (for example `ClimateVisuals.jsx`), and to the
+   page's summary cards in `src/data/sectionVisuals.js` if a section should
+   link to it. If a region's notes explain the same idea, link it from
+   `src/data/regionDiagrams.js`. Tests check that every link names a real
+   diagram.
+5. Check it at phone width: nothing may stick out past the screen.
 
 ## Adding a question
 
