@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, lazy, Suspense } from "react";
 import { tabFromHash, tabTitle } from "./tabs.js";
 import { REGIONS, COUNTRIES } from "./data/regions.js";
 import { MAPS } from "./maps.jsx";
@@ -8,20 +8,21 @@ import { PLACES } from "./data/places.js";
 import { countryOf } from "./data/projections.js";
 import { ExplorePanel } from "./ExplorePanel.jsx";
 import { ConnectionChain } from "./ConnectionChain.jsx";
-import { QuizMode } from "./QuizMode.jsx";
-import { TastePanel } from "./TastePanel.jsx";
-import { MockExam } from "./MockExam.jsx";
-import { MapDrill } from "./MapDrill.jsx";
-import { StylesPanel } from "./StylesPanel.jsx";
-import { WrittenPractice } from "./WrittenPractice.jsx";
+// Tabs that are not the first screen load only when opened, so a phone
+// downloads the home page first instead of every quiz question and diagram.
+const QuizMode = lazy(() => import("./QuizMode.jsx").then((m) => ({ default: m.QuizMode })));
+const TastePanel = lazy(() => import("./TastePanel.jsx").then((m) => ({ default: m.TastePanel })));
+const MockExam = lazy(() => import("./MockExam.jsx").then((m) => ({ default: m.MockExam })));
+const MapDrill = lazy(() => import("./MapDrill.jsx").then((m) => ({ default: m.MapDrill })));
+const StylesPanel = lazy(() => import("./StylesPanel.jsx").then((m) => ({ default: m.StylesPanel })));
+const WrittenPractice = lazy(() => import("./WrittenPractice.jsx").then((m) => ({ default: m.WrittenPractice })));
+const PrinciplesPanel = lazy(() => import("./PrinciplesPanel.jsx").then((m) => ({ default: m.PrinciplesPanel })));
 import { RegionChips } from "./RegionChips.jsx";
 import { BackupPanel } from "./BackupPanel.jsx";
 import { WeakSpots } from "./WeakSpots.jsx";
 import { HomePage } from "./HomePage.jsx";
-import { PrinciplesPanel } from "./PrinciplesPanel.jsx";
 import { buildHeat, bandFor } from "./heat.js";
 import { loadProgress } from "./progress.js";
-import { QUIZ_QUESTIONS } from "./data/quiz.js";
 
 // ─── Main App ────────────────────────────────────────────────────────────────
 export default function WsetStudyApp() {
@@ -77,7 +78,16 @@ export default function WsetStudyApp() {
 
   // Read fresh from the quiz record each time the Explore map is drawn.
   const showHeat = heatOn && mode === "explore";
-  const heat = showHeat ? buildHeat(QUIZ_QUESTIONS, loadProgress(), Object.keys(REGIONS)) : null;
+  // The question bank is large, so it is fetched only when the weak-spot map is on.
+  const [bank, setBank] = useState(null);
+  useEffect(() => {
+    if (showHeat && !bank) import("./data/quiz.js").then((m) => setBank(m.QUIZ_QUESTIONS));
+  }, [showHeat, bank]);
+  const heat = showHeat && bank ? buildHeat(bank, loadProgress(), Object.keys(REGIONS)) : null;
+  // The mock exam stays mounted once opened, so a paper in progress survives
+  // a trip to another tab; it is not loaded until first opened.
+  const [examSeen, setExamSeen] = useState(mode === "exam");
+  useEffect(() => { if (mode === "exam") setExamSeen(true); }, [mode]);
   const quizRegion = (key) => { setQuizStart(key); setMode("quiz"); };
   const quizTopic = (f) => { setQuizFilter(f); setMode("quiz"); };
   // Open a tab, or a part of one: a Principles topic, or a quiz filter.
@@ -230,8 +240,8 @@ export default function WsetStudyApp() {
       }}>
         {mode === "explore" && (
           <WeakSpots on={heatOn} onToggle={() => setHeatOn((h) => !h)} counts={heat?.counts ?? {}}
-            regionName={showHeat ? REGIONS[activeRegion]?.name : null}
-            regionBand={showHeat ? bandFor(heat.totals[activeRegion]) : null}
+            regionName={heat ? REGIONS[activeRegion]?.name : null}
+            regionBand={heat ? bandFor(heat.totals[activeRegion]) : null}
             onQuizRegion={() => quizRegion(activeRegion)} />
         )}
 
@@ -301,15 +311,18 @@ export default function WsetStudyApp() {
 
         {/* Content Panel */}
         <div key={restored} style={{ padding: "16px 20px 40px" }}>
+          <Suspense fallback={<p style={{ color: "#8B7355", fontSize: "13px" }}>Loading…</p>}>
           {mode === "home" && <HomePage onCountry={(c) => { setCountry(c); setActiveRegion(COUNTRIES[c][0]); setZoomed(false); setMode("explore"); }} onRegion={studyRegion} onMode={openTab} />}
           {mode === "principles" && <PrinciplesPanel onMode={setMode} onQuizTopic={quizTopic} />}
           {mode === "explore" && <ExplorePanel region={activeRegion} />}
           {mode === "connect" && <ConnectionChain region={activeRegion} />}
           {mode === "taste" && <TastePanel region={activeRegion} />}
           {/* Always mounted, so a paper in progress and its clock survive a trip to another tab */}
-          <div style={{ display: mode === "exam" ? "block" : "none" }}>
-            <MockExam active={mode === "exam"} />
-          </div>
+          {examSeen && (
+            <div style={{ display: mode === "exam" ? "block" : "none" }}>
+              <MockExam active={mode === "exam"} />
+            </div>
+          )}
           {mode === "drill" && <MapDrill onStudyRegion={studyRegion} />}
           {mode === "styles" && <StylesPanel onStudyRegion={studyRegion} />}
           {mode === "written" && <WrittenPractice onStudyRegion={studyRegion} />}
@@ -324,6 +337,7 @@ export default function WsetStudyApp() {
               key={quizStart ?? quizFilter ?? "all"}
             />
           )}
+          </Suspense>
         </div>
       </main>
       <BackupPanel onRestored={() => setRestored((n) => n + 1)} />

@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## November 2026
 
+### 29 November
+- **Faster first load:** the app now downloads 227 KB (compressed) before the home page appears, down from 480 KB. The quiz, diagrams, mock exam and other tabs load when you first open them.
+
 ### 28 November
 - **Styles is now visual:** ten diagrams above the comparison cards. *Sparkling*: six methods compared step by step (bottle or tank at each step, so traditional and transfer can be told apart), a step-through of the traditional method with the bottle drawn at each stage, and the EU sweetness terms on one scale. *Fortified*: when the spirit goes in, Port's ruby and tawny families, the Sherry solera with flor and each style, and Madeira's heating and Marsala's years in wood. *Service*: serving temperatures on a thermometer and the glasses drawn. *Food*: one grid of what each part of a dish does to a wine. A second reviewer checked them; six lines were tightened. Each family now has its own address (for example `#styles/sparkling`), and the home page links open the right one.
 - **Links straight to a topic:** each Principles topic now has its own address (for example [#principles/law](https://pkusch.github.io/terroir-study/#principles/law)), and the home page's syllabus links open the right topic or quiz filter instead of the first one.
