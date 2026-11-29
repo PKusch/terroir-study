@@ -7,6 +7,9 @@ is summed up in the README's roadmap.
 ## November 2026
 
 ### 29 November
+- **Law quiz:** a new topic with 40 wine law questions (PDO and PGI, the 85% rules, the US, Australian and South African rules, labels and e-labels), checked by a second reviewer, with a button at the end of the Wine law page.
+- **Tasting, Price and Health diagrams:** a tasting note in four parts, choosing one step on a scale, where aromas come from, and readiness for drinking; a price builder; what 14 units a week looks like, and guidelines and harms at a glance. Every Principles topic now has diagrams.
+- **Region notes link to the diagrams:** Bordeaux to its soils, the Mosel to slope and aspect, Champagne to the traditional method, Jerez to the solera, Mendoza to altitude and 17 more. A link can now open a single diagram, such as `#principles/climate/fig-altitude`.
 - **Faster first load:** the app now downloads 227 KB (compressed) before the home page appears, down from 480 KB. The quiz, diagrams, mock exam and other tabs load when you first open them.
 
 ### 28 November
