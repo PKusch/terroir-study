@@ -1,4 +1,4 @@
-import { Figure, gold, ink, WARM, COLD } from "../Figure.jsx";
+import { Figure, ink } from "../Figure.jsx";
 
 // What each part of a dish does to the taste of the wine: up arrows make the
 // wine seem more of that, down arrows less. From the Food cards below.

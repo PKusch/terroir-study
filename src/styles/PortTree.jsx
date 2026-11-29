@@ -1,4 +1,4 @@
-import { Figure, gold, ink } from "../Figure.jsx";
+import { Figure, ink } from "../Figure.jsx";
 
 // Port's two families: kept from air (ruby) or aged in oak with air (tawny).
 const RUBY = [["Ruby", "young and fruity"], ["Reserve", "a step up in quality"], ["LBV (Late Bottled Vintage)", "one year, bottled after 4–6 years in wood"], ["Vintage", "the best years only, declared; bottled 2–3 years after the harvest, then ages for decades in bottle"]];

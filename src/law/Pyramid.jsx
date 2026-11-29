@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { LEVELS } from "./data.js";
-import { Figure, Choice, gold, ink } from "../Figure.jsx";
+import { Figure, Choice, ink } from "../Figure.jsx";
 
 // The EU's three levels as a pyramid, with each country's own words on them.
 const SHAPES = [

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Figure, Choice, gold, ink } from "../Figure.jsx";
+import { Figure, Choice, ink } from "../Figure.jsx";
 
 // Wine resting on its lees, settled or stirred.
 export const Lees = () => {
