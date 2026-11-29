@@ -14,7 +14,6 @@ import {
   pickNext,
   progressSummary,
   weakAreas,
-  poolFor,
   TOPICS,
   regionFilter,
   hasNoRegion,
