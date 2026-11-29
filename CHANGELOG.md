@@ -7,6 +7,8 @@ is summed up in the README's roadmap.
 ## November 2026
 
 ### 29 November
+- **README:** screenshots of four diagram pages (Climate, Viticulture, Sparkling and Wine law), and roadmap lines for the diagrams, the new quizzes and the faster first load.
+- Tasting: the four-part note diagram is now valid HTML for screen readers (each part's list sits outside its button).
 - **Law quiz:** a new topic with 40 wine law questions (PDO and PGI, the 85% rules, the US, Australian and South African rules, labels and e-labels), checked by a second reviewer, with a button at the end of the Wine law page.
 - **Tasting, Price and Health diagrams:** a tasting note in four parts, choosing one step on a scale, where aromas come from, and readiness for drinking; a price builder; what 14 units a week looks like, and guidelines and harms at a glance. Every Principles topic now has diagrams.
 - **Region notes link to the diagrams:** Bordeaux to its soils, the Mosel to slope and aspect, Champagne to the traditional method, Jerez to the solera, Mendoza to altitude and 17 more. A link can now open a single diagram, such as `#principles/climate/fig-altitude`.
