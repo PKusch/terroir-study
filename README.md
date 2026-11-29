@@ -84,6 +84,19 @@ The Quiz and Taste keep a record in your browser. The mock exam reads the quiz r
   </tr>
 </table>
 
+**Diagrams for the hard ideas.** Climate, viticulture, winemaking, wine law, tasting, price, health and every Styles family have their own diagrams, most of them interactive, each with its sources and a line to remember:
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/climate.jpg" alt="Slope and aspect: parallel sun rays landing closer together on the slope facing the equator, with the sunlight per square metre for each slope" /><br /><b>Climate</b><br /><sub>Slope and aspect, altitude, currents, continentality and more</sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/viticulture.jpg" alt="Parts of the vine: a trained vine you can click part by part" /><br /><b>Viticulture</b><br /><sub>A vine you can click, pruning, frost defences, hazards through the year</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/sparkling.jpg" alt="The traditional method, step by step, at the riddling step with the bottle tilted neck down" /><br /><b>Sparkling</b><br /><sub>Step through the traditional method, bottle and all</sub></td>
+    <td align="center"><img src="docs/screenshots/law.jpg" alt="Naming the grapes: a blend builder showing which grape names the EU, USA and Australia allow" /><br /><b>Wine law</b><br /><sub>Build a blend and see what each market lets the label say</sub></td>
+  </tr>
+</table>
+
 <table>
   <tr>
     <td width="170"><img src="docs/screenshots/mobile.jpg" alt="The app on a phone" width="170" /></td>
