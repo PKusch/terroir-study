@@ -28,3 +28,13 @@ test("the build lists every file to save", async () => {
   assert.match(cfg, /precache\.json/);
   assert.match(cfg, /precacheList\(\)/);
 });
+
+test("the app manifest is valid and its icons exist", async () => {
+  const { existsSync } = await import("node:fs");
+  const m = JSON.parse(readFileSync(new URL("../public/manifest.webmanifest", import.meta.url), "utf8"));
+  assert.equal(m.start_url, "/terroir-study/");
+  assert.equal(m.display, "standalone");
+  assert.ok(m.icons.some((i) => i.sizes === "512x512") && m.icons.some((i) => i.purpose === "maskable"));
+  for (const i of m.icons) assert.ok(existsSync(new URL(`../public/${i.src}`, import.meta.url)), i.src);
+  assert.match(readFileSync(new URL("../index.html", import.meta.url), "utf8"), /rel="manifest"/);
+});
