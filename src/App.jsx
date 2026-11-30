@@ -1,5 +1,5 @@
 import { useState, useEffect, lazy, Suspense } from "react";
-import { tabFromHash, tabTitle } from "./tabs.js";
+import { tabFromHash, subFromHash, tabTitle } from "./tabs.js";
 import { REGIONS, COUNTRIES } from "./data/regions.js";
 import { MAPS } from "./maps.jsx";
 import { PrintSheet } from "./PrintSheet.jsx";
@@ -37,12 +37,34 @@ export default function WsetStudyApp() {
   // Follow the address when it changes while the app is open (a tab link
   // clicked on the page, or the browser's Back button).
   useEffect(() => {
-    const follow = () => setMode(tabFromHash(window.location.hash));
+    const follow = () => {
+      setMode(tabFromHash(window.location.hash));
+      openRegionFromHash();
+    };
     window.addEventListener("hashchange", follow);
     return () => window.removeEventListener("hashchange", follow);
   }, []);
-  const [country, setCountry] = useState("France");
-  const [activeRegion, setActiveRegion] = useState("bordeaux");
+  // The region to start on: from a link such as #explore/mosel, or Bordeaux.
+  const [startRegion] = useState(() => {
+    const hash = typeof window === "undefined" ? "" : window.location.hash;
+    const key = tabFromHash(hash) === "explore" ? subFromHash(hash) : "";
+    return countryOf(key) ? key : "bordeaux";
+  });
+  const [country, setCountry] = useState(() => countryOf(startRegion));
+  const [activeRegion, setActiveRegion] = useState(startRegion);
+  // A link such as #explore/mosel opens that region's notes.
+  const openRegionFromHash = () => {
+    const key = subFromHash(window.location.hash);
+    if (tabFromHash(window.location.hash) !== "explore" || !key) return;
+    const c = countryOf(key);
+    if (!c) return;
+    setCountry(c);
+    setActiveRegion(key);
+  };
+  // And the address follows the region, so any region can be bookmarked.
+  useEffect(() => {
+    if (mode === "explore" && window.location.hash !== `#explore/${activeRegion}`) window.history.replaceState(null, "", `#explore/${activeRegion}`);
+  }, [mode, activeRegion]);
   const [quizMapClick, setQuizMapClick] = useState(null);
   const [quizCountry, setQuizCountry] = useState("France");
   const [zoomed, setZoomed] = useState(false);

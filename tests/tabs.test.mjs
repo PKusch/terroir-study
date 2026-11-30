@@ -40,3 +40,11 @@ test("the home page's question count matches the bank", async () => {
   const { QUIZ_QUESTIONS } = await import("../src/data/quiz.js");
   assert.equal(QUIZ_COUNT, QUIZ_QUESTIONS.length);
 });
+
+test("a link can open a region: #explore/mosel", async () => {
+  const { tabFromHash, subFromHash } = await import("../src/tabs.js");
+  const { countryOf } = await import("../src/data/projections.js");
+  assert.equal(tabFromHash("#explore/mosel"), "explore");
+  assert.equal(subFromHash("#explore/mosel"), "mosel");
+  assert.equal(countryOf("mosel"), "Germany");
+});
