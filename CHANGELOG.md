@@ -6,6 +6,12 @@ is summed up in the README's roadmap.
 
 ## November 2026
 
+### 30 November
+- **Works offline:** after the first visit the whole app is saved in your browser and opens with no connection. On a phone it can be added to the home screen and opens full-screen with its own icon.
+- **Every diagram on the home page:** a new *Picture it* section lists all 59 diagrams by page; each opens the right page at the right diagram.
+- **Lighter first load:** Explore, Connect and the zoomed map now load when first opened. The home page now needs 164 KB (compressed), down from 480 KB two days ago.
+- **14 more regions link to their diagrams,** including the Rheingau and Burgenland to noble rot, Priorat and Ribera del Duero to altitude, Washington and British Columbia to irrigation, and Ontario to icewine.
+
 ### 29 November
 - **README:** screenshots of four diagram pages (Climate, Viticulture, Sparkling and Wine law), and roadmap lines for the diagrams, the new quizzes and the faster first load.
 - Tasting: the four-part note diagram is now valid HTML for screen readers (each part's list sits outside its button).
