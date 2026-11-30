@@ -44,3 +44,11 @@ export const REGION_DIAGRAMS = {
   umbria: [["Autumn fog and noble rot (Orvieto)", ...V("Weather and disease")]],
   tuscany: [["Vin Santo: dried grapes", ...W("Three ways to a sweet wine")]]
 };
+
+// Diagram title → the regions whose notes link to it, so a diagram can point
+// back to the places it explains.
+const REGIONS_BY_DIAGRAM = {};
+for (const [region, links] of Object.entries(REGION_DIAGRAMS)) {
+  for (const [, , , title] of links) (REGIONS_BY_DIAGRAM[title] ??= []).push(region);
+}
+export const regionsFor = (title) => REGIONS_BY_DIAGRAM[title] ?? [];

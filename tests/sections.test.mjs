@@ -73,3 +73,10 @@ test("the home page's diagram index lists every diagram exactly once", async () 
   assert.deepEqual([...all].filter((t) => !listed.includes(t)), [], "missing from the index");
   assert.deepEqual(listed.filter((t) => !all.has(t)), [], "in the index but not a diagram");
 });
+
+test("a diagram knows the regions that link to it", async () => {
+  const { regionsFor } = await import("../src/data/regionDiagrams.js");
+  assert.ok(regionsFor("Slope and aspect").includes("mosel"));
+  assert.ok(regionsFor("Weather and disease").includes("tokaj"));
+  assert.deepEqual(regionsFor("No such diagram"), []);
+});
