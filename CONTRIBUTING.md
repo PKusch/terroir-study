@@ -43,6 +43,13 @@ the region or question and what it should say, with a source if you have one.
    diagram.
 5. Check it at phone width: nothing may stick out past the screen.
 
+## Offline copy
+
+The build writes `precache.json`, a list of every file, and `public/sw.js`
+saves them on a visitor's first visit so the app works offline. Nothing to
+update by hand: a new file is listed automatically. Test offline with
+`npx vite preview`, load the page once, then stop the server and reload.
+
 ## Adding a question
 
 Every fact in the app was checked against a source (see "How far to trust the
