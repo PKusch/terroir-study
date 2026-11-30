@@ -58,3 +58,18 @@ test("every diagram has a title, the idea in a sentence, and a line to remember"
   }
   assert.ok(n >= 55, `only ${n} diagrams found`);
 });
+
+test("the home page's diagram index lists every diagram exactly once", async () => {
+  const { DIAGRAM_INDEX } = await import("../src/data/diagramIndex.js");
+  const listed = DIAGRAM_INDEX.flatMap((p) => p.titles);
+  assert.equal(new Set(listed).size, listed.length, "a diagram is listed twice");
+  const all = new Set(["The vine's year"]);
+  for (const dir of ["climate", "viticulture", "winemaking", "law", "styles", "topics"]) {
+    for (const f of readdirSync(new URL(`../src/${dir}/`, import.meta.url))) {
+      if (!f.endsWith(".jsx")) continue;
+      for (const m of readFileSync(new URL(`../src/${dir}/${f}`, import.meta.url), "utf8").matchAll(/<(?:Figure|YearChart)\b[\s\S]*?title="([^"]+)"/g)) all.add(m[1]);
+    }
+  }
+  assert.deepEqual([...all].filter((t) => !listed.includes(t)), [], "missing from the index");
+  assert.deepEqual(listed.filter((t) => !all.has(t)), [], "in the index but not a diagram");
+});

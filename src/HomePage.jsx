@@ -1,5 +1,7 @@
 import { COUNTRIES, REGIONS } from "./data/regions.js";
 import { QUIZ_COUNT } from "./data/quizCount.js";
+import { DIAGRAM_INDEX } from "./data/diagramIndex.js";
+import { figureId } from "./Figure.jsx";
 import { GRAPES } from "./data/grapes.js";
 import { PLACES } from "./data/places.js";
 import { SYLLABUS, SPEC_SOURCE, SAT_SOURCE, EXAM_FACTS } from "./data/syllabus.js";
@@ -94,6 +96,30 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
                 <button key={k} onClick={() => onRegion(k)} style={chip}>{REGIONS[k]?.name ?? k}</button>
               ))}
             </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {/* Every diagram */}
+    <section>
+      <h2 style={h2}>Picture it: every diagram</h2>
+      <p style={lead}>
+        The ideas that are hard to hold in your head, drawn: {DIAGRAM_INDEX.reduce((n, p) => n + p.titles.length, 0)} diagrams, most
+        of them interactive, each with its sources and one line to remember. Pick one to jump straight to it.
+      </p>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))", gap: "12px" }}>
+        {DIAGRAM_INDEX.map((p) => (
+          <div key={p.part} style={card}>
+            <h3 style={{ fontFamily: serif, fontSize: "19px", color: "#E8E4D9", margin: "0 0 6px", fontWeight: 600 }}>
+              <a href={`#${p.tab}/${p.part}`} style={{ color: "inherit", textDecoration: "none" }}>{p.label}</a>
+              <span style={{ fontSize: "12px", color: "#8B7355", fontFamily: "inherit", marginLeft: "8px" }}>{p.titles.length}</span>
+            </h3>
+            <ul style={{ margin: 0, padding: 0, listStyle: "none", fontSize: "13px", lineHeight: 1.75 }}>
+              {p.titles.map((t) => (
+                <li key={t}><a href={`#${p.tab}/${p.part}/${figureId(t)}`} style={{ color: gold, textDecoration: "none" }}>{t}</a></li>
+              ))}
+            </ul>
           </div>
         ))}
       </div>
