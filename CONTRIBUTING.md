@@ -39,8 +39,10 @@ the region or question and what it should say, with a source if you have one.
 4. Add it to its page's list (for example `ClimateVisuals.jsx`), and to the
    page's summary cards in `src/data/sectionVisuals.js` if a section should
    link to it. If a region's notes explain the same idea, link it from
-   `src/data/regionDiagrams.js`. Tests check that every link names a real
-   diagram.
+   `src/data/regionDiagrams.js`: the region then points to the diagram, and
+   the diagram shows the region under "See it in". Only link where the
+   region's own notes say the same thing. Tests check that every link names
+   a real diagram.
 5. Check it at phone width: nothing may stick out past the screen.
 
 ## Offline copy
