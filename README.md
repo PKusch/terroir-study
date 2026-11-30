@@ -369,6 +369,10 @@ and asks first. It adds to what is already there and keeps the more recent answe
 question in both, so restoring the same file twice changes nothing, and a file that is not a
 backup, or is damaged, is refused. **Clear progress** and **Clear results** need a second click. The mock exam and the map drill save nothing at all: they are practice, and the only thing they read is your quiz record, to build the *Missed before* and *Not yet seen* papers.
 
+## Offline, and on your phone
+
+After your first visit the whole app is saved in your browser, so it opens and works with no connection: every tab, every quiz question and every diagram. On a phone, use your browser's *Add to Home Screen* (Safari: the share button; Chrome: the menu) and it opens full-screen with its own icon. When a new version is published, the next visit online picks it up.
+
 ## Links to a tab
 
 Each tab has its own address, so it can be bookmarked or shared: add `#explore`, `#connect`, `#quiz`, `#taste`, `#exam`, `#drill`, `#styles`, `#principles` or `#written` to the end (the plain address opens the home page). A Principles topic has its own address too: `#principles/climate`, `#principles/viticulture`, `#principles/winemaking`, `#principles/law`, and so on; so does a Styles family (`#styles/sparkling`), and a single diagram, as in [#principles/climate/fig-altitude](https://pkusch.github.io/terroir-study/#principles/climate/fig-altitude), as in [pkusch.github.io/terroir-study/#written](https://pkusch.github.io/terroir-study/#written). The address and the browser's tab title change as you move between tabs.
