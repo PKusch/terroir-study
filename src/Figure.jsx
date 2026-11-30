@@ -1,3 +1,6 @@
+import { regionsFor } from "./data/regionDiagrams.js";
+import { REGIONS } from "./data/regions.js";
+
 // A card for one diagram (climate, winemaking): a title, the idea in a sentence, the
 // picture, and what to remember for the exam.
 export const gold = "#C4A962";
@@ -18,6 +21,14 @@ export const Figure = ({ title, idea, remember, source, children }) => (
         <span style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: gold, display: "block" }}>Remember</span>
         {remember}
       </figcaption>
+    )}
+    {regionsFor(title).length > 0 && (
+      <div style={{ display: "flex", flexWrap: "wrap", gap: "5px", alignItems: "center", marginTop: "8px" }}>
+        <span style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: ink.label }}>See it in</span>
+        {regionsFor(title).map((k) => (
+          <a key={k} href={`#explore/${k}`} style={{ border: "1px solid #3a3530", color: gold, padding: "2px 9px", borderRadius: "10px", fontSize: "11px", textDecoration: "none" }}>{REGIONS[k]?.name ?? k} →</a>
+        ))}
+      </div>
     )}
     {source && (
       <div style={{ fontSize: "11px", color: ink.faint, marginTop: "6px" }}>
