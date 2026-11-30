@@ -21,6 +21,7 @@ import { RegionChips } from "./RegionChips.jsx";
 import { BackupPanel } from "./BackupPanel.jsx";
 import { WeakSpots } from "./WeakSpots.jsx";
 import { HomePage } from "./HomePage.jsx";
+import { OfflineNote } from "./OfflineNote.jsx";
 import { buildHeat, bandFor } from "./heat.js";
 import { loadProgress } from "./progress.js";
 
@@ -161,6 +162,7 @@ export default function WsetStudyApp() {
       color: "#E8E4D9",
       fontFamily: "'Source Sans 3', -apple-system, sans-serif"
     }}>
+      <OfflineNote />
       {/* ── Header ── */}
       <header style={{
         display: "flex",
