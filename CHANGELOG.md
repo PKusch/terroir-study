@@ -7,6 +7,9 @@ is summed up in the README's roadmap.
 ## November 2026
 
 ### 30 November
+- **Diagrams point back to regions:** under each diagram, *See it in* lists the regions whose notes it explains (Slope and aspect: the Mosel, Northern Rhône, Rheingau, Priorat and Steiermark). 14 more regions link to diagrams, 49 in all.
+- **Every region has its own address,** such as `#explore/mosel`, so a region can be bookmarked or shared.
+- **Diagram of the day** on the home page, and a quiet note at the top when you are offline.
 - **Works offline:** after the first visit the whole app is saved in your browser and opens with no connection. On a phone it can be added to the home screen and opens full-screen with its own icon.
 - **Every diagram on the home page:** a new *Picture it* section lists all 59 diagrams by page; each opens the right page at the right diagram.
 - **Lighter first load:** Explore, Connect and the zoomed map now load when first opened. The home page now needs 164 KB (compressed), down from 480 KB two days ago.
