@@ -13,3 +13,11 @@ export const DIAGRAM_INDEX = [
   { label: "Service", tab: "styles", part: "service", titles: ["Serving temperature", "Which glass?"] },
   { label: "Food", tab: "styles", part: "food", titles: ["What food does to wine"] }
 ];
+
+// One diagram a day, the same for everyone on a given date, cycling through
+// all of them in order of the index.
+export function diagramOfTheDay(date = new Date()) {
+  const all = DIAGRAM_INDEX.flatMap((p) => p.titles.map((title) => ({ title, page: p.label, tab: p.tab, part: p.part })));
+  const day = Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000);
+  return all[((day % all.length) + all.length) % all.length];
+}

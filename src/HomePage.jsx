@@ -1,6 +1,6 @@
 import { COUNTRIES, REGIONS } from "./data/regions.js";
 import { QUIZ_COUNT } from "./data/quizCount.js";
-import { DIAGRAM_INDEX } from "./data/diagramIndex.js";
+import { DIAGRAM_INDEX, diagramOfTheDay } from "./data/diagramIndex.js";
 import { figureId } from "./Figure.jsx";
 import { GRAPES } from "./data/grapes.js";
 import { PLACES } from "./data/places.js";
@@ -102,6 +102,9 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
       </div>
     </section>
 
+    {/* Diagram of the day */}
+    <DiagramOfTheDay />
+
     {/* Every diagram */}
     <section>
       <h2 style={h2}>Picture it: every diagram</h2>
@@ -166,3 +169,14 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
     </section>
   </div>
 );
+
+// One diagram to look at today, the same for everyone on a given date.
+const DiagramOfTheDay = () => {
+  const d = diagramOfTheDay();
+  return (
+    <a href={`#${d.tab}/${d.part}/${figureId(d.title)}`} style={{ display: "block", textDecoration: "none", background: "#1f1c18", border: "1px solid #C4A96255", borderRadius: "8px", padding: "12px 16px" }}>
+      <span style={{ display: "block", fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#8B7355" }}>Diagram of the day · {d.page}</span>
+      <span style={{ display: "block", fontFamily: serif, fontSize: "22px", color: gold, marginTop: "2px" }}>{d.title} →</span>
+    </a>
+  );
+};

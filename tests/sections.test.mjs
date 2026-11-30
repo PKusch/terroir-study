@@ -80,3 +80,14 @@ test("a diagram knows the regions that link to it", async () => {
   assert.ok(regionsFor("Weather and disease").includes("tokaj"));
   assert.deepEqual(regionsFor("No such diagram"), []);
 });
+
+test("the diagram of the day changes daily and covers every diagram", async () => {
+  const { diagramOfTheDay, DIAGRAM_INDEX } = await import("../src/data/diagramIndex.js");
+  const total = DIAGRAM_INDEX.reduce((n, p) => n + p.titles.length, 0);
+  const a = diagramOfTheDay(new Date(2026, 10, 30)), b = diagramOfTheDay(new Date(2026, 11, 1));
+  assert.notEqual(a.title, b.title);
+  assert.deepEqual(diagramOfTheDay(new Date(2026, 10, 30, 23, 59)), a, "same all day");
+  const seen = new Set();
+  for (let i = 0; i < total; i++) seen.add(diagramOfTheDay(new Date(2026, 0, 1 + i)).title);
+  assert.equal(seen.size, total);
+});
