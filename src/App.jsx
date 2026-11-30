@@ -2,12 +2,9 @@ import { useState, useEffect, lazy, Suspense } from "react";
 import { tabFromHash, tabTitle } from "./tabs.js";
 import { REGIONS, COUNTRIES } from "./data/regions.js";
 import { MAPS } from "./maps.jsx";
-import { DetailMap } from "./DetailMap.jsx";
 import { PrintSheet } from "./PrintSheet.jsx";
 import { PLACES } from "./data/places.js";
 import { countryOf } from "./data/projections.js";
-import { ExplorePanel } from "./ExplorePanel.jsx";
-import { ConnectionChain } from "./ConnectionChain.jsx";
 // Tabs that are not the first screen load only when opened, so a phone
 // downloads the home page first instead of every quiz question and diagram.
 const QuizMode = lazy(() => import("./QuizMode.jsx").then((m) => ({ default: m.QuizMode })));
@@ -16,6 +13,9 @@ const MockExam = lazy(() => import("./MockExam.jsx").then((m) => ({ default: m.M
 const MapDrill = lazy(() => import("./MapDrill.jsx").then((m) => ({ default: m.MapDrill })));
 const StylesPanel = lazy(() => import("./StylesPanel.jsx").then((m) => ({ default: m.StylesPanel })));
 const WrittenPractice = lazy(() => import("./WrittenPractice.jsx").then((m) => ({ default: m.WrittenPractice })));
+const ExplorePanel = lazy(() => import("./ExplorePanel.jsx").then((m) => ({ default: m.ExplorePanel })));
+const ConnectionChain = lazy(() => import("./ConnectionChain.jsx").then((m) => ({ default: m.ConnectionChain })));
+const DetailMap = lazy(() => import("./DetailMap.jsx").then((m) => ({ default: m.DetailMap })));
 const PrinciplesPanel = lazy(() => import("./PrinciplesPanel.jsx").then((m) => ({ default: m.PrinciplesPanel })));
 import { RegionChips } from "./RegionChips.jsx";
 import { BackupPanel } from "./BackupPanel.jsx";
@@ -253,7 +253,7 @@ export default function WsetStudyApp() {
         }}>
           <div style={{ width: "100%", maxWidth: "400px" }}>
             {showDetail ? (
-              <DetailMap regionKey={activeRegion} />
+              <Suspense fallback={null}><DetailMap regionKey={activeRegion} /></Suspense>
             ) : (
               <CountryMap
                 activeRegion={mode === "quiz" ? null : activeRegion}
