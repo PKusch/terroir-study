@@ -51,7 +51,8 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
       <p style={{ ...lead, maxWidth: "620px", margin: "8px auto 16px", fontSize: "15px" }}>
         A free, map-first study tool for the WSET Level 3 Award in Wines. Explore every region on the map, see how
         climate and soil shape the glass, and practise with quizzes, drills, tasting exercises and full mock papers.
-        Nothing to install, and your progress stays in your browser.
+        Nothing to install, and your progress stays in your browser. After your first visit it works offline too,
+        and on a phone you can add it to your home screen like an app.
       </p>
       <div style={{ display: "flex", gap: "10px", justifyContent: "center", flexWrap: "wrap" }}>
         <button onClick={() => onMode("explore")} style={{
