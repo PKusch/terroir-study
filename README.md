@@ -431,7 +431,7 @@ npm run dev
 - [x] Vineyard, Winery and Law quizzes, 2026-11-27 to 29: 144 questions on viticulture, winemaking and wine law, each with its own filter and a button at the end of its page
 - [x] Faster first load, 2026-11-29 and 30: each tab is downloaded when first opened, so the home page needs about a third of what it did (164 KB instead of 480 KB, compressed)
 - [x] Works offline and installs on a phone, 2026-11-30
-- [x] Diagram index on the home page, 2026-11-30: all 59 diagrams, each one click away, and 35 regions whose notes link to theirs
+- [x] Diagram index on the home page, 2026-11-30: all 59 diagrams, each one click away, a diagram of the day, and 49 regions linked both ways to the diagrams that explain them
 - [x] Sub-region drill-down maps (Zoom into any region: 439 places marked across 77 regions)
 - [x] Fortified wines: Madeira as its own region, Port, Sherry, the Vins Doux Naturels, Marsala and Rutherglen Muscat, with a *Fortified* filter in the quiz and the mock exam
 - [x] Sparkling wines: Franciacorta as its own region, Champagne, the Crémants, Cava, Prosecco, Asti, Trento, Sekt and Cap Classique, with a *Sparkling* filter in the quiz and the mock exam
