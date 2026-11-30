@@ -28,5 +28,19 @@ export const REGION_DIAGRAMS = {
   chile: [["The cold Humboldt Current", ...C("Oceans and currents")]],
   southAfrica: [["The cold Benguela Current", ...C("Oceans and currents")]],
   california: [["The California Current and fog", ...C("Oceans and currents")], ["A Napa grower's year", ...V("The grower's year")]],
-  australia: [["Rutherglen Muscat: when the spirit goes in", ...FO("When the spirit goes in")], ["Wide rows for machines", ...V("Planting density")]]
+  australia: [["Rutherglen Muscat: when the spirit goes in", ...FO("When the spirit goes in")], ["Wide rows for machines", ...V("Planting density")]],
+  rhoneNorth: [["Steep slopes", ...C("Slope and aspect")]],
+  rheingau: [["A slope facing south", ...C("Slope and aspect")], ["Autumn mists and botrytis", ...V("Weather and disease")]],
+  burgenland: [["Lake mists and noble rot", ...V("Weather and disease")]],
+  alsace: [["Sélection de Grains Nobles: noble rot", ...V("Weather and disease")], ["Crémant d'Alsace: the traditional method", ...SP("The traditional method, step by step")]],
+  priorat: [["Steep slopes", ...C("Slope and aspect")], ["Altitude and cool nights", ...C("Altitude")]],
+  riberaDelDuero: [["High altitude, cold nights", ...C("Altitude")], ["Spring and autumn frost", ...V("Spring frost: which defence works?")]],
+  penedes: [["Cava: the traditional method", ...SP("The traditional method, step by step")]],
+  washington: [["Irrigation is essential", ...V("Irrigation")]],
+  britishColumbia: [["Irrigation is essential", ...V("Irrigation")], ["Icewine: frozen grapes", ...W("Three ways to a sweet wine")]],
+  ontario: [["Icewine: frozen grapes", ...W("Three ways to a sweet wine")]],
+  newZealand: [["Cool nights", ...C("Day and night: diurnal range")], ["Frost in Central Otago", ...V("Spring frost: which defence works?")]],
+  trentinoAltoAdige: [["Altitude and cool nights", ...C("Altitude")]],
+  umbria: [["Autumn fog and noble rot (Orvieto)", ...V("Weather and disease")]],
+  tuscany: [["Vin Santo: dried grapes", ...W("Three ways to a sweet wine")]]
 };
