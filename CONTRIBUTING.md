@@ -50,8 +50,10 @@ the region or question and what it should say, with a source if you have one.
 
 ## Offline copy
 
-The build writes `precache.json`, a list of every file, and `public/sw.js`
-saves them on a visitor's first visit so the app works offline. Nothing to
+The build writes `precache.json`, a list of every file, and the offline
+worker (from `sw/sw.js`, stamped with the build's version so browsers notice
+each deploy). The worker saves every file on a visitor's first visit so the
+app works offline, and offers a reload when a newer version arrives. Nothing to
 update by hand: a new file is listed automatically. Test offline with
 `npx vite preview`, load the page once, then stop the server and reload.
 
