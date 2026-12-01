@@ -1,5 +1,5 @@
 // Starts the offline worker on the live site (not while developing, where it
-// would serve stale files). The worker lives in public/sw.js.
+// would serve stale files). The worker is written by the build from sw/sw.js.
 //
 // When a newer version takes over while the page is open, it fires the
 // "terroir-update" event so the page can offer a reload.

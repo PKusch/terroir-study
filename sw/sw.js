@@ -48,7 +48,18 @@ self.addEventListener("fetch", (event) => {
   } else if (route === "asset") {
     // Built files never change once named, so a saved copy matches whatever
     // headers the request carries (script requests add an Origin header).
-    event.respondWith((async () => (await caches.match(request, { ignoreVary: true, ignoreSearch: true })) ?? fetch(request))());
+    event.respondWith((async () => {
+      const saved = await caches.match(request, { ignoreVary: true, ignoreSearch: true });
+      if (saved) return saved;
+      // Not saved yet (a file from a build newer than the saved copy): fetch
+      // it and keep it, so it works offline next time.
+      const res = await fetch(request);
+      if (res.ok) {
+        const names = (await caches.keys()).filter((n) => n.startsWith(PREFIX) && n !== PREFIX + "fonts");
+        if (names.length) (await caches.open(names.at(-1))).put(request, res.clone());
+      }
+      return res;
+    })());
   } else {
     event.respondWith((async () => {
       const cache = await caches.open(PREFIX + "fonts");

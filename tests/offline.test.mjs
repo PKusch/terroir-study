@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 // Load the worker in a sandbox and read its routing rule.
 const self = { addEventListener() {} };
-vm.runInNewContext(readFileSync(new URL("../public/sw.js", import.meta.url), "utf8"), { self, URL });
+vm.runInNewContext(readFileSync(new URL("../sw/sw.js", import.meta.url), "utf8"), { self, URL });
 const SCOPE = "https://pkusch.github.io/terroir-study/";
 const route = (url, method = "GET", mode = "no-cors") => self.routeFor(url, method, mode, SCOPE);
 
@@ -37,4 +37,10 @@ test("the app manifest is valid and its icons exist", async () => {
   assert.ok(m.icons.some((i) => i.sizes === "512x512") && m.icons.some((i) => i.purpose === "maskable"));
   for (const i of m.icons) assert.ok(existsSync(new URL(`../public/${i.src}`, import.meta.url)), i.src);
   assert.match(readFileSync(new URL("../index.html", import.meta.url), "utf8"), /rel="manifest"/);
+});
+
+test("each build stamps its version into the worker, so phones pick up new deploys", () => {
+  const cfg = readFileSync(new URL("../vite.config.js", import.meta.url), "utf8");
+  assert.match(cfg, /fileName: 'sw\.js'/);
+  assert.match(cfg, /\/\/ Build \$\{version\}/);
 });
