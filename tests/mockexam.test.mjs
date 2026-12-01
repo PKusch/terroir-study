@@ -252,3 +252,11 @@ test("Paper 4 is empty until Paper 3 is full, then takes the next fifty", () => 
   assert.equal(four.length, 10);
   assert.ok(four.every((id) => !three.includes(id)));
 });
+
+test("a missed question keeps its region, so the review can offer its diagrams", () => {
+  const q = QUIZ_QUESTIONS.find((x) => x.type !== "map" && x.region && x.options);
+  const exam = { entries: [{ id: q.id, order: [0, 1, 2, 3] }] };
+  const wrong = q.answer === 0 ? 1 : 0;
+  const r = scoreExam(exam, [wrong], QUIZ_QUESTIONS);
+  assert.equal(r.missed[0].region, q.region);
+});
