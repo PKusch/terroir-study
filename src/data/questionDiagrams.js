@@ -1,0 +1,45 @@
+// ─── Quiz questions → the diagram that explains them ─────────────────────────
+// After an answer, the quiz and the mock exam offer the picture behind it.
+// Topic questions name their diagram here; a region question borrows its
+// region's links (src/data/regionDiagrams.js).
+import { DIAGRAM_INDEX } from "./diagramIndex.js";
+import { REGION_DIAGRAMS } from "./regionDiagrams.js";
+
+const R = (from, to, title) => Array.from({ length: to - from + 1 }, (_, i) => [from + i, title]);
+const ids = (prefix, rows) => Object.fromEntries(rows.flat().map(([n, t]) => [`${prefix}-${String(n).padStart(2, "0")}`, t]));
+
+const CONT = "Maritime or continental?", DAY = "Day and night: diurnal range", GST = "How warm is warm? Climate bands";
+export const QUESTION_DIAGRAMS = {
+  ...ids("vy", [
+    [[3, CONT], [4, "Altitude"], [5, "The wine bands"], [6, "Slope and aspect"], [7, "Slope and aspect"], [8, "Oceans and currents"], [10, CONT], [11, GST], [12, "Irrigation"]],
+    R(13, 14, "The vine's year"), R(15, 15, "What ripening changes"), [[16, DAY]], R(17, 18, "What ripening changes"),
+    [[19, "Training and pruning"], [20, "Canopy management"]], R(21, 22, "Spring frost: which defence works?"), [[23, "Hazards through the year"], [24, "Grafting: the answer to phylloxera"]],
+    R(25, 27, "Weather and disease"), [[29, "Ways of farming"]], R(30, 31, "Harvest: by hand or by machine"), [[32, "Berry size and skin"]],
+    R(33, 35, "Species, variety, clone, crossing, hybrid"), R(36, 37, "Parts of the vine"), R(38, 40, "Inside the grape"),
+    R(41, 42, CONT), R(43, 45, DAY), R(46, 48, GST), R(49, 50, "Altitude"), R(51, 53, "Slope and aspect"), R(54, 58, "Oceans and currents"),
+    R(59, 60, "What warmth does to the grape"), R(61, 63, "Soil: heat and water"), [[64, CONT]]
+  ]),
+  ...ids("wm", [
+    R(1, 5, "Fermentation: sugar into alcohol"), R(6, 12, "White, red and rosé, step by step"), R(13, 15, "Red wine: managing the cap"),
+    R(16, 18, "Carbonic maceration"), R(19, 22, "Malolactic conversion"), R(23, 26, "Lees: resting on the yeast"),
+    R(27, 32, "Oak: size, age and toast"), R(33, 36, "Making the wine clear and stable"), R(38, 40, "Three ways to a sweet wine")
+  ]),
+  ...ids("lw", [
+    R(1, 4, "What a label promises: the percentage rules"), R(5, 6, "Naming the grapes: build a blend"), [[7, "What a label promises: the percentage rules"], [8, "Places inside places"]],
+    R(9, 15, "The EU quality pyramid"), [[16, "How the rules grew"]], R(17, 20, "What a label promises: the percentage rules"),
+    R(21, 22, "Naming the grapes: build a blend"), R(23, 24, "Places inside places"), [[25, "What a label promises: the percentage rules"], [26, "Naming the grapes: build a blend"], [27, "Places inside places"], [28, "What a label promises: the percentage rules"], [29, "Places inside places"]],
+    R(30, 35, "Reading an EU wine label"), R(36, 38, "How the rules grew"), [[40, "White, red and rosé, step by step"]]
+  ])
+};
+
+const PAGE_OF = {};
+for (const p of DIAGRAM_INDEX) for (const t of p.titles) PAGE_OF[t] = p;
+const slug = (title) => "fig-" + title.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+const link = (title, label = title) => ({ label, href: `#${PAGE_OF[title].tab}/${PAGE_OF[title].part}/${slug(title)}` });
+
+// The diagram links to offer after a question: its own, or its region's.
+export function diagramsFor(q, regionKey) {
+  const own = QUESTION_DIAGRAMS[q?.id];
+  if (own && PAGE_OF[own]) return [link(own)];
+  return (REGION_DIAGRAMS[regionKey] ?? []).filter(([, , , t]) => PAGE_OF[t]).map(([label, , , t]) => link(t, label));
+}
