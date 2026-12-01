@@ -95,6 +95,10 @@ The Quiz and Taste keep a record in your browser. The mock exam reads the quiz r
     <td align="center"><img src="docs/screenshots/sparkling.jpg" alt="The traditional method, step by step, at the riddling step with the bottle tilted neck down" /><br /><b>Sparkling</b><br /><sub>Step through the traditional method, bottle and all</sub></td>
     <td align="center"><img src="docs/screenshots/law.jpg" alt="Naming the grapes: a blend builder showing which grape names the EU, USA and Australia allow" /><br /><b>Wine law</b><br /><sub>Build a blend and see what each market lets the label say</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/answer-link.jpg" alt="A quiz answer on carbonic maceration with a See it in a diagram link to the Carbonic maceration diagram" /><br /><b>Answers link to diagrams</b><br /><sub>Get one wrong and open the picture that explains it</sub></td>
+    <td align="center"><img src="docs/screenshots/testme.jpg" alt="The revision sheet's Test me mode: a card titled The wine bands with its line to remember shown, and I knew it and Not yet buttons" /><br /><b>Revision sheet</b><br /><sub>All 59 lines to remember, to read, print or test yourself on</sub></td>
+  </tr>
 </table>
 
 <table>
