@@ -110,7 +110,8 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
       <h2 style={h2}>Picture it: every diagram</h2>
       <p style={lead}>
         The ideas that are hard to hold in your head, drawn: {DIAGRAM_INDEX.reduce((n, p) => n + p.titles.length, 0)} diagrams, most
-        of them interactive, each with its sources and one line to remember. Pick one to jump straight to it.
+        of them interactive, each with its sources and one line to remember. Pick one to jump straight to it, or read
+        all the lines to remember on one <a href="#principles/revise" style={{ color: gold }}>revision sheet</a>.
       </p>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))", gap: "12px" }}>
         {DIAGRAM_INDEX.map((p) => (
