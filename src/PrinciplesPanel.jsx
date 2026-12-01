@@ -8,6 +8,7 @@ import { ViticultureVisuals } from "./viticulture/ViticultureVisuals.jsx";
 import { SectionCards } from "./SectionCards.jsx";
 import { LawVisuals } from "./law/LawVisuals.jsx";
 import { TopicVisuals } from "./topics/TopicVisuals.jsx";
+import { RevisionSheet } from "./RevisionSheet.jsx";
 import { SECTION_VISUALS } from "./data/sectionVisuals.js";
 
 // ─── Principles ──────────────────────────────────────────────────────────────
@@ -30,7 +31,7 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
   // follows the topic, so any topic can be bookmarked or linked to.
   const fromHash = () => {
     const sub = subFromHash(typeof window === "undefined" ? "" : window.location.hash).split("/")[0];
-    return PRINCIPLES.some((p) => p.id === sub) ? sub : PRINCIPLES[0].id;
+    return sub === "revise" || PRINCIPLES.some((p) => p.id === sub) ? sub : PRINCIPLES[0].id;
   };
   const [id, setTopic] = useState(fromHash);
   const setId = (next) => {
@@ -45,15 +46,15 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
     return () => window.removeEventListener("hashchange", follow);
   }, []);
   const topic = PRINCIPLES.find((p) => p.id === id) ?? PRINCIPLES[0];
+  if (id === "revise") return (
+    <div>
+      <TopicPills id={id} setId={setId} />
+      <RevisionSheet />
+    </div>
+  );
   return (
     <div>
-      <div role="group" aria-label="Topic" style={{ display: "flex", gap: "6px", flexWrap: "wrap", marginBottom: "8px" }}>
-        {PRINCIPLES.map((p) => (
-          <button key={p.id} aria-pressed={p.id === topic.id} onClick={() => setId(p.id)} style={pill(p.id === topic.id)}>{p.label}</button>
-        ))}
-        <button onClick={() => { window.location.hash = "styles/service"; }} style={pill(false)} title="Serving, storing and faults are in the Styles tab">Service →</button>
-        <button onClick={() => { window.location.hash = "styles/food"; }} style={pill(false)} title="Food and wine pairing is in the Styles tab">Food →</button>
-      </div>
+      <TopicPills id={id} setId={setId} />
       <p style={{ color: "#B8B0A0", fontSize: "14px", lineHeight: 1.6, margin: "0 0 14px" }}>{topic.intro}</p>
       <TopicVisuals topic={topic.id} />
       {topic.tool === "units" && <UnitsCalculator />}
@@ -98,3 +99,15 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
     </div>
   );
 };
+
+// The row of topic buttons, plus the revision sheet and the Styles links.
+const TopicPills = ({ id, setId }) => (
+  <div role="group" aria-label="Topic" style={{ display: "flex", gap: "6px", flexWrap: "wrap", marginBottom: "8px" }}>
+    {PRINCIPLES.map((p) => (
+      <button key={p.id} aria-pressed={p.id === id} onClick={() => setId(p.id)} style={pill(p.id === id)}>{p.label}</button>
+    ))}
+    <button aria-pressed={id === "revise"} onClick={() => setId("revise")} style={pill(id === "revise")} title="Every diagram's line to remember, on one page">Revision sheet</button>
+    <button onClick={() => { window.location.hash = "styles/service"; }} style={pill(false)} title="Serving, storing and faults are in the Styles tab">Service →</button>
+    <button onClick={() => { window.location.hash = "styles/food"; }} style={pill(false)} title="Food and wine pairing is in the Styles tab">Food →</button>
+  </div>
+);

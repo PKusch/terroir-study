@@ -72,6 +72,13 @@ button {
   #root {
     min-height: 0;
   }
+  /* On the revision sheet, print it instead of the region sheet. */
+  body.printing-revision .print-sheet:not(.print-revision) {
+    display: none;
+  }
+  .print-sheet.print-revision p {
+    margin: 0 0 3pt;
+  }
   .print-sheet {
     display: block;
     max-width: 17cm;
