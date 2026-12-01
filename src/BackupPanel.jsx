@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { loadProgress, saveProgress } from "./progress.js";
 import { loadTasteResults, saveTasteResults } from "./taste.js";
 import { loadDays, saveDays, mergeDays, loadExamDate, saveExamDate } from "./studyplan.js";
+import { loadKnown, saveKnown } from "./recall.js";
 import {
   makeBackup, readBackup, mergeProgress, mergeTaste, describeBackup,
   backupFileName, loadLastBackup, saveLastBackup, lastBackupLabel, MAX_BACKUP_BYTES
@@ -51,6 +52,8 @@ export const BackupPanel = ({ onRestored }) => {
     const savedTaste = saveTasteResults(mergeTaste(loadTasteResults(), pending.taste));
     // Study days are joined together; an exam date already set here wins.
     saveDays(mergeDays(loadDays(), pending.studyDays));
+    // Revision cards known on either device stay known.
+    saveKnown(new Set([...loadKnown(), ...pending.remembered]));
     if (!loadExamDate() && pending.examDate) saveExamDate(pending.examDate);
     if (!savedQuiz || !savedTaste) {
       setMessage({ kind: "error", text: "The browser would not let this page store the progress, so nothing was restored." });
@@ -63,7 +66,7 @@ export const BackupPanel = ({ onRestored }) => {
 
   const save = () => {
     const now = Date.now();
-    const file = makeBackup({ quiz: loadProgress(), taste: loadTasteResults(), studyDays: loadDays(), examDate: loadExamDate(), now });
+    const file = makeBackup({ quiz: loadProgress(), taste: loadTasteResults(), studyDays: loadDays(), examDate: loadExamDate(), remembered: [...loadKnown()], now });
     const url = URL.createObjectURL(new Blob([JSON.stringify(file, null, 2)], { type: "application/json" }));
     const link = document.createElement("a");
     link.href = url;
