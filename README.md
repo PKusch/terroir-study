@@ -84,7 +84,7 @@ The Quiz and Taste keep a record in your browser. The mock exam reads the quiz r
   </tr>
 </table>
 
-**Diagrams for the hard ideas.** Climate, viticulture, winemaking, wine law, tasting, price, health and every Styles family have their own diagrams, most of them interactive, each with its sources and a line to remember:
+**Diagrams for the hard ideas.** Climate, viticulture, winemaking, wine law, tasting, price, health and every Styles family have their own diagrams, most of them interactive, each with its sources and a line to remember. After a quiz or mock-exam answer, a link opens the diagram that explains it, and every line to remember is gathered on one printable revision sheet:
 
 <table>
   <tr>
