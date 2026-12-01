@@ -67,7 +67,7 @@ export const REMEMBER = [
    ],
    [
     "The vine's year",
-    "Dormancy, budburst, flowering and fruit set, véraison and harvest, about six months apart between the hemispheres."
+    "Dormancy, budburst, flowering and fruit set, véraison, then ripening to harvest. The same stages fall about six months apart in the two hemispheres."
    ],
    [
     "Poor fruit set: coulure and millerandage",
