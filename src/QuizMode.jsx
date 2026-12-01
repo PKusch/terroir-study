@@ -17,8 +17,10 @@ import {
   TOPICS,
   regionFilter,
   hasNoRegion,
-  studyPool
+  studyPool,
+  regionOf
 } from "./progress.js";
+import { DiagramLinks } from "./DiagramLinks.jsx";
 
 const byId = (id) => QUIZ_QUESTIONS.find((q) => q.id === id) ?? QUIZ_QUESTIONS[0];
 
@@ -346,6 +348,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
           <div style={{ fontSize: "13px", color: "#D5D0C4", lineHeight: "1.6" }}>
             {q.explanation}
           </div>
+          <DiagramLinks question={q} region={regionOf(q)} />
         </div>
       )}
 
