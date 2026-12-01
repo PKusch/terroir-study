@@ -44,6 +44,9 @@ the region or question and what it should say, with a source if you have one.
    region's own notes say the same thing. Tests check that every link names
    a real diagram.
 5. Check it at phone width: nothing may stick out past the screen.
+6. Run `node scripts/build-remember.mjs` so its Remember line joins the
+   revision sheet; a test fails until you do. If quiz questions are about it,
+   map them in `src/data/questionDiagrams.js` so their answers link to it.
 
 ## Offline copy
 
