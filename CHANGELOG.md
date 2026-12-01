@@ -7,6 +7,9 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 1 December
+- **Test me:** the revision sheet can turn its 59 lines into cards: see a diagram's title, say the line, then check. Cards you knew are set aside; the rest come round again. They are kept in your backup file too.
+- **More answers link to diagrams:** 21 service and food questions and 27 sparkling and fortified ones now open the Styles diagram that explains them (the solera, Port's families, the traditional method and more).
+- **Updates reach saved copies:** if the app is saved for offline use, a new version now installs itself, and the page offers to reload when it is ready.
 - **Answers link to diagrams:** after a quiz answer, and in the mock exam's review of missed questions, *See it in a diagram* opens the picture that explains it: the question's own diagram for Vineyard, Winery and Law questions, or its region's for region questions.
 - **Revision sheet:** a new button on the Principles tab gathers all 59 lines to remember on one page, and prints them as a clean sheet. The home page links to it.
 - Printing no longer starts with a blank page.
