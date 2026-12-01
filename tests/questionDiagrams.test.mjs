@@ -28,3 +28,10 @@ test("most Vineyard, Winery and Law questions have a diagram", () => {
     assert.ok(linked / qs.length >= 0.85, `${topic}: only ${linked} of ${qs.length}`);
   }
 });
+
+test("Service questions, and the Styles-shaped sparkling and fortified ones, have diagrams", () => {
+  const sv = QUIZ_QUESTIONS.filter((q) => q.topic === "service");
+  assert.ok(sv.filter((q) => QUESTION_DIAGRAMS[q.id]).length >= 20);
+  assert.ok(diagramsFor(byId.get("es-180")).at(0).href.endsWith("fig-sherry-the-solera-and-its-styles"));
+  assert.ok(diagramsFor(byId.get("fr-140")).at(0).href.startsWith("#styles/sparkling/"));
+});

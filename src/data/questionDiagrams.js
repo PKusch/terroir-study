@@ -29,7 +29,21 @@ export const QUESTION_DIAGRAMS = {
     R(9, 15, "The EU quality pyramid"), [[16, "How the rules grew"]], R(17, 20, "What a label promises: the percentage rules"),
     R(21, 22, "Naming the grapes: build a blend"), R(23, 24, "Places inside places"), [[25, "What a label promises: the percentage rules"], [26, "Naming the grapes: build a blend"], [27, "Places inside places"], [28, "What a label promises: the percentage rules"], [29, "Places inside places"]],
     R(30, 35, "Reading an EU wine label"), R(36, 38, "How the rules grew"), [[40, "White, red and rosé, step by step"]]
-  ])
+  ]),
+  // Service and food questions, picked by hand.
+  ...ids("sv", [R(1, 6, "Serving temperature"), R(7, 9, "Which glass?"), R(28, 32, "What food does to wine"), R(34, 40, "What food does to wine")]),
+  // Sparkling and fortified questions sit in their regions; these are the
+  // ones a Styles diagram answers better than the region does.
+  "it-16": "Six ways to make bubbles", "es-134": "Six ways to make bubbles", "es-135": "Six ways to make bubbles",
+  "fr-141": "Six ways to make bubbles", "fr-142": "Six ways to make bubbles",
+  "es-133": "The traditional method, step by step", "de-55": "The traditional method, step by step", "fr-133": "The traditional method, step by step",
+  "es-45": "Sweetness on a sparkling label", "fr-139": "Sweetness on a sparkling label", "fr-140": "Sweetness on a sparkling label",
+  "es-21": "Sherry: the solera and its styles", "es-23": "Sherry: the solera and its styles", "es-24": "Sherry: the solera and its styles",
+  "es-29": "Sherry: the solera and its styles", "es-175": "Sherry: the solera and its styles", "es-178": "Sherry: the solera and its styles",
+  "es-179": "Sherry: the solera and its styles", "es-180": "Sherry: the solera and its styles",
+  "pt-42": "Port's two families", "pt-43": "Port's two families", "pt-46": "Port's two families", "pt-47": "Port's two families",
+  "pt-44": "When the spirit goes in", "fr-104": "When the spirit goes in",
+  "pt-55": "Heat and time: Madeira and Marsala", "pt-62": "Heat and time: Madeira and Marsala"
 };
 
 const PAGE_OF = {};
