@@ -91,3 +91,12 @@ test("the diagram of the day changes daily and covers every diagram", async () =
   for (let i = 0; i < total; i++) seen.add(diagramOfTheDay(new Date(2026, 0, 1 + i)).title);
   assert.equal(seen.size, total);
 });
+
+test("the revision sheet holds every diagram's Remember line, and is current", async () => {
+  const { execFileSync } = await import("node:child_process");
+  execFileSync(process.execPath, [new URL("../scripts/build-remember.mjs", import.meta.url).pathname, "--check"]);
+  const { REMEMBER } = await import("../src/data/remember.js");
+  const { DIAGRAM_INDEX } = await import("../src/data/diagramIndex.js");
+  assert.equal(REMEMBER.reduce((n, p) => n + p.lines.length, 0), DIAGRAM_INDEX.reduce((n, p) => n + p.titles.length, 0));
+  for (const p of REMEMBER) for (const [t, line] of p.lines) assert.ok(line.length > 30, `${t}: line too short`);
+});
