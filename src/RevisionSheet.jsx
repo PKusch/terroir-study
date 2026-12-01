@@ -1,4 +1,5 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { RecallCards } from "./RecallCards.jsx";
 import { createPortal } from "react-dom";
 import { REMEMBER } from "./data/remember.js";
 import { figureId } from "./Figure.jsx";
@@ -10,13 +11,25 @@ const serif = "'Cormorant Garamond', Georgia, serif";
 const gold = "#C4A962";
 
 export const RevisionSheet = () => {
+  const [mode, setMode] = useState("read");
+  // Only the read view prints the sheet; elsewhere printing behaves as usual.
   useEffect(() => {
+    if (mode !== "read") return undefined;
     document.body.classList.add("printing-revision");
     return () => document.body.classList.remove("printing-revision");
-  }, []);
+  }, [mode]);
   const total = REMEMBER.reduce((n, p) => n + p.lines.length, 0);
   return (
     <div>
+      <div role="group" aria-label="Revision sheet mode" style={{ display: "flex", gap: "6px", marginBottom: "12px" }}>
+        {[["read", "Read the sheet"], ["test", "Test me"]].map(([k, label]) => (
+          <button key={k} aria-pressed={mode === k} onClick={() => setMode(k)} style={{
+            background: mode === k ? gold : "none", color: mode === k ? "#1a1a1a" : "#B8B0A0", border: "1px solid #3a3530",
+            borderRadius: "4px", padding: "4px 12px", fontSize: "12px", cursor: "pointer"
+          }}>{label}</button>
+        ))}
+      </div>
+      {mode === "test" ? <RecallCards /> : <>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "10px", flexWrap: "wrap", marginBottom: "12px" }}>
         <p style={{ color: "#B8B0A0", fontSize: "14px", lineHeight: 1.6, margin: 0, maxWidth: "640px" }}>
           The {total} lines to remember from every diagram, on one page. Read them before a mock paper, or print them. Each title opens its diagram.
@@ -49,6 +62,7 @@ export const RevisionSheet = () => {
         </div>,
         document.body
       )}
+      </>}
     </div>
   );
 };
