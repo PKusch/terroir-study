@@ -17,7 +17,11 @@ export const MAX_BACKUP_BYTES = 1_000_000;
 
 // The study days and exam date were added later; a file without them is still
 // a good version 1 file, and an older app simply ignores them.
-export function makeBackup({ quiz, taste, studyDays = [], examDate = null, now = Date.now() }) {
+// The revision cards you knew (src/recall.js) came later still: a list of
+// card keys, kept only if they are short strings.
+const cleanKeys = (list) => (Array.isArray(list) ? [...new Set(list.filter((k) => typeof k === "string" && k.length > 0 && k.length < 200))] : []);
+
+export function makeBackup({ quiz, taste, studyDays = [], examDate = null, remembered = [], now = Date.now() }) {
   return {
     app: BACKUP_APP,
     version: BACKUP_VERSION,
@@ -25,7 +29,8 @@ export function makeBackup({ quiz, taste, studyDays = [], examDate = null, now =
     quiz: quiz ?? {},
     taste: taste ?? { wines: 0, fullyRight: 0 },
     studyDays: mergeDays(studyDays, []),
-    examDate: isDay(examDate) ? examDate : null
+    examDate: isDay(examDate) ? examDate : null,
+    remembered: cleanKeys(remembered)
   };
 }
 
@@ -73,6 +78,7 @@ export function readBackup(text, knownIds = null) {
     taste: cleanTasteResults(data.taste),
     studyDays: mergeDays(data.studyDays, []),
     examDate: isDay(data.examDate) ? data.examDate : null,
+    remembered: cleanKeys(data.remembered),
     kept: Object.keys(quiz).length,
     dropped,
     unknown,

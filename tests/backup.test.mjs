@@ -175,3 +175,12 @@ test("a backup carries the study days and exam date, and an old file without the
   assert.deepEqual(bad.studyDays, []);
   assert.equal(bad.examDate, null);
 });
+
+test("revision cards you knew travel in the backup; junk is dropped", () => {
+  const file = makeBackup({ quiz: {}, taste: undefined, remembered: ["climate:Altitude", "climate:Altitude", 7, ""], now: 0 });
+  assert.deepEqual(file.remembered, ["climate:Altitude"]);
+  const back = readBackup(JSON.stringify(file));
+  assert.deepEqual(back.remembered, ["climate:Altitude"]);
+  const old = readBackup(JSON.stringify({ app: "terroir-study", version: 1, quiz: {} }));
+  assert.deepEqual(old.remembered, [], "an older file without the field still reads");
+});
