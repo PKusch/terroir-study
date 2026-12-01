@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { DiagramLinks } from "./DiagramLinks.jsx";
 import { COUNTRIES } from "./data/regions.js";
 import { QUIZ_QUESTIONS } from "./data/quiz.js";
 import { useTwoStep } from "./useTwoStep.js";
@@ -286,6 +287,7 @@ const ChoiceExam = ({ active = true }) => {
                     Correct: {m.correctAnswer}
                   </div>
                   <div style={{ fontSize: "12px", color: "#D5D0C4", lineHeight: "1.6" }}>{m.explanation}</div>
+                  <DiagramLinks question={m} region={m.region} />
                 </div>
               ))}
             </div>
