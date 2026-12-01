@@ -68,6 +68,10 @@ button {
   .screen {
     display: none;
   }
+  /* The app keeps a full screen of height; on paper that would be a blank page. */
+  #root {
+    min-height: 0;
+  }
   .print-sheet {
     display: block;
     max-width: 17cm;
