@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { REMEMBER } from "./data/remember.js";
-import { buildDeck, toLearn, answer, loadKnown, saveKnown, pagesOf, onPage, recallShortcut } from "./recall.js";
+import { buildDeck, toLearn, answer, loadKnown, saveKnown, pagesOf, onPage, recallShortcut, weakCards } from "./recall.js";
+import { loadProgress } from "./progress.js";
 import { markStudied } from "./studyplan.js";
 import { figureId } from "./Figure.jsx";
 
@@ -12,10 +13,26 @@ export const RecallCards = () => {
   const all = useMemo(() => buildDeck(REMEMBER), []);
   const pages = useMemo(() => pagesOf(all), [all]);
   const [part, setPart] = useState(null);
-  const deck = useMemo(() => onPage(all, part), [all, part]);
+  // "weak": the diagrams behind quiz answers you get wrong. The question bank
+  // is large, so it loads only when this is picked.
+  const [weakDeck, setWeakDeck] = useState(null);
+  const deck = useMemo(() => (part === "weak" ? weakDeck ?? [] : onPage(all, part)), [all, part, weakDeck]);
   const [known, setKnown] = useState(() => loadKnown());
   const [queue, setQueue] = useState(() => toLearn(all, loadKnown()));
-  const pick = (p) => { setPart(p); setQueue(toLearn(onPage(all, p), known)); setShown(false); };
+  const pick = async (p) => {
+    setShown(false);
+    if (p === "weak") {
+      const [{ QUIZ_QUESTIONS }, { weakDiagrams }] = await Promise.all([import("./data/quiz.js"), import("./data/questionDiagrams.js")]);
+      const cards = weakCards(all, weakDiagrams(QUIZ_QUESTIONS, loadProgress()));
+      setWeakDeck(cards);
+      setPart(p);
+      // Here every card is shown, known or not: these are the ones to revisit.
+      setQueue(cards);
+      return;
+    }
+    setPart(p);
+    setQueue(toLearn(onPage(all, p), known));
+  };
   const [shown, setShown] = useState(false);
   const card = queue[0];
   const mark = (knewIt) => {
@@ -51,6 +68,7 @@ export const RecallCards = () => {
         Cards from{" "}
         <select id="recall-page" value={part ?? ""} onChange={(e) => pick(e.target.value || null)} style={{ background: "#1f1c18", color: "#D5D0C4", border: "1px solid #3a3530", borderRadius: "4px", padding: "2px 6px", fontSize: "12px" }}>
           <option value="">every page</option>
+          <option value="weak">the diagrams I get wrong in the quiz</option>
           {pages.map((p) => <option key={p.part} value={p.part}>{p.page}</option>)}
         </select>
       </label>
@@ -63,7 +81,7 @@ export const RecallCards = () => {
       </div>
       {!card ? (
         <div style={{ background: "#1f1c18", border: `1px solid ${gold}`, borderRadius: "10px", padding: "24px", textAlign: "center", color: "#D5D0C4" }}>
-          <div style={{ fontSize: "22px", color: gold, fontFamily: "'Cormorant Garamond', Georgia, serif" }}>All {deck.length} known.</div>
+          <div style={{ fontSize: "22px", color: gold, fontFamily: "'Cormorant Garamond', Georgia, serif" }}>{part === "weak" && deck.length === 0 ? "No weak diagrams yet." : part === "weak" ? "Done: all looked at again." : `All ${deck.length} known.`}</div>
           <p style={{ fontSize: "13px" }}>Start again before a mock paper to check they have stuck.</p>
         </div>
       ) : (
