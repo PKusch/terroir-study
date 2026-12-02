@@ -21,7 +21,7 @@ import {
   regionOf
 } from "./progress.js";
 import { DiagramLinks } from "./DiagramLinks.jsx";
-import { weakDiagrams } from "./data/questionDiagrams.js";
+import { weakDiagrams, diagramsFor } from "./data/questionDiagrams.js";
 
 const byId = (id) => QUIZ_QUESTIONS.find((q) => q.id === id) ?? QUIZ_QUESTIONS[0];
 
@@ -132,6 +132,13 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
         { optionCount: isMapQ ? 0 : q.options.length, showAnswer, isMapQ }
       );
       if (!action) return;
+      if (action.type === "diagram") {
+        const first = diagramsFor(q, regionOf(q))[0];
+        if (!first) return;
+        e.preventDefault();
+        window.location.hash = first.href.slice(1);
+        return;
+      }
       e.preventDefault();
       if (action.type === "option") handleOptionSelect(action.index);
       else nextQuestion();

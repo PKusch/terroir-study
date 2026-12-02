@@ -48,3 +48,9 @@ test("typing in a box never answers, and browser shortcuts are left alone", () =
   assert.equal(quizShortcut(ev("1", { metaKey: true }), asking), null);
   assert.equal(quizShortcut(ev("n", { altKey: true }), answered), null);
 });
+
+test("after an answer, D opens the diagram; before one, it does nothing", () => {
+  assert.deepEqual(quizShortcut({ key: "d" }, { optionCount: 4, showAnswer: true }), { type: "diagram" });
+  assert.equal(quizShortcut({ key: "d" }, { optionCount: 4, showAnswer: false }), null);
+  assert.equal(quizShortcut({ key: "d", targetTag: "INPUT" }, { optionCount: 4, showAnswer: true }), null);
+});

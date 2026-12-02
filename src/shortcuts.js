@@ -9,7 +9,8 @@
 
 const TYPING = new Set(["INPUT", "TEXTAREA", "SELECT"]);
 
-// Returns { type: "option", index } | { type: "next" } | null.
+// Returns { type: "option", index } | { type: "next" } | { type: "diagram" } | null.
+// D, after an answer, opens the diagram that explains it (when there is one).
 export function quizShortcut(event, { optionCount = 0, showAnswer = false, isMapQ = false } = {}) {
   if (event.ctrlKey || event.metaKey || event.altKey) return null;
   if (TYPING.has(event.targetTag)) return null;
@@ -17,6 +18,7 @@ export function quizShortcut(event, { optionCount = 0, showAnswer = false, isMap
 
   if (showAnswer) {
     if (key === "n" || key === "N") return { type: "next" };
+    if (key === "d" || key === "D") return { type: "diagram" };
     if (key === "Enter") {
       const onControl = event.targetTag === "BUTTON" || event.targetTag === "A" || event.targetRole === "button";
       return onControl ? null : { type: "next" };
