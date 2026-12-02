@@ -33,7 +33,8 @@ const STATS = [
   [Object.keys(REGIONS).length, "regions"],
   [placeCount, "places on the map"],
   [QUIZ_COUNT.toLocaleString("en-GB"), "quiz questions"],
-  [Object.keys(GRAPES).length, "grapes"]
+  [Object.keys(GRAPES).length, "grapes"],
+  [DIAGRAM_INDEX.reduce((n, p) => n + p.titles.length, 0), "diagrams"]
 ];
 
 const STATUS = {
