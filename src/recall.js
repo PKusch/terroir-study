@@ -25,3 +25,19 @@ export function loadKnown(storage = globalThis.localStorage) {
 export function saveKnown(known, storage = globalThis.localStorage) {
   try { storage?.setItem(KEY, JSON.stringify([...known])); } catch { /* storage full or blocked: keep going */ }
 }
+
+// The pages a deck covers, in order, for "test me on one page".
+export const pagesOf = (deck) => [...new Map(deck.map((c) => [c.part, c.page])).entries()].map(([part, page]) => ({ part, page }));
+export const onPage = (deck, part) => (part ? deck.filter((c) => c.part === part) : deck);
+
+// Keys: Space or Enter shows the line; then 1 or Y = knew it, 2 or N = not yet.
+// Typing in a box, or a key held with Ctrl, Cmd or Alt, does nothing.
+export function recallShortcut(event, shown) {
+  if (event.ctrlKey || event.metaKey || event.altKey) return null;
+  if (["INPUT", "TEXTAREA", "SELECT"].includes(event.targetTag)) return null;
+  const k = event.key;
+  if (!shown) return k === " " || k === "Enter" ? "show" : null;
+  if (k === "1" || k === "y" || k === "Y") return "knew";
+  if (k === "2" || k === "n" || k === "N") return "again";
+  return null;
+}

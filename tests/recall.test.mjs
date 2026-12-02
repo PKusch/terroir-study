@@ -29,3 +29,21 @@ test("what you knew is kept, and a broken store starts afresh", () => {
   mem.v = "{not json";
   assert.equal(loadKnown(mem).size, 0);
 });
+
+test("a deck can be narrowed to one page", async () => {
+  const { pagesOf, onPage } = await import("../src/recall.js");
+  const pages = pagesOf(deck);
+  assert.equal(pages[0].page, "Climate");
+  assert.ok(onPage(deck, "law").every((c) => c.part === "law"));
+  assert.equal(onPage(deck, null).length, deck.length);
+});
+
+test("keys: Space shows the line, then 1 or 2 marks it; typing does nothing", async () => {
+  const { recallShortcut } = await import("../src/recall.js");
+  assert.equal(recallShortcut({ key: " " }, false), "show");
+  assert.equal(recallShortcut({ key: "1" }, false), null);
+  assert.equal(recallShortcut({ key: "1" }, true), "knew");
+  assert.equal(recallShortcut({ key: "n" }, true), "again");
+  assert.equal(recallShortcut({ key: "1", targetTag: "INPUT" }, true), null);
+  assert.equal(recallShortcut({ key: "1", metaKey: true }, true), null);
+});
