@@ -62,7 +62,10 @@ export const REGION_DIAGRAMS = {
   bierzo: [["Steep slopes machines cannot work", ...V("Harvest: by hand or by machine")]],
   bairrada: [["Sparkling: the traditional method", ...SP("The traditional method, step by step")]],
   southernItaly: [["Altitude on Etna and Vulture", ...C("Altitude")]],
-  friuli: [["Warm days, cool nights", ...C("Day and night: diurnal range")]]
+  friuli: [["Warm days, cool nights", ...C("Day and night: diurnal range")]],
+  villany: [["South-facing slopes", ...C("Slope and aspect")]],
+  newYork: [["Very continental, moderated by lakes", ...C("Maritime or continental?")]],
+  niederosterreich: [["Sekt: Reserve made in the bottle", ...SP("The traditional method, step by step")]]
 };
 
 // Diagram title → the regions whose notes link to it, so a diagram can point
