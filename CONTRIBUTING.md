@@ -15,7 +15,8 @@ the region or question and what it should say, with a source if you have one.
   directly.
 - `src/*.jsx` is the screens. Every form field on them needs a name a screen
   reader can read out (a `<label htmlFor>`, an `aria-label`, or a label wrapped
-  round a tick box); a test checks this.
+  round a tick box); a test checks this. Another test fails if any file imports
+  a name it never uses, so drop an import along with its last use.
 - Exam practice that is not a region fact lives in its own file:
   `src/data/styles.js` for the Service and Food cards, `src/notedrill.js` for
   the tasting-note mistakes WSET lists, `src/lookalike.js` for which aroma
