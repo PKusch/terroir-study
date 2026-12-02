@@ -7,6 +7,9 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 2 December
+- **Shared links show a picture** of the home page, and say 15 countries, as the home page does.
+- **Keyboard:** clickable parts of diagrams (the vine, the grape, the label, the fortified wines) show a gold outline when reached with Tab.
+- The home page counts the diagrams with its other numbers, and **nine more regions** link to diagrams (58 in all), including Calatayud and Castilla y León to frost, Bairrada and Niederösterreich to the traditional method, and Villány to slope and aspect.
 - **Test me, by page:** the revision cards can be narrowed to one page (say, Wine law), answered with keys (Space to show, then 1 or 2), and each session counts toward your study streak. *Start again* clears only the page you are on.
 - **Diagrams to look at again:** under the quiz, the diagrams behind the answers you get wrong most, with your share right, each one click away.
 - **Press D** after a quiz answer to open the diagram that explains it.
