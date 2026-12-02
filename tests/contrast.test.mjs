@@ -1,0 +1,26 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, readdirSync } from "node:fs";
+
+// Small text needs a contrast of at least 4.5 to 1 against its background
+// (WCAG AA). These are the app's text colours and its darkest-to-lightest
+// dark backgrounds.
+const lum = (hex) => {
+  const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+};
+const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+const TEXT = ["#8e8479", "#9c815f", "#B8B0A0", "#D5D0C4", "#E8E4D9", "#C4A962"];
+const BACKGROUNDS = ["#141212", "#151310", "#101418", "#1f1c18"];
+
+test("every text colour reads at 4.5:1 or better on every dark background", () => {
+  for (const t of TEXT) for (const b of BACKGROUNDS) assert.ok(ratio(t, b) >= 4.5, `${t} on ${b}: ${ratio(t, b).toFixed(2)}`);
+});
+
+test("the two old, too-faint greys are gone from the screens", () => {
+  const files = [];
+  const walk = (dir) => { for (const f of readdirSync(new URL(dir, import.meta.url), { withFileTypes: true })) f.isDirectory() ? walk(`${dir}${f.name}/`) : files.push(`${dir}${f.name}`); };
+  walk("../src/");
+  const left = files.filter((f) => /#7a7268|#8B7355/i.test(readFileSync(new URL(f, import.meta.url), "utf8")));
+  assert.deepEqual(left, []);
+});
