@@ -57,3 +57,22 @@ export function diagramsFor(q, regionKey) {
   if (own && PAGE_OF[own]) return [link(own)];
   return (REGION_DIAGRAMS[regionKey] ?? []).filter(([, , , t]) => PAGE_OF[t]).map(([label, , , t]) => link(t, label));
 }
+
+// The diagrams behind the questions you get wrong most: each mapped question's
+// record counts towards its diagram. Lowest share right first; a diagram needs
+// at least `minAttempts` answers to be judged.
+export function weakDiagrams(questions, progress, minAttempts = 2) {
+  const totals = {};
+  for (const q of questions) {
+    const title = QUESTION_DIAGRAMS[q.id];
+    const r = progress?.[q.id];
+    if (!title || !PAGE_OF[title] || !r?.attempts) continue;
+    const t = totals[title] ?? (totals[title] = { title, attempts: 0, correct: 0, ...link(title) });
+    t.attempts += r.attempts;
+    t.correct += r.correct ?? 0;
+  }
+  return Object.values(totals)
+    .filter((t) => t.attempts >= minAttempts)
+    .map((t) => ({ ...t, accuracy: t.correct / t.attempts }))
+    .sort((a, b) => a.accuracy - b.accuracy || b.attempts - a.attempts || a.title.localeCompare(b.title));
+}
