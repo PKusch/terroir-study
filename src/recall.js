@@ -41,3 +41,10 @@ export function recallShortcut(event, shown) {
   if (k === "2" || k === "n" || k === "N") return "again";
   return null;
 }
+
+// "The diagrams I get wrong": cards whose diagram is behind quiz answers you
+// get wrong (below 75% right), weakest first.
+export function weakCards(deck, weak) {
+  const order = new Map(weak.filter((w) => w.accuracy < 0.75).map((w, i) => [w.title, i]));
+  return deck.filter((c) => order.has(c.title)).sort((a, b) => order.get(a.title) - order.get(b.title));
+}

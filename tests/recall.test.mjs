@@ -47,3 +47,10 @@ test("keys: Space shows the line, then 1 or 2 marks it; typing does nothing", as
   assert.equal(recallShortcut({ key: "1", targetTag: "INPUT" }, true), null);
   assert.equal(recallShortcut({ key: "1", metaKey: true }, true), null);
 });
+
+test("cards for the diagrams you get wrong, weakest first", async () => {
+  const { weakCards } = await import("../src/recall.js");
+  const weak = [{ title: "Altitude", accuracy: 0.2 }, { title: "Carbonic maceration", accuracy: 0.5 }, { title: "Oak: size, age and toast", accuracy: 0.9 }];
+  assert.deepEqual(weakCards(deck, weak).map((c) => c.title), ["Altitude", "Carbonic maceration"]);
+  assert.deepEqual(weakCards(deck, []), []);
+});
