@@ -336,7 +336,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
 
       {!isMapQ && !showAnswer && (
         <div style={{ fontSize: "11px", color: "#7a7268", marginTop: "-6px", marginBottom: "12px" }}>
-          Keys: 1 to {q.options.length} to answer, then Enter for the next question.
+          Keys: 1 to {q.options.length} to answer, then Enter for the next question, or D to open the diagram that explains it.
         </div>
       )}
 
