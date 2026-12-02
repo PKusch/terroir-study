@@ -1,14 +1,18 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, lazy, Suspense } from "react";
+
+// Each topic's diagrams load when that topic is first opened, so opening
+// Principles does not download all of them at once.
+const ClimateVisuals = lazy(() => import("./climate/ClimateVisuals.jsx").then((m) => ({ default: m.ClimateVisuals })));
+const WinemakingVisuals = lazy(() => import("./winemaking/WinemakingVisuals.jsx").then((m) => ({ default: m.WinemakingVisuals })));
+const ViticultureVisuals = lazy(() => import("./viticulture/ViticultureVisuals.jsx").then((m) => ({ default: m.ViticultureVisuals })));
+const LawVisuals = lazy(() => import("./law/LawVisuals.jsx").then((m) => ({ default: m.LawVisuals })));
+const TopicVisuals = lazy(() => import("./topics/TopicVisuals.jsx").then((m) => ({ default: m.TopicVisuals })));
+const RevisionSheet = lazy(() => import("./RevisionSheet.jsx").then((m) => ({ default: m.RevisionSheet })));
+const loading = <p style={{ color: "#9c815f", fontSize: "13px" }}>Loading the diagrams…</p>;
 import { subFromHash, scrollToFigure } from "./tabs.js";
 import { PRINCIPLES } from "./data/principles.js";
 import { UnitsCalculator } from "./UnitsCalculator.jsx";
-import { ClimateVisuals } from "./climate/ClimateVisuals.jsx";
-import { WinemakingVisuals } from "./winemaking/WinemakingVisuals.jsx";
-import { ViticultureVisuals } from "./viticulture/ViticultureVisuals.jsx";
 import { SectionCards } from "./SectionCards.jsx";
-import { LawVisuals } from "./law/LawVisuals.jsx";
-import { TopicVisuals } from "./topics/TopicVisuals.jsx";
-import { RevisionSheet } from "./RevisionSheet.jsx";
 import { SECTION_VISUALS } from "./data/sectionVisuals.js";
 
 // ─── Principles ──────────────────────────────────────────────────────────────
@@ -49,19 +53,21 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
   if (id === "revise") return (
     <div>
       <TopicPills id={id} setId={setId} />
-      <RevisionSheet />
+      <Suspense fallback={loading}><RevisionSheet /></Suspense>
     </div>
   );
   return (
     <div>
       <TopicPills id={id} setId={setId} />
       <p style={{ color: "#B8B0A0", fontSize: "14px", lineHeight: 1.6, margin: "0 0 14px" }}>{topic.intro}</p>
+      <Suspense fallback={loading}>
       <TopicVisuals topic={topic.id} />
       {topic.tool === "units" && <UnitsCalculator />}
       {topic.tool === "viticulture" && <ViticultureVisuals onQuiz={onQuizTopic ? () => onQuizTopic("Vineyard") : null} />}
       {topic.tool === "climate" && <ClimateVisuals onQuiz={onQuizTopic ? () => onQuizTopic("Vineyard") : null} />}
       {topic.tool === "law" && <LawVisuals onQuiz={onQuizTopic ? () => onQuizTopic("Law") : null} />}
       {topic.tool === "winemaking" && <WinemakingVisuals onQuiz={onQuizTopic ? () => onQuizTopic("Winery") : null} />}
+      </Suspense>
 
       {SECTION_VISUALS[topic.id] ? <SectionCards topic={topic} /> : (
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "12px" }}>
