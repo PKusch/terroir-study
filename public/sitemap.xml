@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The app is one page; its tabs live after # in the address, so the page
+     itself is the only address search engines need. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://pkusch.github.io/terroir-study/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+</urlset>
