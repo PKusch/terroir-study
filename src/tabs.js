@@ -15,7 +15,14 @@ export function scrollToFigure() {
   if (typeof window === "undefined") return;
   const last = window.location.hash.split("/").pop();
   if (!last.startsWith("fig-")) return;
-  setTimeout(() => document.getElementById(last)?.scrollIntoView({ block: "start" }), 60);
+  // The diagram may still be loading: look for it for up to three seconds.
+  let tries = 0;
+  const look = () => {
+    const el = document.getElementById(last);
+    if (el) el.scrollIntoView({ block: "start" });
+    else if (++tries < 30) setTimeout(look, 100);
+  };
+  setTimeout(look, 60);
 }
 export function subFromHash(hash) {
   const parts = String(hash ?? "").replace(/^#/, "").split("/");
