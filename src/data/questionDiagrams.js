@@ -49,7 +49,7 @@ export const QUESTION_DIAGRAMS = {
 const PAGE_OF = {};
 for (const p of DIAGRAM_INDEX) for (const t of p.titles) PAGE_OF[t] = p;
 const slug = (title) => "fig-" + title.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-const link = (title, label = title) => ({ label, href: `#${PAGE_OF[title].tab}/${PAGE_OF[title].part}/${slug(title)}` });
+const link = (title, label = title) => ({ label, title, href: `#${PAGE_OF[title].tab}/${PAGE_OF[title].part}/${slug(title)}` });
 
 // The diagram links to offer after a question: its own, or its region's.
 export function diagramsFor(q, regionKey) {

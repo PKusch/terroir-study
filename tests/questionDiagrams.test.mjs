@@ -51,3 +51,9 @@ test("weak diagrams: the ones behind your wrong answers come first", async () =>
   assert.ok(!w.some((x) => x.title === "How the rules grew"), "one answer is not enough to judge");
   assert.ok(w[0].href.startsWith("#principles/winemaking/"));
 });
+
+test("every diagram an answer links to has a line to remember", async () => {
+  const { rememberFor } = await import("../src/data/rememberLookup.js");
+  for (const title of new Set(Object.values(QUESTION_DIAGRAMS))) assert.ok(rememberFor(title), title);
+  assert.equal(rememberFor("No such diagram"), null);
+});
