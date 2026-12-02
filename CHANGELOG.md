@@ -6,6 +6,11 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 2 December
+- **Test me, by page:** the revision cards can be narrowed to one page (say, Wine law), answered with keys (Space to show, then 1 or 2), and each session counts toward your study streak. *Start again* clears only the page you are on.
+- **Diagrams to look at again:** under the quiz, the diagrams behind the answers you get wrong most, with your share right, each one click away.
+- **Press D** after a quiz answer to open the diagram that explains it.
+
 ### 1 December
 - **Test me:** the revision sheet can turn its 59 lines into cards: see a diagram's title, say the line, then check. Cards you knew are set aside; the rest come round again. They are kept in your backup file too.
 - **More answers link to diagrams:** 21 service and food questions and 27 sparkling and fortified ones now open the Styles diagram that explains them (the solera, Port's families, the traditional method and more).
