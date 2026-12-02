@@ -435,7 +435,7 @@ npm run dev
 - [x] Vineyard, Winery and Law quizzes, 2026-11-27 to 29: 144 questions on viticulture, winemaking and wine law, each with its own filter and a button at the end of its page
 - [x] Faster first load, 2026-11-29 and 30: each tab is downloaded when first opened, so the home page needs about a third of what it did (164 KB instead of 480 KB, compressed)
 - [x] Works offline and installs on a phone, 2026-11-30; a preview picture for shared links and a sitemap, 2026-12-02
-- [x] Answers link to diagrams, and a revision sheet, 2026-12-01: quiz and mock-exam answers open the diagram that explains them (now including service, sparkling and fortified questions); all 59 lines to remember on one page you can print, or test yourself on as cards (one page at a time if you like, with keys, counted in your study streak)
+- [x] Answers link to diagrams, and a revision sheet, 2026-12-01: quiz and mock-exam answers open the diagram that explains them (now including service, sparkling and fortified questions); all 59 lines to remember on one page you can print, or test yourself on as cards (one page at a time, or just the diagrams behind the quiz answers you get wrong, with keys, counted in your study streak)
 - [x] Diagram index on the home page, 2026-11-30: all 59 diagrams, each one click away, a diagram of the day, and 49 regions linked both ways to the diagrams that explain them
 - [x] Sub-region drill-down maps (Zoom into any region: 439 places marked across 77 regions)
 - [x] Fortified wines: Madeira as its own region, Port, Sherry, the Vins Doux Naturels, Marsala and Rutherglen Muscat, with a *Fortified* filter in the quiz and the mock exam
