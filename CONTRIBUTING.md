@@ -13,6 +13,8 @@ the region or question and what it should say, with a source if you have one.
 - `src/*.js` is the pure logic — quiz progress and spaced repetition, the taste
   marker, backups, the map maths — with no React or browser, so it is tested
   directly.
+- Colours: small text must read at 4.5 to 1 or better on the dark
+  backgrounds. Use the shades in `src/Figure.jsx` (`ink`); a test checks them.
 - `src/*.jsx` is the screens. Every form field on them needs a name a screen
   reader can read out (a `<label htmlFor>`, an `aria-label`, or a label wrapped
   round a tick box); a test checks this. Another test fails if any file imports
