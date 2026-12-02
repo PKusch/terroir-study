@@ -1,6 +1,7 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { REMEMBER } from "./data/remember.js";
-import { buildDeck, toLearn, answer, loadKnown, saveKnown } from "./recall.js";
+import { buildDeck, toLearn, answer, loadKnown, saveKnown, pagesOf, onPage, recallShortcut } from "./recall.js";
+import { markStudied } from "./studyplan.js";
 import { figureId } from "./Figure.jsx";
 
 // One card at a time: the diagram's title, then its line to remember.
@@ -8,9 +9,13 @@ const gold = "#C4A962";
 const btn = (main) => ({ background: main ? gold : "none", color: main ? "#1a1a1a" : "#B8B0A0", border: main ? "none" : "1px solid #3a3530", borderRadius: "6px", padding: "8px 16px", fontSize: "13px", fontWeight: main ? 600 : 400, cursor: "pointer" });
 
 export const RecallCards = () => {
-  const deck = useMemo(() => buildDeck(REMEMBER), []);
+  const all = useMemo(() => buildDeck(REMEMBER), []);
+  const pages = useMemo(() => pagesOf(all), [all]);
+  const [part, setPart] = useState(null);
+  const deck = useMemo(() => onPage(all, part), [all, part]);
   const [known, setKnown] = useState(() => loadKnown());
-  const [queue, setQueue] = useState(() => toLearn(deck, loadKnown()));
+  const [queue, setQueue] = useState(() => toLearn(all, loadKnown()));
+  const pick = (p) => { setPart(p); setQueue(toLearn(onPage(all, p), known)); setShown(false); };
   const [shown, setShown] = useState(false);
   const card = queue[0];
   const mark = (knewIt) => {
@@ -19,16 +24,42 @@ export const RecallCards = () => {
     setKnown(next.known);
     saveKnown(next.known);
     setShown(false);
+    markStudied();
   };
-  const restart = () => { const empty = new Set(); saveKnown(empty); setKnown(empty); setQueue(toLearn(deck, empty)); setShown(false); };
+  // Space shows the line; 1 or Y, 2 or N answer it.
+  useEffect(() => {
+    const onKey = (e) => {
+      if (!queue[0]) return;
+      const act = recallShortcut({ key: e.key, ctrlKey: e.ctrlKey, metaKey: e.metaKey, altKey: e.altKey, targetTag: e.target?.tagName }, shown);
+      if (!act) return;
+      e.preventDefault();
+      if (act === "show") setShown(true);
+      else mark(act === "knew");
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+  // Start again clears only the cards on show (one page, or every page).
+  const restart = () => {
+    const keep = new Set([...known].filter((k) => !deck.some((c) => c.key === k)));
+    saveKnown(keep); setKnown(keep); setQueue(toLearn(deck, keep)); setShown(false);
+  };
+  const knownHere = deck.filter((c) => known.has(c.key)).length;
   return (
     <div style={{ maxWidth: "640px", margin: "0 auto" }}>
+      <label htmlFor="recall-page" style={{ display: "block", fontSize: "12px", color: "#8B7355", marginBottom: "8px" }}>
+        Cards from{" "}
+        <select id="recall-page" value={part ?? ""} onChange={(e) => pick(e.target.value || null)} style={{ background: "#1f1c18", color: "#D5D0C4", border: "1px solid #3a3530", borderRadius: "4px", padding: "2px 6px", fontSize: "12px" }}>
+          <option value="">every page</option>
+          {pages.map((p) => <option key={p.part} value={p.part}>{p.page}</option>)}
+        </select>
+      </label>
       <div style={{ display: "flex", justifyContent: "space-between", fontSize: "12px", color: "#8B7355", marginBottom: "8px" }}>
-        <span aria-live="polite">{known.size} of {deck.length} known</span>
+        <span aria-live="polite">{knownHere} of {deck.length} known</span>
         <button onClick={restart} style={{ ...btn(false), padding: "2px 10px", fontSize: "11px" }}>Start again</button>
       </div>
       <div style={{ height: "6px", background: "#2a2520", borderRadius: "3px", marginBottom: "14px" }} aria-hidden="true">
-        <div style={{ width: `${(known.size / deck.length) * 100}%`, height: "100%", background: gold, borderRadius: "3px", transition: "width 0.3s" }} />
+        <div style={{ width: `${(knownHere / deck.length) * 100}%`, height: "100%", background: gold, borderRadius: "3px", transition: "width 0.3s" }} />
       </div>
       {!card ? (
         <div style={{ background: "#1f1c18", border: `1px solid ${gold}`, borderRadius: "10px", padding: "24px", textAlign: "center", color: "#D5D0C4" }}>
@@ -41,7 +72,7 @@ export const RecallCards = () => {
           <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "26px", color: "#E8E4D9", margin: "4px 0 10px" }}>{card.title}</div>
           {!shown ? (
             <>
-              <p style={{ fontSize: "13px", color: "#B8B0A0", margin: "0 0 14px" }}>What is the line to remember? Say it to yourself, then check.</p>
+              <p style={{ fontSize: "13px", color: "#B8B0A0", margin: "0 0 14px" }}>What is the line to remember? Say it to yourself, then check. (Keys: Space to show, then 1 if you knew it, 2 if not.)</p>
               <button onClick={() => setShown(true)} style={btn(true)}>Show the line</button>
             </>
           ) : (
