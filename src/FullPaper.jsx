@@ -92,7 +92,7 @@ export const FullPaper = () => {
 
   const clock = (
     <div style={{ position: "sticky", top: 0, zIndex: 2, background: "#141210", borderBottom: "1px solid #2a2520", padding: "8px 0", marginBottom: "12px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
-      <span style={{ fontSize: "12px", color: "#8B7355" }}>
+      <span style={{ fontSize: "12px", color: "#9c815f" }}>
         {phase === "mcq" ? `Part 1: multiple choice · ${answered} of ${paper.mcq.entries.length} answered` : "Part 2: written questions"}
       </span>
       <span role="timer" aria-label="Time left" style={{ fontSize: "16px", fontWeight: 600, fontVariantNumeric: "tabular-nums", color: remaining < 600 ? "#C47B7B" : gold }}>
@@ -150,13 +150,13 @@ export const FullPaper = () => {
                     <p style={{ fontSize: "14px", color: "#E8E4D9", lineHeight: 1.5, margin: 0 }}><b style={{ color: gold }}>{p.letter}.</b> {p.question}</p>
                     <span style={{ fontSize: "12px", color: gold, whiteSpace: "nowrap" }}>{p.marks} marks</span>
                   </div>
-                  <p style={{ fontSize: "12px", color: "#8B7355", margin: "4px 0 8px" }}><b style={{ color: gold }}>{p.command}</b>: {COMMAND_WORDS[p.command]}</p>
+                  <p style={{ fontSize: "12px", color: "#9c815f", margin: "4px 0 8px" }}><b style={{ color: gold }}>{p.command}</b>: {COMMAND_WORDS[p.command]}</p>
                   <label htmlFor={`paper-${key}`} className="visually-hidden">Your answer to question {n + 1}, part {p.letter}</label>
                   <textarea id={`paper-${key}`} rows={3} value={writtenAnswers[key] ?? ""}
                     onChange={(e) => setWrittenAnswers((a) => ({ ...a, [key]: e.target.value }))}
                     placeholder={`Aim for ${p.marks} clear points.`}
                     style={{ width: "100%", boxSizing: "border-box", background: "#141210", color: "#E8E4D9", border: "1px solid #3a3530", borderRadius: "6px", padding: "10px", fontSize: "14px", lineHeight: 1.6, fontFamily: "inherit", resize: "vertical" }} />
-                  <div style={{ fontSize: "11px", color: "#8B7355", marginTop: "4px" }}>{wordCount(writtenAnswers[key])} words</div>
+                  <div style={{ fontSize: "11px", color: "#9c815f", marginTop: "4px" }}>{wordCount(writtenAnswers[key])} words</div>
                 </div>
               );
             })}
@@ -194,7 +194,7 @@ export const FullPaper = () => {
             {verdict.passed ? "Both parts passed." : "Each part has to reach 55% on its own."}
           </div>
         </div>
-        <div style={{ fontSize: "12px", color: "#8B7355", marginTop: "6px" }}>
+        <div style={{ fontSize: "12px", color: "#9c815f", marginTop: "6px" }}>
           Time used: {formatClock(usedSeconds)} of {formatClock(PAPER_SECONDS)}. The written score rises as you tick the points below.
         </div>
       </div>
@@ -207,9 +207,9 @@ export const FullPaper = () => {
             <div key={p.letter} style={card}>
               <p style={{ fontSize: "14px", color: "#E8E4D9", lineHeight: 1.5, margin: "0 0 6px" }}><b style={{ color: gold }}>{p.letter}.</b> {p.question} <span style={{ color: gold, fontSize: "12px" }}>({p.marks} marks)</span></p>
               <div style={{ fontSize: "13px", color: "#B8B0A0", lineHeight: 1.5, whiteSpace: "pre-wrap", borderLeft: "2px solid #3a3530", paddingLeft: "10px", margin: "0 0 8px" }}>
-                {writtenAnswers[`${n}-${p.letter}`]?.trim() || <em style={{ color: "#7a7268" }}>No answer written.</em>}
+                {writtenAnswers[`${n}-${p.letter}`]?.trim() || <em style={{ color: "#8e8479" }}>No answer written.</em>}
               </div>
-              <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#8B7355", marginBottom: "6px" }}>Model answer: any {p.marks} of these points</div>
+              <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#9c815f", marginBottom: "6px" }}>Model answer: any {p.marks} of these points</div>
               <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                 {p.points.map((pt, i) => (
                   <li key={i} style={{ marginBottom: "6px" }}>
@@ -241,7 +241,7 @@ export const FullPaper = () => {
       )}
 
       <button onClick={() => setPhase("setup")} style={button}>Start another paper</button>
-      <p style={{ fontSize: "11px", color: "#7a7268", marginTop: "10px" }}>Out of {50 + WRITTEN_TOTAL} marks in all, but WSET judges each part separately.</p>
+      <p style={{ fontSize: "11px", color: "#8e8479", marginTop: "10px" }}>Out of {50 + WRITTEN_TOTAL} marks in all, but WSET judges each part separately.</p>
     </div>
   );
 };

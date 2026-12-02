@@ -25,7 +25,7 @@ export const SectionCards = ({ topic }) => {
   return (
     <div>
       <h3 style={{ fontFamily: serif, fontSize: "22px", color: "#E8E4D9", margin: "6px 0 2px", fontWeight: 600 }}>In short</h3>
-      <p style={{ fontSize: "12px", color: "#8B7355", margin: "0 0 10px" }}>The page on one screen. Each card links back to its diagrams.</p>
+      <p style={{ fontSize: "12px", color: "#9c815f", margin: "0 0 10px" }}>The page on one screen. Each card links back to its diagrams.</p>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "12px" }}>
         {topic.sections.map((s) => {
           const v = map[s.title] ?? {};
@@ -40,7 +40,7 @@ export const SectionCards = ({ topic }) => {
               </ul>
               {v.see?.length > 0 && (
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "5px", marginTop: "8px", alignItems: "center" }}>
-                  <span style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#8B7355" }}>See it</span>
+                  <span style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#9c815f" }}>See it</span>
                   {v.see.map((t) => (
                     <button key={t} onClick={() => jump(t)} style={{ background: "none", border: "1px solid #3a3530", color: gold, padding: "2px 8px", borderRadius: "10px", fontSize: "11px", cursor: "pointer" }}>{t} ↑</button>
                   ))}

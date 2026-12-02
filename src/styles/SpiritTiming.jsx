@@ -40,8 +40,8 @@ export const SpiritTiming = () => {
               <text x="12" y={y + 5} fontSize="13" fill={sel ? gold : ink.head} fontFamily="'Source Sans 3', sans-serif">{v.name}</text>
               <line x1={L} x2={W - R} y1={y} y2={y} stroke="#2a2520" strokeWidth="2" />
               {v.at[0] === v.at[1]
-                ? <circle cx={x(v.at[0])} cy={y} r="8" fill={sel ? gold : "#8B7355"} />
-                : <rect x={x(v.at[0])} y={y - 7} width={x(v.at[1]) - x(v.at[0])} height="14" rx="7" fill={sel ? gold : "#8B7355"} />}
+                ? <circle cx={x(v.at[0])} cy={y} r="8" fill={sel ? gold : "#9c815f"} />
+                : <rect x={x(v.at[0])} y={y - 7} width={x(v.at[1]) - x(v.at[0])} height="14" rx="7" fill={sel ? gold : "#9c815f"} />}
             </g>
           );
         })}

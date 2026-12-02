@@ -33,7 +33,7 @@ export const NewWorldMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "
     </defs>
 
     {NEW_WORLD_TILES.map((t) => {
-      const region = REGIONS[t.key] ?? { name: t.key, color: "#8B7355" };
+      const region = REGIONS[t.key] ?? { name: t.key, color: "#9c815f" };
       const isActive = activeRegion === t.key;
         // With the weak-spot view on, each region takes its accuracy colour.
         const tone = heat ? heat[t.key] ?? "#4A4540" : region.color;
@@ -48,11 +48,11 @@ export const NewWorldMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "
             ))}
             {t.line && <path d={t.line} fill="none" stroke="#B8B0A0" strokeWidth="0.8" strokeDasharray="2,2" opacity="0.7" />}
             <circle cx={t.city.at[0]} cy={t.city.at[1]} r="2.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.2" />
-            <text x={t.city.at[0] + 5} y={t.city.at[1] + 3} fontSize="6.5" fill="#8B7355" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">{t.city.name}</text>
+            <text x={t.city.at[0] + 5} y={t.city.at[1] + 3} fontSize="6.5" fill="#9c815f" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">{t.city.name}</text>
             <path
               d={t.wine}
               fill={isActive ? tone : tone + dim}
-              stroke={isActive ? region.color : "#8B7355"}
+              stroke={isActive ? region.color : "#9c815f"}
               strokeWidth={isActive ? 2.5 : 1}
               strokeLinejoin="round"
               style={{ cursor: "pointer", transition: "all 0.3s ease", filter: isActive ? "url(#glowNewWorld)" : "none" }}
@@ -76,7 +76,7 @@ export const NewWorldMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "
             <text
               x={t.label[0]}
               y={t.label[1]}
-              fill={isActive ? region.color : "#8B7355"}
+              fill={isActive ? region.color : "#9c815f"}
               fontSize="10"
               fontFamily={serif}
               fontWeight={isActive ? "700" : "500"}

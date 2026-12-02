@@ -30,7 +30,7 @@ export const Bottle = () => {
             <rect x="0" y={top} width="160" height={310 - top} fill="#7E2F4E" style={{ transition: "y 0.3s, height 0.3s" }} />
             <line x1="0" x2="160" y1={top} y2={top} stroke={gold} strokeWidth="2" />
           </g>
-          <path d={BOTTLE} fill="none" stroke="#8B7355" strokeWidth="2" />
+          <path d={BOTTLE} fill="none" stroke="#9c815f" strokeWidth="2" />
           <text x="80" y={Math.min(300, top + 24)} textAnchor="middle" fontSize="22" fontWeight="700" fill="#fff" fontFamily="'Source Sans 3', sans-serif">{pct}%</text>
         </svg>
         <div>

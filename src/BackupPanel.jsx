@@ -81,7 +81,7 @@ export const BackupPanel = ({ onRestored }) => {
 
   return (
     <footer style={{ maxWidth: "900px", margin: "0 auto", padding: "16px 20px 32px", borderTop: "1px solid #2a2520" }}>
-      <div style={{ fontSize: "10px", color: "#8B7355", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "6px" }}>
+      <div style={{ fontSize: "10px", color: "#9c815f", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "6px" }}>
         Your progress
       </div>
       <div style={{ fontSize: "12px", color: "#B8B0A0", lineHeight: "1.6", marginBottom: "10px" }}>
@@ -93,7 +93,7 @@ export const BackupPanel = ({ onRestored }) => {
         <button onClick={() => fileInput.current?.click()} style={quietButton}>Restore from file</button>
         <input ref={fileInput} type="file" accept=".json,application/json" onChange={choose}
           style={{ display: "none" }} aria-label="Choose a progress file to restore" />
-        <span style={{ fontSize: "11px", color: "#7a7268" }}>{lastBackupLabel(last)}</span>
+        <span style={{ fontSize: "11px", color: "#8e8479" }}>{lastBackupLabel(last)}</span>
       </div>
 
       {pending && (

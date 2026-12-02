@@ -51,7 +51,7 @@ export const Fermentation = () => {
       </div>
       <div style={{ display: "grid", gridTemplateColumns: "minmax(90px, 120px) 1fr", gap: "16px", alignItems: "center" }}>
         <svg viewBox="0 0 100 140" role="img" aria-label={`A tank: ${end.sugar.toFixed(0)} grams of sugar per litre left, ${end.alcohol.toFixed(1)} percent alcohol.`} style={{ width: "100%", height: "auto" }}>
-          <rect x="15" y="10" width="70" height="120" rx="8" fill="#151310" stroke="#8B7355" strokeWidth="2" />
+          <rect x="15" y="10" width="70" height="120" rx="8" fill="#151310" stroke="#9c815f" strokeWidth="2" />
           <rect x="19" y={130 - 4 - (end.sugar / SUGAR_MAX) * 112} width="62" height={(end.sugar / SUGAR_MAX) * 112} fill={gold} opacity="0.75" />
           {Array.from({ length: how === "fortify" ? 0 : bubbles }, (_, i) => (
             <circle key={i} cx={[30, 62, 44, 72, 34, 56, 70, 40, 60][i]} cy={[110, 96, 80, 64, 52, 40, 112, 28, 22][i]} r={2 + (i % 3)} fill="none" stroke="#cfd8dc" opacity="0.7" />

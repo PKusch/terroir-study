@@ -36,7 +36,7 @@ export const StylesPanel = ({ onStudyRegion }) => {
             padding: "6px 14px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em",
             textTransform: "uppercase", cursor: "pointer",
             background: f.id === family.id ? gold : "transparent",
-            color: f.id === family.id ? "#1a1a1a" : "#8B7355",
+            color: f.id === family.id ? "#1a1a1a" : "#9c815f",
             border: f.id === family.id ? "none" : "1px solid #2a2520",
             fontWeight: f.id === family.id ? "600" : "400"
           }}>{f.label}</button>
@@ -52,7 +52,7 @@ export const StylesPanel = ({ onStudyRegion }) => {
             <dl style={{ margin: 0 }}>
               {Object.entries(item.rows).map(([k, v]) => (
                 <div key={k} style={{ marginBottom: "8px" }}>
-                  <dt style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#8B7355" }}>{k}</dt>
+                  <dt style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#9c815f" }}>{k}</dt>
                   <dd style={{ margin: "2px 0 0", fontSize: "13px", lineHeight: 1.5, color: "#D5D0C4" }}>{v}</dd>
                 </div>
               ))}

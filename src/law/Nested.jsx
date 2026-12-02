@@ -3,7 +3,7 @@ import { NESTS } from "./data.js";
 import { Figure, Choice, gold, ink } from "../Figure.jsx";
 
 // Places inside places: each country's system, as boxes inside boxes.
-const SHADES = ["#2a2520", "#3a3226", "#5a4a30", "#8B7355", "#C4A962"];
+const SHADES = ["#2a2520", "#3a3226", "#5a4a30", "#9c815f", "#C4A962"];
 
 export const Nested = () => {
   const [id, setId] = useState(NESTS.examples[0].id);

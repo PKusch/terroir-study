@@ -18,7 +18,7 @@ const BARS = [
 
 const Bunch = ({ colour, x }) => (
   <g transform={`translate(${x},10)`}>
-    <path d="M30 0 L30 12" stroke="#8B7355" strokeWidth="3" />
+    <path d="M30 0 L30 12" stroke="#9c815f" strokeWidth="3" />
     {[[18, 18], [30, 18], [42, 18], [12, 30], [24, 30], [36, 30], [48, 30], [18, 42], [30, 42], [42, 42], [24, 54], [36, 54], [30, 66]].map(([cx, cy], i) => (
       <circle key={i} cx={cx} cy={cy} r="7" fill={colour} stroke="#1a1a1a" strokeWidth="1" />
     ))}

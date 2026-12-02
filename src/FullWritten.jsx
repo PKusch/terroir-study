@@ -10,7 +10,7 @@ const card = { background: "#1f1c18", border: "1px solid #2a2520", borderRadius:
 const pill = (on) => ({
   padding: "4px 10px", borderRadius: "4px", fontSize: "10px", letterSpacing: "0.08em",
   textTransform: "uppercase", cursor: "pointer",
-  background: on ? gold : "transparent", color: on ? "#1a1a1a" : "#8B7355",
+  background: on ? gold : "transparent", color: on ? "#1a1a1a" : "#9c815f",
   border: on ? "none" : "1px solid #2a2520", fontWeight: on ? "600" : "400"
 });
 const button = {
@@ -67,7 +67,7 @@ export const FullWritten = ({ onStudyRegion }) => {
       </div>
 
       <div style={card}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#8B7355" }}>
+        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#9c815f" }}>
           {countryOf(q.regionKey)} · Question ({TOTAL} marks)
         </div>
         <h3 style={{ fontFamily: serif, fontSize: "22px", color: "#E8E4D9", margin: "6px 0 4px", fontWeight: 600 }}>{q.name}</h3>
@@ -81,7 +81,7 @@ export const FullWritten = ({ onStudyRegion }) => {
             </p>
             <span style={{ fontSize: "12px", color: gold, whiteSpace: "nowrap" }}>{p.marks} marks</span>
           </div>
-          <p style={{ fontSize: "12px", color: "#8B7355", margin: "4px 0 8px" }}>
+          <p style={{ fontSize: "12px", color: "#9c815f", margin: "4px 0 8px" }}>
             <b style={{ color: gold }}>{p.command}</b>: {COMMAND_WORDS[p.command]}
           </p>
           <label htmlFor={`full-${p.letter}`} className="visually-hidden">Your answer to part {p.letter}</label>
@@ -97,11 +97,11 @@ export const FullWritten = ({ onStudyRegion }) => {
               lineHeight: 1.6, fontFamily: "inherit", resize: "vertical"
             }}
           />
-          <div style={{ fontSize: "11px", color: "#8B7355", marginTop: "4px" }}>{wordCount(answers[p.letter])} words</div>
+          <div style={{ fontSize: "11px", color: "#9c815f", marginTop: "4px" }}>{wordCount(answers[p.letter])} words</div>
 
           {shown && (
             <div style={{ marginTop: "10px", borderTop: "1px solid #2a2520", paddingTop: "10px" }}>
-              <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#8B7355", marginBottom: "8px" }}>
+              <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#9c815f", marginBottom: "8px" }}>
                 Model answer: any {p.marks} of these points
               </div>
               <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>

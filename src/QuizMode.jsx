@@ -194,7 +194,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
               padding: "4px 10px", borderRadius: "4px", fontSize: "10px", letterSpacing: "0.08em",
               textTransform: "uppercase", cursor: "pointer", transition: "all 0.15s",
               background: filter === c ? "#C4A962" : "transparent",
-              color: filter === c ? "#1a1a1a" : "#8B7355",
+              color: filter === c ? "#1a1a1a" : "#9c815f",
               border: filter === c ? "none" : "1px solid #2a2520",
               fontWeight: filter === c ? "600" : "400"
             }}
@@ -210,7 +210,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
             marginLeft: "auto", padding: "4px 10px", borderRadius: "4px", fontSize: "10px", letterSpacing: "0.08em",
             textTransform: "uppercase", cursor: "pointer", transition: "all 0.15s",
             background: dueOnly ? "#7BC47B" : "transparent",
-            color: dueOnly ? "#1a1a1a" : "#8B7355",
+            color: dueOnly ? "#1a1a1a" : "#9c815f",
             border: dueOnly ? "none" : "1px solid #2a2520",
             fontWeight: dueOnly ? "600" : "400"
           }}
@@ -219,7 +219,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
         </button>
       </div>
       {dueOnly && fellBack && (
-        <div style={{ fontSize: "11px", color: "#8B7355", marginBottom: "8px" }}>
+        <div style={{ fontSize: "11px", color: "#9c815f", marginBottom: "8px" }}>
           Nothing is due for review in this set yet, so every question is in play.
         </div>
       )}
@@ -245,7 +245,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
         <span style={{ display: "flex", gap: "6px" }}>
           <button onClick={resetQuiz} style={quietButton}>Reset</button>
           <button onClick={clickClear} title="Forget every answer you have given so far. Save a progress file first if you may want them back."
-            style={clearArmed ? { ...quietButton, color: "#C47B7B", borderColor: "#7a4a4a" } : { ...quietButton, color: "#7a7268", borderColor: "#2a2620" }}>
+            style={clearArmed ? { ...quietButton, color: "#C47B7B", borderColor: "#7a4a4a" } : { ...quietButton, color: "#8e8479", borderColor: "#2a2620" }}>
             {clearArmed ? "Click again to clear" : "Clear progress"}
           </button>
         </span>
@@ -335,7 +335,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
       )}
 
       {!isMapQ && !showAnswer && (
-        <div style={{ fontSize: "11px", color: "#7a7268", marginTop: "-6px", marginBottom: "12px" }}>
+        <div style={{ fontSize: "11px", color: "#8e8479", marginTop: "-6px", marginBottom: "12px" }}>
           Keys: 1 to {q.options.length} to answer, then Enter for the next question, or D to open the diagram that explains it.
         </div>
       )}
@@ -408,7 +408,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
                   color: "#D5D0C4", textAlign: "left", fontFamily: "inherit"
                 }}
               >
-                <span>{w.name} <span style={{ color: "#8B7355", fontSize: "10px" }}>· study →</span></span>
+                <span>{w.name} <span style={{ color: "#9c815f", fontSize: "10px" }}>· study →</span></span>
                 <span style={{ color: w.accuracy < 0.5 ? "#C47B7B" : "#B8B0A0" }}>
                   {w.correct} of {w.attempts} correct
                 </span>

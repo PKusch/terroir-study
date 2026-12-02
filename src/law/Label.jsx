@@ -23,7 +23,7 @@ export const Label = () => {
       source={LABEL.source}>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "14px", alignItems: "start" }}>
         <svg viewBox="0 0 300 380" role="group" aria-label="A made-up EU wine label" style={{ width: "100%", maxWidth: "320px", height: "auto", display: "block", margin: "0 auto" }}>
-          <rect x="4" y="4" width="292" height="372" rx="6" fill="#F3EBD8" stroke="#8B7355" strokeWidth="2" />
+          <rect x="4" y="4" width="292" height="372" rx="6" fill="#F3EBD8" stroke="#9c815f" strokeWidth="2" />
           <g fontFamily="'Cormorant Garamond', Georgia, serif" fill="#2a2018" textAnchor="middle">
             {LABEL.items.map((i) => (
               <g key={i.id} {...pick(i.id)}>

@@ -42,7 +42,7 @@ export const TellApart = () => {
       </p>
 
       <div style={card}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#8B7355", marginBottom: "6px" }}>A {cl.colour} wine</div>
+        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#9c815f", marginBottom: "6px" }}>A {cl.colour} wine</div>
         <div style={{ fontSize: "14px", color: "#E8E4D9", lineHeight: 1.7 }}>
           Body {bodyWord(cl.body)} · acidity {level(cl.acidity)}{cl.tannin ? ` · tannin ${level(cl.tannin)}` : ""}
         </div>
@@ -74,7 +74,7 @@ export const TellApart = () => {
             <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "13px", color: "#D5D0C4" }}>
               <thead>
                 <tr>
-                  <th scope="col" style={{ textAlign: "left", padding: "4px 6px", color: "#8B7355", fontWeight: 400 }}></th>
+                  <th scope="col" style={{ textAlign: "left", padding: "4px 6px", color: "#9c815f", fontWeight: 400 }}></th>
                   <th scope="col" style={{ textAlign: "left", padding: "4px 6px", color: gold }}>{GRAPES[a].name}</th>
                   <th scope="col" style={{ textAlign: "left", padding: "4px 6px", color: gold }}>{GRAPES[b].name}</th>
                 </tr>
@@ -82,18 +82,18 @@ export const TellApart = () => {
               <tbody>
                 {c.rows.map((r) => (
                   <tr key={r.label} style={{ borderTop: "1px solid #2a2520" }}>
-                    <th scope="row" style={{ textAlign: "left", padding: "6px", color: "#8B7355", fontWeight: 400 }}>{r.label}</th>
+                    <th scope="row" style={{ textAlign: "left", padding: "6px", color: "#9c815f", fontWeight: 400 }}>{r.label}</th>
                     <td style={{ padding: "6px", color: r.same ? "#D5D0C4" : gold }}>{r.label === "Body" ? bodyWord(r.a) : r.a}</td>
                     <td style={{ padding: "6px", color: r.same ? "#D5D0C4" : gold }}>{r.label === "Body" ? bodyWord(r.b) : r.b}</td>
                   </tr>
                 ))}
                 <tr style={{ borderTop: "1px solid #2a2520" }}>
-                  <th scope="row" style={{ textAlign: "left", padding: "6px", color: "#8B7355", fontWeight: 400 }}>Only this one</th>
+                  <th scope="row" style={{ textAlign: "left", padding: "6px", color: "#9c815f", fontWeight: 400 }}>Only this one</th>
                   <td style={{ padding: "6px", color: gold }}>{c.onlyA.join(", ")}</td>
                   <td style={{ padding: "6px", color: gold }}>{c.onlyB.join(", ")}</td>
                 </tr>
                 <tr style={{ borderTop: "1px solid #2a2520" }}>
-                  <th scope="row" style={{ textAlign: "left", padding: "6px", color: "#8B7355", fontWeight: 400 }}>Both</th>
+                  <th scope="row" style={{ textAlign: "left", padding: "6px", color: "#9c815f", fontWeight: 400 }}>Both</th>
                   <td style={{ padding: "6px" }}>{c.shared.join(", ")}</td>
                   <td style={{ padding: "6px" }}>{c.sharedB.join(", ")}</td>
                 </tr>
@@ -114,7 +114,7 @@ export const TellApart = () => {
             Next pair →
           </button>
         )}
-        {tally.done > 0 && <span style={{ fontSize: "12px", color: "#8B7355" }}>This session: {tally.right} of {tally.done} right</span>}
+        {tally.done > 0 && <span style={{ fontSize: "12px", color: "#9c815f" }}>This session: {tally.right} of {tally.done} right</span>}
       </div>
     </div>
   );

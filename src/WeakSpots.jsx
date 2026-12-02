@@ -23,7 +23,7 @@ export const WeakSpots = ({ on, onToggle, counts, regionName, regionBand, onQuiz
             </span>
           ))}
         </div>
-        <div style={{ fontSize: "11px", color: "#7a7268", textAlign: "center", maxWidth: "460px", lineHeight: 1.5 }}>
+        <div style={{ fontSize: "11px", color: "#8e8479", textAlign: "center", maxWidth: "460px", lineHeight: 1.5 }}>
           From your quiz answers in this browser, across all nine countries. A region needs two answers before it is shaded.
         </div>
         {regionName && (

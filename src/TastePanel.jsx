@@ -119,7 +119,7 @@ const TasteExercise = ({ region }) => {
       if (picked && right) { bg = "#1a3a2a"; border = "1px solid #4a7a4a"; color = "#7BC47B"; }
       else if (picked && !right) { bg = "#3a1a1a"; border = "1px solid #7a4a4a"; color = "#C47B7B"; }
       else if (!picked && right) { bg = "#1E1E1E"; border = "1px solid #C4A962"; color = "#C4A962"; }
-      else { color = "#7a7268"; }
+      else { color = "#8e8479"; }
     } else if (picked) {
       bg = "#2a2520"; border = "1px solid #C4A962"; color = "#E8E4D9";
     }
@@ -177,7 +177,7 @@ const TasteExercise = ({ region }) => {
           {session.fullyRight} of {session.wines} wines fully right
         </span>
         <button onClick={clickClear} title="Forget every wine you have tasted so far"
-          style={clearArmed ? { ...quietButton, color: "#C47B7B", borderColor: "#7a4a4a" } : { ...quietButton, color: "#7a7268", borderColor: "#2a2620" }}>
+          style={clearArmed ? { ...quietButton, color: "#C47B7B", borderColor: "#7a4a4a" } : { ...quietButton, color: "#8e8479", borderColor: "#2a2620" }}>
           {clearArmed ? "Click again to clear" : "Clear results"}
         </button>
       </div>
@@ -209,7 +209,7 @@ const TasteExercise = ({ region }) => {
       }}>
         You are tasting: <span style={{ color: "#C4A962" }}>{exercise.grapeName}</span> from {exercise.regionName}
       </div>
-      <div style={{ fontSize: "11px", color: "#7a7268", marginBottom: "16px", lineHeight: "1.5" }}>
+      <div style={{ fontSize: "11px", color: "#8e8479", marginBottom: "16px", lineHeight: "1.5" }}>
         Set the structure and tick the aromas you expect, then press Check. This is the exam's Systematic Approach to Tasting (SAT), cut down to what this app knows.
       </div>
 
@@ -246,7 +246,7 @@ const TasteExercise = ({ region }) => {
           ))}
         </div>
         {checked && (
-          <div style={{ fontSize: "11px", color: "#7a7268", marginTop: "8px", lineHeight: "1.5" }}>
+          <div style={{ fontSize: "11px", color: "#8e8479", marginTop: "8px", lineHeight: "1.5" }}>
             Green: right. Red: not this grape. Gold outline: one you missed.
           </div>
         )}
@@ -260,7 +260,7 @@ const TasteExercise = ({ region }) => {
           style={{
             padding: "12px",
             background: canCheck ? "#C4A962" : "#2a2520",
-            color: canCheck ? "#1a1a1a" : "#7a7268",
+            color: canCheck ? "#1a1a1a" : "#8e8479",
             border: "none",
             borderRadius: "8px",
             fontSize: "13px",
@@ -344,7 +344,7 @@ export const TastePanel = ({ region }) => {
             padding: "6px 14px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em",
             textTransform: "uppercase", cursor: "pointer",
             background: m.id === mode ? "#C4A962" : "transparent",
-            color: m.id === mode ? "#1a1a1a" : "#8B7355",
+            color: m.id === mode ? "#1a1a1a" : "#9c815f",
             border: m.id === mode ? "none" : "1px solid #2a2520",
             fontWeight: m.id === mode ? "600" : "400"
           }}>{m.label}</button>

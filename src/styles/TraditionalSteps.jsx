@@ -44,7 +44,7 @@ export const TraditionalSteps = () => {
             <g><rect x="-50" y="-70" width="100" height="140" rx="12" fill="#151310" stroke={COLD} strokeWidth="3" /><rect x="-46" y="-30" width="92" height="96" fill="#E8D9A0" opacity="0.6" /></g>
           ) : (
             <g transform={`rotate(${s.angle})`} style={{ transition: "transform 0.6s" }}>
-              <path d={BOTTLE} fill="#2f4a2f" stroke="#8B7355" strokeWidth="2" />
+              <path d={BOTTLE} fill="#2f4a2f" stroke="#9c815f" strokeWidth="2" />
               <path d="M-32 -10 h64 v62 q0 6 -6 6 h-52 q-6 0 -6 -6 z" fill="#E8D9A0" opacity="0.55" />
               {s.show === "cap" && <rect x="-11" y="-76" width="22" height="8" rx="2" fill="#bbb" />}
               {(s.show === "bubbles" || s.show === "lees") && <rect x="-11" y="-76" width="22" height="8" rx="2" fill="#bbb" />}

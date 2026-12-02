@@ -58,7 +58,7 @@ export const ExplorePanel = ({ region }) => {
           <InfoCard label="Typical Style" value={r.typicalStyle} />
           {REGION_DIAGRAMS[region]?.length > 0 && (
             <div style={{ background: "#1f1c18", border: "1px solid #C4A96255", borderRadius: "8px", padding: "10px 12px" }}>
-              <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#8B7355", marginBottom: "6px" }}>See it in a diagram</div>
+              <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f", marginBottom: "6px" }}>See it in a diagram</div>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
                 {REGION_DIAGRAMS[region].map(([label, tab, part, title]) => (
                   <a key={label} href={`#${tab}/${part}/${figureId(title)}`} title={rememberFor(title) ?? undefined} style={{ border: "1px solid #3a3530", color: "#C4A962", padding: "4px 10px", borderRadius: "12px", fontSize: "12px", textDecoration: "none" }}>{label} →</a>

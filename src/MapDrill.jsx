@@ -177,7 +177,7 @@ export const MapDrill = ({ onStudyRegion }) => {
               ...choiceButton(drill === d.id), flex: "1 1 150px", textAlign: "center"
             }}>
               <div style={{ fontWeight: "600" }}>{d.label}</div>
-              <div style={{ fontSize: "11px", color: "#8B7355" }}>{d.note}</div>
+              <div style={{ fontSize: "11px", color: "#9c815f" }}>{d.note}</div>
             </button>
           ))}
         </div>
@@ -189,7 +189,7 @@ export const MapDrill = ({ onStudyRegion }) => {
               padding: "6px 12px", borderRadius: "6px", fontSize: "10px", letterSpacing: "0.1em",
               textTransform: "uppercase", cursor: "pointer",
               background: country === c ? gold : "transparent",
-              color: country === c ? "#1a1a1a" : "#8B7355",
+              color: country === c ? "#1a1a1a" : "#9c815f",
               border: country === c ? "none" : "1px solid #2a2520",
               fontWeight: country === c ? "600" : "400"
             }}>
@@ -239,7 +239,7 @@ export const MapDrill = ({ onStudyRegion }) => {
                   color: "#D5D0C4", textAlign: "left", fontFamily: "inherit"
                 }}>
                   <span>{m.label}</span>
-                  <span style={{ color: "#8B7355", fontSize: "10px" }}>study →</span>
+                  <span style={{ color: "#9c815f", fontSize: "10px" }}>study →</span>
                 </button>
               ))}
             </div>
@@ -312,7 +312,7 @@ export const MapDrill = ({ onStudyRegion }) => {
       <div style={{ fontFamily: serif, fontSize: "17px", fontWeight: "600", color: "#E8E4D9", lineHeight: "1.5", marginBottom: "4px" }}>
         {prompt}
       </div>
-      <div style={{ fontSize: "10px", color: "#8B7355", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "10px" }}>
+      <div style={{ fontSize: "10px", color: "#9c815f", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "10px" }}>
         {drill === "place" ? "Zoomed map" : countryOf(regionKey)}
       </div>
 
@@ -336,8 +336,8 @@ export const MapDrill = ({ onStudyRegion }) => {
                 ...(answer && chosen && !right ? { background: "#3a1a1a", border: "1px solid #7a4a4a", color: red } : {}),
                 cursor: answer ? "default" : "pointer"
               }}>
-                <span style={{ color: "#8B7355", marginRight: "8px" }}>{i + 1}</span>
-                {REGIONS[key].name} <span style={{ color: "#8B7355", fontSize: "11px" }}>· {countryOf(key)}</span>
+                <span style={{ color: "#9c815f", marginRight: "8px" }}>{i + 1}</span>
+                {REGIONS[key].name} <span style={{ color: "#9c815f", fontSize: "11px" }}>· {countryOf(key)}</span>
               </button>
             );
           })}
@@ -373,7 +373,7 @@ export const MapDrill = ({ onStudyRegion }) => {
         </button>
       )}
       {!answer && drill === "name" && (
-        <div style={{ fontSize: "11px", color: "#7a7268" }}>Keys: 1 to {item.options.length} to answer, then Enter for the next one.</div>
+        <div style={{ fontSize: "11px", color: "#8e8479" }}>Keys: 1 to {item.options.length} to answer, then Enter for the next one.</div>
       )}
     </div>
   );

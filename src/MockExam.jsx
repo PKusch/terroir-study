@@ -175,8 +175,8 @@ const ChoiceExam = ({ active = true }) => {
                 ...choiceButton(paper === p.id), flex: "1 1 140px", textAlign: "center", opacity: n === 0 ? 0.4 : 1
               }}>
                 <div style={{ fontWeight: "600" }}>{p.label}</div>
-                <div style={{ fontSize: "11px", color: "#8B7355" }}>{p.note}</div>
-                <div style={{ fontSize: "11px", color: "#8B7355" }}>{n} {n === 1 ? "question" : "questions"}</div>
+                <div style={{ fontSize: "11px", color: "#9c815f" }}>{p.note}</div>
+                <div style={{ fontSize: "11px", color: "#9c815f" }}>{n} {n === 1 ? "question" : "questions"}</div>
               </button>
             );
           })}
@@ -189,7 +189,7 @@ const ChoiceExam = ({ active = true }) => {
               ...choiceButton(size === n), flex: "1 1 120px", textAlign: "center"
             }}>
               <div style={{ fontWeight: "600" }}>{SIZE_NAMES[n]}</div>
-              <div style={{ fontSize: "11px", color: "#8B7355" }}>{n} questions · {minutesFor(n)} min</div>
+              <div style={{ fontSize: "11px", color: "#9c815f" }}>{n} questions · {minutesFor(n)} min</div>
             </button>
           ))}
         </div>}
@@ -201,7 +201,7 @@ const ChoiceExam = ({ active = true }) => {
               padding: "6px 12px", borderRadius: "6px", fontSize: "10px", letterSpacing: "0.1em",
               textTransform: "uppercase", cursor: "pointer",
               background: country === c ? gold : "transparent",
-              color: country === c ? "#1a1a1a" : "#8B7355",
+              color: country === c ? "#1a1a1a" : "#9c815f",
               border: country === c ? "none" : "1px solid #2a2520",
               fontWeight: country === c ? "600" : "400"
             }}>
@@ -240,7 +240,7 @@ const ChoiceExam = ({ active = true }) => {
           <div role="status" style={{ fontFamily: serif, fontSize: "26px", fontWeight: "600", color: result.passed ? "#7BC47B" : "#C47B7B" }}>
             {result.passed ? "Pass" : "Not yet"}
           </div>
-          <div style={{ fontSize: "11px", color: "#8B7355", letterSpacing: "0.1em", textTransform: "uppercase" }}>{paperName}</div>
+          <div style={{ fontSize: "11px", color: "#9c815f", letterSpacing: "0.1em", textTransform: "uppercase" }}>{paperName}</div>
           <div style={{ fontSize: "15px", color: "#E8E4D9", marginTop: "4px" }}>
             {result.correct} of {result.total} correct · {result.percent}%
           </div>
@@ -325,11 +325,11 @@ const ChoiceExam = ({ active = true }) => {
       <div style={{ display: "flex", flexDirection: "column", gap: "8px", marginBottom: "10px" }}>
         {options.map((opt, k) => (
           <button key={k} aria-pressed={answers[index] === k} onClick={() => pick(index, k)} style={choiceButton(answers[index] === k)}>
-            <span style={{ color: "#8B7355", marginRight: "8px" }}>{k + 1}</span>{opt}
+            <span style={{ color: "#9c815f", marginRight: "8px" }}>{k + 1}</span>{opt}
           </button>
         ))}
       </div>
-      <div style={{ fontSize: "11px", color: "#7a7268", marginBottom: "14px" }}>
+      <div style={{ fontSize: "11px", color: "#8e8479", marginBottom: "14px" }}>
         Keys: 1 to {options.length} to answer (press again to clear), left and right arrows to move.
       </div>
 
@@ -354,7 +354,7 @@ const ChoiceExam = ({ active = true }) => {
               style={{
                 width: "30px", height: "30px", borderRadius: "6px", fontSize: "11px", cursor: "pointer",
                 background: i === index ? gold : answers[i] !== null ? "#2a2520" : "transparent",
-                color: i === index ? "#1a1a1a" : answers[i] !== null ? "#E8E4D9" : "#8B7355",
+                color: i === index ? "#1a1a1a" : answers[i] !== null ? "#E8E4D9" : "#9c815f",
                 border: i === index ? "none" : answers[i] !== null ? `1px solid ${gold}66` : "1px solid #3a3530",
                 fontWeight: i === index ? "600" : "400"
               }}
@@ -392,7 +392,7 @@ export const MockExam = ({ active = true }) => {
             padding: "6px 14px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em",
             textTransform: "uppercase", cursor: "pointer",
             background: k.id === kind ? "#C4A962" : "transparent",
-            color: k.id === kind ? "#1a1a1a" : "#8B7355",
+            color: k.id === kind ? "#1a1a1a" : "#9c815f",
             border: k.id === kind ? "none" : "1px solid #2a2520",
             fontWeight: k.id === kind ? "600" : "400"
           }}>{k.label}</button>

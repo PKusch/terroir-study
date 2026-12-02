@@ -53,7 +53,7 @@ export const SlopeAspect = () => {
         <circle cx={26 + 0} cy={26} r="12" fill="#F2C94C" />
         {rays.map(([p, h], i) => <line key={i} x1={p[0]} y1={p[1]} x2={h.x} y2={h.y} stroke="#F2C94C" strokeWidth="1" opacity="0.55" />)}
         <polygon points={[...GROUND, [640, 260], [0, 260]].map((q) => q.join(",")).join(" ")} fill="#3b3326" />
-        <polyline points={GROUND.map((q) => q.join(",")).join(" ")} fill="none" stroke="#8B7355" strokeWidth="2" />
+        <polyline points={GROUND.map((q) => q.join(",")).join(" ")} fill="none" stroke="#9c815f" strokeWidth="2" />
         <path d="M330 118 C 400 150, 470 190, 545 222" fill="none" stroke={COLD} strokeWidth="2" strokeDasharray="5 4" markerEnd="url(#coldArrow)" />
         <path d="M300 112 C 230 150, 150 190, 60 224" fill="none" stroke={COLD} strokeWidth="2" strokeDasharray="5 4" markerEnd="url(#coldArrow)" opacity="0.6" />
         <defs>

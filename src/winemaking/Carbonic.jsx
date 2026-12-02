@@ -11,8 +11,8 @@ export const Carbonic = () => (
     <svg viewBox="0 0 640 220" role="img"
       aria-label="A sealed vat full of carbon dioxide and whole bunches. A close-up berry shows fermentation happening inside the skin. At the bottom, crushed grapes ferment as normal juice."
       style={{ width: "100%", height: "auto", display: "block", background: "#101418", borderRadius: "8px" }}>
-      <rect x="40" y="20" width="240" height="180" rx="12" fill="#151310" stroke="#8B7355" strokeWidth="2" />
-      <rect x="40" y="14" width="240" height="10" rx="3" fill="#8B7355" />
+      <rect x="40" y="20" width="240" height="180" rx="12" fill="#151310" stroke="#9c815f" strokeWidth="2" />
+      <rect x="40" y="14" width="240" height="10" rx="3" fill="#9c815f" />
       <rect x="44" y="26" width="232" height="140" fill="#cfd8dc" opacity="0.08" />
       <text x="160" y="44" textAnchor="middle" fontSize="12" fill="#cfd8dc" fontFamily="'Source Sans 3', sans-serif">sealed, full of CO₂</text>
       {Array.from({ length: 6 }, (_, row) => Array.from({ length: row % 2 ? 10 : 11 }, (_, col) => (

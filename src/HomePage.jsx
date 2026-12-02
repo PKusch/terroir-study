@@ -69,7 +69,7 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
         {STATS.map(([n, label]) => (
           <div key={label} style={{ textAlign: "center" }}>
             <div style={{ fontFamily: serif, fontSize: "24px", color: gold, fontWeight: 600 }}>{n}</div>
-            <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#8B7355" }}>{label}</div>
+            <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f" }}>{label}</div>
           </div>
         ))}
       </div>
@@ -119,7 +119,7 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
           <div key={p.part} style={card}>
             <h3 style={{ fontFamily: serif, fontSize: "19px", color: "#E8E4D9", margin: "0 0 6px", fontWeight: 600 }}>
               <a href={`#${p.tab}/${p.part}`} style={{ color: "inherit", textDecoration: "none" }}>{p.label}</a>
-              <span style={{ fontSize: "12px", color: "#8B7355", fontFamily: "inherit", marginLeft: "8px" }}>{p.titles.length}</span>
+              <span style={{ fontSize: "12px", color: "#9c815f", fontFamily: "inherit", marginLeft: "8px" }}>{p.titles.length}</span>
             </h3>
             <ul style={{ margin: 0, padding: 0, listStyle: "none", fontSize: "13px", lineHeight: 1.75 }}>
               {p.titles.map((t) => (
@@ -142,13 +142,13 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
         {SYLLABUS.map((s) => (
           <div key={s.id} style={card}>
             <div style={{ display: "flex", justifyContent: "space-between", gap: "8px", alignItems: "baseline" }}>
-              <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#8B7355" }}>{s.unit}</div>
+              <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f" }}>{s.unit}</div>
               <div style={{ fontSize: "11px", color: STATUS[s.status].colour, whiteSpace: "nowrap" }}>{STATUS[s.status].label}</div>
             </div>
             <h3 style={{ fontFamily: serif, fontSize: "20px", color: "#E8E4D9", margin: "4px 0 6px", fontWeight: 600 }}>{s.title}</h3>
             <p style={{ fontSize: "13px", color: "#B8B0A0", lineHeight: 1.55, margin: "0 0 6px" }}>{s.covers}</p>
             <p style={{ fontSize: "12px", color: gold, margin: "0 0 8px" }}>{s.marks}</p>
-            {s.gap && <p style={{ fontSize: "12px", color: "#8B7355", lineHeight: 1.5, margin: "0 0 8px" }}>Not yet: {s.gap}</p>}
+            {s.gap && <p style={{ fontSize: "12px", color: "#9c815f", lineHeight: 1.5, margin: "0 0 8px" }}>Not yet: {s.gap}</p>}
             <div style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
               {s.links.map(([label, tab, sub]) => (
                 <button key={label} onClick={() => onMode(tab, sub)} style={{ ...chip, color: gold }}>{label} →</button>
@@ -158,11 +158,11 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
         ))}
       </div>
       <div style={{ ...card, marginTop: "12px" }}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#8B7355", marginBottom: "6px" }}>The exam</div>
+        <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f", marginBottom: "6px" }}>The exam</div>
         <ul style={{ margin: 0, paddingLeft: "18px", fontSize: "13px", color: "#D5D0C4", lineHeight: 1.7 }}>
           {EXAM_FACTS.map((f) => <li key={f}>{f}</li>)}
         </ul>
-        <p style={{ fontSize: "12px", color: "#8B7355", margin: "8px 0 0", lineHeight: 1.5 }}>
+        <p style={{ fontSize: "12px", color: "#9c815f", margin: "8px 0 0", lineHeight: 1.5 }}>
           Sources: <a href={SPEC_SOURCE.url} target="_blank" rel="noreferrer" style={{ color: gold }}>{SPEC_SOURCE.title}</a> and{" "}
           <a href={SAT_SOURCE.url} target="_blank" rel="noreferrer" style={{ color: gold }}>{SAT_SOURCE.title}</a>.
           This app is independent and not endorsed by WSET.
@@ -177,7 +177,7 @@ const DiagramOfTheDay = () => {
   const d = diagramOfTheDay();
   return (
     <a href={`#${d.tab}/${d.part}/${figureId(d.title)}`} style={{ display: "block", textDecoration: "none", background: "#1f1c18", border: "1px solid #C4A96255", borderRadius: "8px", padding: "12px 16px" }}>
-      <span style={{ display: "block", fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#8B7355" }}>Diagram of the day · {d.page}</span>
+      <span style={{ display: "block", fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f" }}>Diagram of the day · {d.page}</span>
       <span style={{ display: "block", fontFamily: serif, fontSize: "22px", color: gold, marginTop: "2px" }}>{d.title} →</span>
     </a>
   );

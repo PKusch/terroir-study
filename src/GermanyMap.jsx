@@ -124,7 +124,7 @@ export const GermanyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
 
       {/* Berlin marker */}
       <circle cx={berlin[0]} cy={berlin[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
-      <text x={berlin[0] + 7} y={berlin[1] + 2} fontSize="8" fill="#8B7355" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Berlin</text>
+      <text x={berlin[0] + 7} y={berlin[1] + 2} fontSize="8" fill="#9c815f" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Berlin</text>
 
       {/* Region shapes */}
       {Object.entries(regionPaths).map(([key, { d, label }]) => {
@@ -140,7 +140,7 @@ export const GermanyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
             <path
               d={d}
               fill={isActive ? tone : tone + dim}
-              stroke={isActive ? region.color : "#8B7355"}
+              stroke={isActive ? region.color : "#9c815f"}
               strokeWidth={isActive ? 2.5 : 1}
               strokeLinejoin="round"
               style={{

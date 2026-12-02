@@ -51,7 +51,7 @@ export const Currents = () => (
       <path d="M200 70 L 470 70" stroke={COLD} strokeWidth="2.5" strokeDasharray="6 5" markerEnd="url(#cur-cold)" />
       {[460, 500, 540, 580].map((x) => (
         <g key={x}>
-          <line x1={x} y1="130" x2={x} y2="118" stroke="#8B7355" strokeWidth="2" />
+          <line x1={x} y1="130" x2={x} y2="118" stroke="#9c815f" strokeWidth="2" />
           <circle cx={x} cy="114" r="5" fill="#5f8a4a" />
         </g>
       ))}

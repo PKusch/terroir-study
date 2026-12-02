@@ -47,7 +47,7 @@ export const Altitude = () => {
         <line x1={xOf(600)} y1={yOf(600)} x2={xOf(1520)} y2={yOf(1520)} stroke="#9B7EDE" strokeWidth="6" strokeLinecap="round" opacity="0.8" />
         <text x={xOf(1520) + 10} y={yOf(1520) + 14} fill="#9B7EDE" fontSize="11" fontFamily="'Source Sans 3', sans-serif">Mendoza's vineyards</text>
         <g transform={`translate(${xOf(m)},${yOf(m)})`}>
-          <line x1="5" y1="0" x2="5" y2="-22" stroke="#8B7355" strokeWidth="2" />
+          <line x1="5" y1="0" x2="5" y2="-22" stroke="#9c815f" strokeWidth="2" />
           {[[-2, -14], [6, -14], [14, -14], [2, -7], [10, -7], [6, 0]].map(([cx, cy], i) => <circle key={i} cx={cx - 1} cy={cy - 2} r="4.5" fill="#7E3F6B" stroke="#1a1a1a" />)}
           <rect x="-26" y="-56" width="62" height="24" rx="4" fill={colour} />
           <text x="5" y="-39" textAnchor="middle" fontFamily="'Source Sans 3', sans-serif" fontWeight="700" fontSize="14" fill="#1a1a1a">{t} °C</text>

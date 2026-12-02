@@ -21,7 +21,7 @@ const gold = "#C4A962";
 const card = { background: "#1f1c18", border: "1px solid #2a2520", borderRadius: "8px", padding: "14px 16px" };
 const pill = (on) => ({
   padding: "6px 14px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer",
-  background: on ? gold : "transparent", color: on ? "#1a1a1a" : "#8B7355",
+  background: on ? gold : "transparent", color: on ? "#1a1a1a" : "#9c815f",
   border: on ? "none" : "1px solid #2a2520", fontWeight: on ? 600 : 400
 });
 const link = { background: "none", border: "1px solid #3a3530", color: gold, padding: "3px 10px", borderRadius: "4px", fontSize: "12px", cursor: "pointer" };
@@ -78,7 +78,7 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
 
       {topic.practise?.length > 0 && (
         <div style={{ display: "flex", gap: "6px", flexWrap: "wrap", alignItems: "center", margin: "14px 0 0" }}>
-          <span style={{ fontSize: "11px", color: "#8B7355", letterSpacing: "0.1em", textTransform: "uppercase" }}>Practise</span>
+          <span style={{ fontSize: "11px", color: "#9c815f", letterSpacing: "0.1em", textTransform: "uppercase" }}>Practise</span>
           {topic.practise.map(([label, tab, filter]) => (
             <button key={label} onClick={() => (filter && onQuizTopic ? onQuizTopic(filter) : onMode(tab))} style={link}>{label} →</button>
           ))}
@@ -86,13 +86,13 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
       )}
 
       <div style={{ ...card, marginTop: "14px" }}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#8B7355", marginBottom: "6px" }}>Sources</div>
+        <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f", marginBottom: "6px" }}>Sources</div>
         <ul style={{ margin: 0, paddingLeft: "18px", fontSize: "12px", lineHeight: 1.7 }}>
           {topic.sources.map((src) => (
             <li key={src.url}><a href={src.url} target="_blank" rel="noreferrer" style={{ color: gold }}>{src.title}</a></li>
           ))}
         </ul>
-        <p style={{ fontSize: "11px", color: "#7a7268", margin: "8px 0 0", lineHeight: 1.5 }}>
+        <p style={{ fontSize: "11px", color: "#8e8479", margin: "8px 0 0", lineHeight: 1.5 }}>
           A study aid, not WSET's course book. Where sources disagreed, the point was left out or the disagreement is said.
         </p>
       </div>

@@ -12,7 +12,7 @@ export const UnitsCalculator = () => {
   const us = usDrinks(abv, ml);
   return (
     <div style={{ background: "#1f1c18", border: `1px solid ${gold}55`, borderRadius: "8px", padding: "14px 16px", marginBottom: "14px" }}>
-      <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#8B7355", marginBottom: "8px" }}>Units calculator</div>
+      <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f", marginBottom: "8px" }}>Units calculator</div>
       <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", alignItems: "center" }}>
         <span style={{ fontSize: "13px", color: "#D5D0C4", display: "flex", gap: "6px", alignItems: "center" }}>
           <label htmlFor="units-abv">Strength (% ABV)</label>

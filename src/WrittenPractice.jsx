@@ -10,7 +10,7 @@ const card = { background: "#1f1c18", border: "1px solid #2a2520", borderRadius:
 const pill = (on) => ({
   padding: "4px 10px", borderRadius: "4px", fontSize: "10px", letterSpacing: "0.08em",
   textTransform: "uppercase", cursor: "pointer",
-  background: on ? gold : "transparent", color: on ? "#1a1a1a" : "#8B7355",
+  background: on ? gold : "transparent", color: on ? "#1a1a1a" : "#9c815f",
   border: on ? "none" : "1px solid #2a2520", fontWeight: on ? "600" : "400"
 });
 const button = {
@@ -66,11 +66,11 @@ const OneQuestion = ({ onStudyRegion }) => {
       </div>
 
       <div style={card}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#8B7355" }}>
+        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#9c815f" }}>
           {countryOf(q.regionKey)} · {REGIONS[q.regionKey].name}
         </div>
         <h3 style={{ fontFamily: serif, fontSize: "21px", color: "#E8E4D9", margin: "6px 0 8px", fontWeight: 600 }}>{q.question}</h3>
-        <p style={{ fontSize: "12px", color: "#8B7355", margin: "0 0 10px" }}>
+        <p style={{ fontSize: "12px", color: "#9c815f", margin: "0 0 10px" }}>
           <b style={{ color: gold }}>{q.command}</b>: {COMMAND_WORDS[q.command]}
         </p>
         <label htmlFor="written-answer" className="visually-hidden">Your answer</label>
@@ -86,7 +86,7 @@ const OneQuestion = ({ onStudyRegion }) => {
             lineHeight: 1.6, fontFamily: "inherit", resize: "vertical"
           }}
         />
-        <div style={{ fontSize: "11px", color: "#8B7355", marginTop: "4px" }}>{wordCount(answer)} words</div>
+        <div style={{ fontSize: "11px", color: "#9c815f", marginTop: "4px" }}>{wordCount(answer)} words</div>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginTop: "10px" }}>
           {!shown && <button onClick={() => setShown(true)} style={{ ...button, borderColor: gold, color: gold }}>Show the points</button>}
           <button onClick={() => next()} style={button}>Another question</button>
@@ -96,7 +96,7 @@ const OneQuestion = ({ onStudyRegion }) => {
 
       {shown && (
         <div style={card}>
-          <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#8B7355", marginBottom: "8px" }}>
+          <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#9c815f", marginBottom: "8px" }}>
             Points from the notes: tick the ones your answer makes
           </div>
           <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
@@ -135,7 +135,7 @@ export const WrittenPractice = ({ onStudyRegion }) => {
             padding: "6px 14px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em",
             textTransform: "uppercase", cursor: "pointer",
             background: m.id === mode ? gold : "transparent",
-            color: m.id === mode ? "#1a1a1a" : "#8B7355",
+            color: m.id === mode ? "#1a1a1a" : "#9c815f",
             border: m.id === mode ? "none" : "1px solid #2a2520",
             fontWeight: m.id === mode ? "600" : "400"
           }}>{m.label}</button>

@@ -24,7 +24,7 @@ export const Cap = () => {
         <defs>
           <marker id="capArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill={gold} /></marker>
         </defs>
-        <rect x="120" y="30" width="200" height="180" rx="10" fill="#151310" stroke="#8B7355" strokeWidth="2" />
+        <rect x="120" y="30" width="200" height="180" rx="10" fill="#151310" stroke="#9c815f" strokeWidth="2" />
         <rect x="124" y={id === "delestage" ? 150 : 90} width="192" height={id === "delestage" ? 56 : 116} fill={JUICE} opacity={id === "delestage" ? 0.25 : 0.85} />
         <rect x="124" y={id === "delestage" ? 120 : 60} width="192" height="34" fill={SKIN} />
         {Array.from({ length: 22 }, (_, i) => <circle key={i} cx={130 + ((i * 17) % 180)} cy={(id === "delestage" ? 124 : 64) + ((i * 7) % 26)} r="4" fill="#3a1530" />)}
@@ -45,7 +45,7 @@ export const Cap = () => {
         )}
         {id === "delestage" && (
           <g>
-            <rect x="440" y="90" width="150" height="120" rx="10" fill="#151310" stroke="#8B7355" strokeWidth="2" />
+            <rect x="440" y="90" width="150" height="120" rx="10" fill="#151310" stroke="#9c815f" strokeWidth="2" />
             <rect x="444" y="120" width="142" height="86" fill={JUICE} opacity="0.85" />
             <path d="M320 200 C 380 220, 410 210, 440 190" fill="none" stroke={gold} strokeWidth="3" markerEnd="url(#capArrow)" />
             <path d="M515 90 C 515 20, 300 10, 240 100" fill="none" stroke={gold} strokeWidth="3" strokeDasharray="6 4" markerEnd="url(#capArrow)" />

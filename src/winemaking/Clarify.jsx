@@ -3,7 +3,7 @@ import { Figure, gold, ink } from "../Figure.jsx";
 // Three ways to make a wine clear, and two ways to keep it clear and stable.
 const Glass = ({ x, haze, label, sub, children }) => (
   <g transform={`translate(${x},0)`} fontFamily="'Source Sans 3', sans-serif">
-    <path d="M20 20 L100 20 L92 140 L28 140 Z" fill="#7E2F4E" opacity={0.35 + haze * 0.0} stroke="#8B7355" strokeWidth="2" />
+    <path d="M20 20 L100 20 L92 140 L28 140 Z" fill="#7E2F4E" opacity={0.35 + haze * 0.0} stroke="#9c815f" strokeWidth="2" />
     {Array.from({ length: Math.round(haze * 26) }, (_, i) => (
       <circle key={i} cx={34 + ((i * 29) % 52)} cy={32 + ((i * 43) % 100)} r="2" fill="#E8E4D9" opacity="0.6" />
     ))}
@@ -24,11 +24,11 @@ export const Clarify = () => (
       style={{ width: "100%", height: "auto", display: "block", background: "#101418", borderRadius: "8px" }}>
       <Glass x={10} haze={1} label="New wine" sub="cloudy" />
       <Glass x={170} haze={0.25} label="Settling" sub="solids sink; rack off" >
-        <rect x="30" y="124" width="60" height="14" fill="#8B7355" opacity="0.9" />
+        <rect x="30" y="124" width="60" height="14" fill="#9c815f" opacity="0.9" />
       </Glass>
       <Glass x={330} haze={0.15} label="Fining" sub="agent grabs particles" >
         {[[45, 70], [70, 90], [55, 112]].map(([cx, cy], i) => <g key={i}><circle cx={cx} cy={cy} r="6" fill={gold} opacity="0.9" /><path d={`M${cx} ${cy + 8} l0 12`} stroke={gold} strokeDasharray="2 2" /></g>)}
-        <rect x="30" y="128" width="60" height="10" fill="#8B7355" opacity="0.9" />
+        <rect x="30" y="128" width="60" height="10" fill="#9c815f" opacity="0.9" />
       </Glass>
       <Glass x={490} haze={0} label="Filtration" sub="through a filter" >
         <line x1="26" y1="60" x2="96" y2="60" stroke={gold} strokeWidth="3" strokeDasharray="4 3" />

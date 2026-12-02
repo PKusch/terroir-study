@@ -64,7 +64,7 @@ export const RecallCards = () => {
   const knownHere = deck.filter((c) => known.has(c.key)).length;
   return (
     <div style={{ maxWidth: "640px", margin: "0 auto" }}>
-      <label htmlFor="recall-page" style={{ display: "block", fontSize: "12px", color: "#8B7355", marginBottom: "8px" }}>
+      <label htmlFor="recall-page" style={{ display: "block", fontSize: "12px", color: "#9c815f", marginBottom: "8px" }}>
         Cards from{" "}
         <select id="recall-page" value={part ?? ""} onChange={(e) => pick(e.target.value || null)} style={{ background: "#1f1c18", color: "#D5D0C4", border: "1px solid #3a3530", borderRadius: "4px", padding: "2px 6px", fontSize: "12px" }}>
           <option value="">every page</option>
@@ -72,7 +72,7 @@ export const RecallCards = () => {
           {pages.map((p) => <option key={p.part} value={p.part}>{p.page}</option>)}
         </select>
       </label>
-      <div style={{ display: "flex", justifyContent: "space-between", fontSize: "12px", color: "#8B7355", marginBottom: "8px" }}>
+      <div style={{ display: "flex", justifyContent: "space-between", fontSize: "12px", color: "#9c815f", marginBottom: "8px" }}>
         <span aria-live="polite">{knownHere} of {deck.length} known</span>
         <button onClick={restart} style={{ ...btn(false), padding: "2px 10px", fontSize: "11px" }}>Start again</button>
       </div>
@@ -86,7 +86,7 @@ export const RecallCards = () => {
         </div>
       ) : (
         <div style={{ background: "#1f1c18", border: "1px solid #2a2520", borderRadius: "10px", padding: "18px 20px" }}>
-          <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#8B7355" }}>{card.page}</div>
+          <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f" }}>{card.page}</div>
           <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "26px", color: "#E8E4D9", margin: "4px 0 10px" }}>{card.title}</div>
           {!shown ? (
             <>

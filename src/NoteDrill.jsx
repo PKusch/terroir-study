@@ -74,8 +74,8 @@ export const NoteDrill = () => {
                     }}
                   >
                     <span>
-                      <span style={{ color: "#8B7355", fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.08em" }}>{l.label}: </span>
-                      {l.text ? l.text : <em style={{ color: "#7a7268" }}>(left blank)</em>}
+                      <span style={{ color: "#9c815f", fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.08em" }}>{l.label}: </span>
+                      {l.text ? l.text : <em style={{ color: "#8e8479" }}>(left blank)</em>}
                     </span>
                     {st?.tag ? <span style={{ color: st.tagColor, fontSize: "11px", whiteSpace: "nowrap" }}>{st.tag}</span> : on && !checked ? <span style={{ color: gold, fontSize: "11px" }}>✎ fix</span> : null}
                   </button>
@@ -112,10 +112,10 @@ export const NoteDrill = () => {
           }}>Next note →</button>
         )}
         {tally.notes > 0 && (
-          <span style={{ fontSize: "12px", color: "#8B7355" }}>This session: {tally.clean} of {tally.notes} notes spotted perfectly</span>
+          <span style={{ fontSize: "12px", color: "#9c815f" }}>This session: {tally.clean} of {tally.notes} notes spotted perfectly</span>
         )}
       </div>
-      <p style={{ fontSize: "11px", color: "#7a7268", marginTop: "14px", lineHeight: 1.5 }}>
+      <p style={{ fontSize: "11px", color: "#8e8479", marginTop: "14px", lineHeight: 1.5 }}>
         The rules come from WSET's own list of common tasting-exam errors.
       </p>
     </div>

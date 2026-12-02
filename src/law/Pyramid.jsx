@@ -8,7 +8,7 @@ const SHAPES = [
   { y: 84, h: 66, top: 180, bottom: 240 },
   { y: 154, h: 66, top: 240, bottom: 300 }
 ];
-const FILL = ["#C4A962", "#8B7355", "#4a4038"];
+const FILL = ["#C4A962", "#9c815f", "#4a4038"];
 
 export const Pyramid = () => {
   const [c, setC] = useState("France");

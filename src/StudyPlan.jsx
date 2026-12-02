@@ -38,7 +38,7 @@ export const StudyPlan = ({ days, unseen, now = Date.now() }) => {
       </div>
       <div style={{ fontSize: "13px", color: "#B8B0A0", lineHeight: 1.6, marginTop: "6px" }}>{plan}</div>
       <div style={{ display: "flex", gap: "8px", alignItems: "center", flexWrap: "wrap", marginTop: "8px" }}>
-        <label htmlFor="exam-date" style={{ fontSize: "12px", color: "#8B7355" }}>Exam date</label>
+        <label htmlFor="exam-date" style={{ fontSize: "12px", color: "#9c815f" }}>Exam date</label>
         <input id="exam-date" type="date" value={exam ?? ""} onChange={(e) => choose(e.target.value)}
           style={{ background: "#141210", color: "#E8E4D9", border: "1px solid #3a3530", borderRadius: "6px", padding: "5px 8px", fontSize: "13px", fontFamily: "inherit", colorScheme: "dark" }} />
         {exam && (
