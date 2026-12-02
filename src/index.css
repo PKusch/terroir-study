@@ -130,6 +130,15 @@ path[role="button"]:focus-visible {
   stroke: #F0DC9C;
   stroke-width: 3px;
 }
+/* Diagram parts you can click (a vine's parts, a grape, a label, a wine on a
+   chart) are SVG groups; reached by Tab, they get the same gold outline. */
+g[role="button"]:focus {
+  outline: none;
+}
+g[role="button"]:focus-visible {
+  outline: 2px solid #F0DC9C;
+  outline-offset: 2px;
+}
 
 /* ── Motion: for anyone who has asked their device for less of it ────────────── */
 @media (prefers-reduced-motion: reduce) {
