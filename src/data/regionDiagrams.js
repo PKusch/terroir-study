@@ -56,7 +56,13 @@ export const REGION_DIAGRAMS = {
   nemea: [["Altitude shapes the style", ...C("Altitude")]],
   naoussa: [["Higher up, more freshness", ...C("Altitude")]],
   santorini: [["Vinsanto: sun-dried grapes", ...W("Three ways to a sweet wine")]],
-  oregon: [["A cool maritime climate", ...C("Maritime or continental?")]]
+  oregon: [["A cool maritime climate", ...C("Maritime or continental?")]],
+  calatayud: [["Valley-floor frost", ...V("Spring frost: which defence works?")], ["Altitude and cold nights", ...C("Altitude")]],
+  castillaYLeon: [["Long frost season, late frosts", ...V("Hazards through the year")]],
+  bierzo: [["Steep slopes machines cannot work", ...V("Harvest: by hand or by machine")]],
+  bairrada: [["Sparkling: the traditional method", ...SP("The traditional method, step by step")]],
+  southernItaly: [["Altitude on Etna and Vulture", ...C("Altitude")]],
+  friuli: [["Warm days, cool nights", ...C("Day and night: diurnal range")]]
 };
 
 // Diagram title → the regions whose notes link to it, so a diagram can point
