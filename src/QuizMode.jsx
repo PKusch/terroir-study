@@ -21,6 +21,7 @@ import {
   regionOf
 } from "./progress.js";
 import { DiagramLinks } from "./DiagramLinks.jsx";
+import { weakDiagrams } from "./data/questionDiagrams.js";
 
 const byId = (id) => QUIZ_QUESTIONS.find((q) => q.id === id) ?? QUIZ_QUESTIONS[0];
 
@@ -59,6 +60,8 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
 
   const summary = progressSummary(pool, progress);
   const weak = weakAreas(pool, progress, REGIONS).slice(0, 4);
+  // Diagrams behind the answers you get wrong, below 75% right.
+  const weakPics = weakDiagrams(pool, progress).filter((w) => w.accuracy < 0.75).slice(0, 4);
 
   const chooseFilter = (c) => {
     if (c === filter) return;
@@ -403,6 +406,21 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
                   {w.correct} of {w.attempts} correct
                 </span>
               </button>
+            ))}
+          </div>
+        </div>
+      )}
+      {weakPics.length > 0 && (
+        <div style={{ background: "#1E1E1E", borderRadius: "10px", padding: "12px 16px", marginTop: "12px", border: "1px solid #3a3530" }}>
+          <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "8px" }}>
+            Diagrams to look at again
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "5px" }}>
+            {weakPics.map((w) => (
+              <a key={w.title} href={w.href} style={{ display: "flex", justifyContent: "space-between", fontSize: "12px", lineHeight: "1.5", color: "#D5D0C4", textDecoration: "none" }}>
+                <span>{w.title} →</span>
+                <span style={{ color: w.accuracy < 0.5 ? "#C47B7B" : "#C4A962" }}>{Math.round(w.accuracy * 100)}% of {w.attempts}</span>
+              </a>
             ))}
           </div>
         </div>
