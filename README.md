@@ -376,7 +376,7 @@ backup, or is damaged, is refused. **Clear progress** and **Clear results** need
 
 ## Privacy
 
-Nothing you do in the app is sent anywhere: your answers, results and study days stay in your browser. The one outside request is for the two typefaces, which come from Google Fonts; after the first visit the offline copy keeps them, so they are not fetched again.
+Nothing you do in the app is sent anywhere: your answers, results and study days stay in your browser. The one outside request is for the two typefaces, which come from Google Fonts. The offline copy keeps them so they work with no connection, and when you are online it still checks Google for a newer copy.
 
 ## Offline, and on your phone
 

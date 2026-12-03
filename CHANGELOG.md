@@ -9,7 +9,7 @@ is summed up in the README's roadmap.
 ### 3 December
 - Behind the scenes: the checks that keep the revision sheet up to date now run before every publish, and the README says which keys open diagrams and answer the Test me cards, and what the progress file holds.
 - **Home-screen shortcuts:** on a phone, pressing and holding the app's icon offers the Quiz, the Revision sheet and the Mock exam directly (where the phone supports it).
-- The README has a privacy note: nothing you do leaves your browser; the only outside request is for the typefaces, and the offline copy keeps those.
+- The README has a privacy note: nothing you do leaves your browser; the only outside request is for the typefaces, from Google Fonts.
 
 ### 2 December
 - **Answers say the line to remember:** under a quiz answer with one diagram, its line to remember now sits beside the link. Region notes show it when you hover a diagram link.
