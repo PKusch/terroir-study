@@ -38,6 +38,9 @@ jobs:
       - name: README counts are current
         run: node scripts/sync-readme.mjs --check
 
+      - name: Revision sheet is current
+        run: node scripts/build-remember.mjs --check
+
       - name: Build
         run: npm run build
 
