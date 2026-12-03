@@ -9,6 +9,11 @@
   "categories": ["education"],
   "background_color": "#141212",
   "theme_color": "#141212",
+  "shortcuts": [
+    { "name": "Quiz", "url": "/terroir-study/#quiz" },
+    { "name": "Revision sheet", "url": "/terroir-study/#principles/revise" },
+    { "name": "Mock exam", "url": "/terroir-study/#exam" }
+  ],
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
