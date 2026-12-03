@@ -361,6 +361,7 @@ A list of which regions the WSET Level 3 specification names, and which of them 
 - **Vite** builds the site.
 - **The map is drawn by hand** from real latitude and longitude, not with a map library.
 - **GitHub Pages** hosts it, and every change to `main` is tested and published automatically.
+- **Each tab loads when first opened**, so the home page needs about 164 KB (compressed), and a small offline worker saves the whole app for use with no connection.
 - **No outside design kits**: every button and panel is the app's own.
 
 ## Keeping your progress
