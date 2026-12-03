@@ -384,7 +384,7 @@ Each tab has its own address, so it can be bookmarked or shared: add `#explore`,
 ## Keyboard and screen readers
 
 You can study without a mouse. Tab moves between the map regions and buttons, and
-Enter or Space picks one. In the quiz, 1 to 4 answer and Enter moves on. In a mock exam, 1 to 4 pick an answer (press again to clear it) and the left and right arrows move between questions. In the map drill, 1 to 4 answer *Name it* and Enter moves on. *Find it* and *Place it* need a mouse or a finger, because a keyboard cannot point at a spot on a map. Selected buttons say so out loud, the quiz says "Correct" or
+Enter or Space picks one. In the quiz, 1 to 4 answer, Enter moves on, and D opens the diagram that explains the answer. In the revision sheet's *Test me*, Space shows the line, then 1 if you knew it and 2 if not. Clickable parts of diagrams show a gold outline when reached with Tab. In a mock exam, 1 to 4 pick an answer (press again to clear it) and the left and right arrows move between questions. In the map drill, 1 to 4 answer *Name it* and Enter moves on. *Find it* and *Place it* need a mouse or a finger, because a keyboard cannot point at a spot on a map. Selected buttons say so out loud, the quiz says "Correct" or
 gives the right answer in words as well as colour, and animation switches off if your
 device is set to reduce motion. During a map quiz the region names are kept from screen
 readers, because the name is the answer.
