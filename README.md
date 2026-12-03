@@ -384,7 +384,7 @@ After your first visit the whole app is saved in your browser, so it opens and w
 
 ## Links to a tab
 
-Each tab has its own address, so it can be bookmarked or shared: add `#explore`, `#connect`, `#quiz`, `#taste`, `#exam`, `#drill`, `#styles`, `#principles` or `#written` to the end (the plain address opens the home page). A Principles topic has its own address too: `#principles/climate`, `#principles/viticulture`, `#principles/winemaking`, `#principles/law`, and so on; so does every region (`#explore/mosel`), a Styles family (`#styles/sparkling`), and a single diagram, as in [#principles/climate/fig-altitude](https://pkusch.github.io/terroir-study/#principles/climate/fig-altitude), as in [pkusch.github.io/terroir-study/#written](https://pkusch.github.io/terroir-study/#written). The address and the browser's tab title change as you move between tabs.
+Each tab has its own address, so it can be bookmarked or shared: add `#explore`, `#connect`, `#quiz`, `#taste`, `#exam`, `#drill`, `#styles`, `#principles` or `#written` to the end (the plain address opens the home page). A Principles topic has its own address too: `#principles/climate`, `#principles/viticulture`, `#principles/winemaking`, `#principles/law`, and so on; so does every region (`#explore/mosel`), the revision sheet (`#principles/revise`), a Styles family (`#styles/sparkling`), and a single diagram, as in [#principles/climate/fig-altitude](https://pkusch.github.io/terroir-study/#principles/climate/fig-altitude), as in [pkusch.github.io/terroir-study/#written](https://pkusch.github.io/terroir-study/#written). The address and the browser's tab title change as you move between tabs.
 
 ## Keyboard and screen readers
 
