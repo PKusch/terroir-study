@@ -20,7 +20,8 @@
     "coverage": "node scripts/coverage.mjs",
     "build": "vite build",
     "preview": "vite preview",
-    "readme": "node scripts/sync-readme.mjs"
+    "readme": "node scripts/sync-readme.mjs",
+    "remember": "node scripts/build-remember.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
