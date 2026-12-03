@@ -1,5 +1,5 @@
 name: An idea for the app
-description: A drill, a screen or a topic that would help you study for WSET Level 3.
+description: A drill, a screen, a topic or a diagram that would help you study for WSET Level 3.
 labels: ["idea"]
 body:
   - type: textarea
