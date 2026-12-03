@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "A map-first, visual study tool for WSET Level 3 wine certification",
+  "keywords": ["wine", "WSET", "study", "quiz", "maps", "viticulture", "winemaking"],
   "homepage": "https://pkusch.github.io/terroir-study/",
   "repository": {
     "type": "git",
