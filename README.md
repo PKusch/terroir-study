@@ -374,6 +374,10 @@ and asks first. It adds to what is already there and keeps the more recent answe
 question in both, so restoring the same file twice changes nothing, and a file that is not a
 backup, or is damaged, is refused. **Clear progress** and **Clear results** need a second click. The mock exam and the map drill save nothing at all: they are practice, and the only thing they read is your quiz record, to build the *Missed before* and *Not yet seen* papers.
 
+## Privacy
+
+Nothing you do in the app is sent anywhere: your answers, results and study days stay in your browser. The one outside request is for the two typefaces, which come from Google Fonts; after the first visit the offline copy keeps them, so they are not fetched again.
+
 ## Offline, and on your phone
 
 After your first visit the whole app is saved in your browser, so it opens and works with no connection: every tab, every quiz question and every diagram. On a phone, use your browser's *Add to Home Screen* (Safari: the share button; Chrome: the menu) and it opens full-screen with its own icon. When a new version is published, the next visit online picks it up.
