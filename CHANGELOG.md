@@ -6,13 +6,11 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
-### 3 December
+### 2 December
 - **Answers say the line to remember:** under a quiz answer with one diagram, its line to remember now sits beside the link. Region notes show it when you hover a diagram link.
 - **Test me on what you get wrong:** a new choice in Test me deals only the diagrams behind the quiz answers you get wrong, weakest first.
 - **Easier to read:** the faint grey and brown used for labels and small notes were too dim (3.6 to 3.8 to 1 against the background); they are now lighter everywhere, at 4.6 to 1, and a test keeps them there.
 - **Principles opens faster:** each topic's diagrams now load when you open that topic.
-
-### 2 December
 - **Shared links show a picture** of the home page, and say 15 countries, as the home page does.
 - **Keyboard:** clickable parts of diagrams (the vine, the grape, the label, the fortified wines) show a gold outline when reached with Tab.
 - The home page counts the diagrams with its other numbers, and **nine more regions** link to diagrams (58 in all), including Calatayud and Castilla y León to frost, Bairrada and Niederösterreich to the traditional method, and Villány to slope and aspect.
