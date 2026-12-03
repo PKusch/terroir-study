@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 3 December
+- Behind the scenes: the checks that keep the revision sheet up to date now run before every publish, and the README says which keys open diagrams and answer the Test me cards, and what the progress file holds.
+
 ### 2 December
 - **Answers say the line to remember:** under a quiz answer with one diagram, its line to remember now sits beside the link. Region notes show it when you hover a diagram link.
 - **Test me on what you get wrong:** a new choice in Test me deals only the diagrams behind the quiz answers you get wrong, weakest first.
