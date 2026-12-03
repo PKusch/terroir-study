@@ -21,7 +21,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "readme": "node scripts/sync-readme.mjs",
-    "remember": "node scripts/build-remember.mjs"
+    "remember": "node scripts/build-remember.mjs",
+    "check": "npm test && node scripts/sync-readme.mjs --check && node scripts/build-remember.mjs --check"
   },
   "dependencies": {
     "react": "^19.3.1",
