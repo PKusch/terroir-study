@@ -27,4 +27,6 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: node scripts/sync-readme.mjs --check
+      # The revision sheet must hold every diagram's current line to remember.
+      - run: node scripts/build-remember.mjs --check
       - run: npm run build
