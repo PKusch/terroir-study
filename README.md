@@ -398,7 +398,8 @@ You need Node 22 or newer.
 git clone https://github.com/PKusch/terroir-study.git
 cd terroir-study
 npm install
-npm run dev
+npm run dev     # the app at http://localhost:5173/terroir-study/
+npm run check   # the tests and checks that run before each publish
 ```
 
 ## Roadmap
