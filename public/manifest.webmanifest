@@ -5,6 +5,8 @@
   "start_url": "/terroir-study/",
   "scope": "/terroir-study/",
   "display": "standalone",
+  "lang": "en-GB",
+  "categories": ["education"],
   "background_color": "#141212",
   "theme_color": "#141212",
   "icons": [
