@@ -368,7 +368,7 @@ A list of which regions the WSET Level 3 specification names, and which of them 
 
 Your quiz record and tasting results live in the browser you are using and nowhere else.
 Clearing the browser's site data, or opening the tool on another phone or laptop, starts
-you from nothing. At the foot of the page, **Save progress file** downloads everything as
+you from nothing. At the foot of the page, **Save progress file** downloads everything (quiz record, tasting results, study days, exam date and the revision cards you knew) as
 one small file, and **Restore from file** loads it back. Restoring says what is in the file
 and asks first. It adds to what is already there and keeps the more recent answer for any
 question in both, so restoring the same file twice changes nothing, and a file that is not a
