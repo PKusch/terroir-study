@@ -70,7 +70,9 @@ point to, not from memory.
   and the next number, such as `hu-18`, and it never changes: progress is kept
   against it.
 - A multiple-choice question has four options, an `answer` index, a `region` key
-  and an `explanation` that says why. The quiz and the mock exam shuffle the
+  and an `explanation` that says why. If a diagram explains it better than the
+  region does, map its id in `src/data/questionDiagrams.js`, so the answer links
+  to the picture. The quiz and the mock exam shuffle the
   options, so their stored order does not matter to the player.
 - A grape profile's aromas should be the grape's own. Butter, toast, vanilla,
   cedar, brioche and the like come from the cellar; list one only if the notes
