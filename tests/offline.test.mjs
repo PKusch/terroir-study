@@ -47,11 +47,14 @@ test("each build stamps its version into the worker, so phones pick up new deplo
 
 test("the home-screen shortcuts open real tabs", async () => {
   const { tabFromHash, subFromHash } = await import("../src/tabs.js");
+  const { PRINCIPLES } = await import("../src/data/principles.js");
   const m = JSON.parse(readFileSync(new URL("../public/manifest.webmanifest", import.meta.url), "utf8"));
   for (const s of m.shortcuts) {
     const hash = s.url.split("#")[1] ?? "";
+    const sub = subFromHash("#" + hash);
     assert.notEqual(tabFromHash("#" + hash), "home", `${s.name}: '${hash}' is not a tab`);
-    if (hash.startsWith("principles/")) assert.ok(["revise"].includes(subFromHash("#" + hash)) || subFromHash("#" + hash).length > 0);
+    // A Principles shortcut must name a real topic, or the revision sheet.
+    if (hash.startsWith("principles/")) assert.ok(sub === "revise" || PRINCIPLES.some((p) => p.id === sub), `${s.name}: '${sub}'`);
   }
 });
 
