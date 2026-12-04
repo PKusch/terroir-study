@@ -64,7 +64,7 @@ flowchart LR
     Q -- "see it in a diagram" --> P
 ```
 
-The Quiz and Taste keep a record in your browser. The mock exam reads the quiz record to build its *Missed before* and *Not yet seen* papers, and the map drill and the exam save nothing.
+The Quiz, Taste and the revision sheet's *Test me* keep a record in your browser. The mock exam reads the quiz record to build its *Missed before* and *Not yet seen* papers, and the map drill and the exam save nothing.
 
 ## Screenshots
 
