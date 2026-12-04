@@ -6,7 +6,7 @@ body:
     id: where
     attributes:
       label: Which screen?
-      description: The tab and, if there is one, the mode inside it (for example Taste › Tell them apart, or Mock exam › Full theory paper).
+      description: The tab and, if there is one, the mode inside it (for example Taste › Tell them apart, Mock exam › Full theory paper, or Principles › Revision sheet › Test me). For a diagram, its title helps.
     validations:
       required: true
   - type: textarea
