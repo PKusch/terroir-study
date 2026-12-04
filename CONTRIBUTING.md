@@ -25,6 +25,9 @@ the region or question and what it should say, with a source if you have one.
   words count as one smell in the look-alike grape drill, and `src/fullwritten.js` for the
   service and food parts of the full written question. A new point in any of
   them needs a source, like a region fact.
+- The revision sheet's lines are gathered by `scripts/build-remember.mjs`
+  into `src/data/remember.js`; its *Test me* cards are in `src/recall.js` and
+  `src/RecallCards.jsx`.
 - The diagrams live in one folder per page: `src/climate/`, `src/viticulture/`,
   `src/winemaking/`, `src/law/`, `src/styles/` and `src/topics/` (tasting,
   price and health). Each is a `Figure` card from `src/Figure.jsx`, and the
