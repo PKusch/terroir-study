@@ -44,3 +44,13 @@ test("each build stamps its version into the worker, so phones pick up new deplo
   assert.match(cfg, /fileName: 'sw\.js'/);
   assert.match(cfg, /\/\/ Build \$\{version\}/);
 });
+
+test("the home-screen shortcuts open real tabs", async () => {
+  const { tabFromHash, subFromHash } = await import("../src/tabs.js");
+  const m = JSON.parse(readFileSync(new URL("../public/manifest.webmanifest", import.meta.url), "utf8"));
+  for (const s of m.shortcuts) {
+    const hash = s.url.split("#")[1] ?? "";
+    assert.notEqual(tabFromHash("#" + hash), "home", `${s.name}: '${hash}' is not a tab`);
+    if (hash.startsWith("principles/")) assert.ok(["revise"].includes(subFromHash("#" + hash)) || subFromHash("#" + hash).length > 0);
+  }
+});
