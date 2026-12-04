@@ -60,6 +60,8 @@ flowchart LR
     Q -- "missed and not-yet-seen papers" --> M["📝 Mock exam<br/>timed, marked at the end"]
     S["🍾 Styles<br/>methods side by side"] -- "study →" --> E
     W["✍️ Written<br/>answer, then tick your points"] -- "study →" --> E
+    P["📚 Principles<br/>59 diagrams, revision sheet"] -- "see it in →" --> E
+    Q -- "see it in a diagram" --> P
 ```
 
 The Quiz and Taste keep a record in your browser. The mock exam reads the quiz record to build its *Missed before* and *Not yet seen* papers, and the map drill and the exam save nothing.
