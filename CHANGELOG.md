@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 4 December
+- Housekeeping: the README describes the Tasting, Price and Health diagrams, the revision sheet and the newer tests, and its home-page screenshot is current. The bug form asks whether the app was used online, offline or from the home screen, and the pull-request checklist asks for `npm run check` and a second reviewer for new facts. Two new tests check the home-screen shortcuts and the sitemap.
+
 ### 3 December
 - Behind the scenes: the checks that keep the revision sheet up to date now run before every publish, and the README says which keys open diagrams and answer the Test me cards, and what the progress file holds.
 - **Home-screen shortcuts:** on a phone, pressing and holding the app's icon offers the Quiz, the Revision sheet and the Mock exam directly (where the phone supports it).
