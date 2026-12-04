@@ -54,3 +54,10 @@ test("the home-screen shortcuts open real tabs", async () => {
     if (hash.startsWith("principles/")) assert.ok(["revise"].includes(subFromHash("#" + hash)) || subFromHash("#" + hash).length > 0);
   }
 });
+
+test("the sitemap names the live address, and nothing else", () => {
+  const xml = readFileSync(new URL("../public/sitemap.xml", import.meta.url), "utf8");
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  assert.deepEqual(locs, ["https://pkusch.github.io/terroir-study/"]);
+  assert.match(xml, /^<\?xml version="1.0" encoding="UTF-8"\?>/);
+});
