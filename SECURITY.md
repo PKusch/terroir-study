@@ -1,6 +1,6 @@
 # Security
 
-Terroir Study is a static web page with no server and no accounts, and it stores nothing except your quiz progress in your own browser. If you find a way to make the page run someone else's script or send your data anywhere, please report it. Wrong facts about a wine region are normal issues.
+Terroir Study is a static web page with no server and no accounts, and it stores nothing except your own study record (quiz progress, tasting results, study days, exam date and revision cards) and its offline copy, all in your own browser. If you find a way to make the page run someone else's script or send your data anywhere, please report it. Wrong facts about a wine region are normal issues.
 
 ## How to report
 
