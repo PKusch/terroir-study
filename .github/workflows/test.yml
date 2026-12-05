@@ -31,4 +31,6 @@ jobs:
       # The revision sheet must hold every diagram's current line to remember.
       - name: Revision sheet is current
         run: node scripts/build-remember.mjs --check
+      - name: Diagram lookup is current
+        run: node scripts/build-diagram-registry.mjs --check
       - run: npm run build

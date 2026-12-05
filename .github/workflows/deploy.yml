@@ -41,6 +41,9 @@ jobs:
       - name: Revision sheet is current
         run: node scripts/build-remember.mjs --check
 
+      - name: Diagram lookup is current
+        run: node scripts/build-diagram-registry.mjs --check
+
       - name: Build
         run: npm run build
 
