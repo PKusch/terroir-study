@@ -23,7 +23,7 @@ A visual study tool for WSET Level 3, built around maps, the reasons behind each
 
 <br />
 
-| 🌍 **9** countries | 🗺️ **77** regions | 📍 **439** places on the map | ❓ **1345** quiz questions | 🍇 **124** grapes | ✅ **275** tests |
+| 🌍 **9** countries | 🗺️ **77** regions | 📍 **439** places on the map | ❓ **1395** quiz questions | 🍇 **124** grapes | ✅ **275** tests |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 
 </div>
@@ -418,7 +418,7 @@ npm run check   # the tests and checks that run before each publish
 - [x] Hungary (Tokaj, Eger, Villány)
 - [x] Greece (Santorini, Naoussa, Nemea)
 - [x] New World (California, Australia, New Zealand, South Africa, Chile, Argentina, Oregon, Washington, New York, Ontario, British Columbia)
-- [x] Expand quiz bank to 50+ questions (1345: 358 France, 175 Italy, 320 Spain, 106 Germany, 45 Austria, 98 Portugal, 44 Hungary, 44 Greece, 155 New World; 1244 of them multiple choice)
+- [x] Expand quiz bank to 50+ questions (1395: 408 France, 175 Italy, 320 Spain, 106 Germany, 45 Austria, 98 Portugal, 44 Hungary, 44 Greece, 155 New World; 1294 of them multiple choice)
 - [x] Spaced repetition algorithm for quiz mode
 - [x] Grape variety profiles with tasting descriptors (124 grapes)
 - [x] Systematic Approach to Tasting (SAT) practice mode (Taste mode: structure and aromas marked against the grape profiles)

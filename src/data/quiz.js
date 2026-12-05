@@ -19358,5 +19358,705 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     explanation: "WSET notes that blending red and white to make rosé is not permitted in many parts of Europe."
+  },
+  {
+    id: "vy-65",
+    type: "connection",
+    topic: "vineyard",
+    question: "What is coulure?",
+    options: [
+      "Flowers fail to set; small berries drop",
+      "Berries of very different sizes in one bunch",
+      "Grapes shrivelled on the vine by noble rot",
+      "Spring frost damage to the young green shoots"
+    ],
+    answer: 0,
+    explanation: "Coulure: grapes fail to develop after flowering and the small berries drop off (Wikipedia, coulure). Berries of mixed sizes are millerandage."
+  },
+  {
+    id: "vy-66",
+    type: "connection",
+    topic: "vineyard",
+    question: "What is millerandage?",
+    options: [
+      "Flowers that never open at all in spring",
+      "Berries of mixed size and ripeness",
+      "A fungal disease that attacks the roots",
+      "Grapes split open by heavy rain at harvest"
+    ],
+    answer: 1,
+    explanation: "Millerandage, or 'hens and chicks', is berries of very different size and ripeness in one bunch, from poor fertilisation of the flowers (Wikipedia, millerandage)."
+  },
+  {
+    id: "vy-67",
+    type: "connection",
+    topic: "vineyard",
+    question: "Which weather at flowering is most likely to cause coulure and millerandage?",
+    options: [
+      "Warm, dry and sunny",
+      "Warm with a light breeze",
+      "Cold, cloudy or rainy",
+      "Foggy mornings, sunny afternoons"
+    ],
+    answer: 2,
+    explanation: "Cold, cloudy or rainy spells at flowering spoil fertilisation and fruit set (Wikipedia, coulure and millerandage). Misty mornings and sunny afternoons are the recipe for noble rot, later in the season. (Unseasonal heat can also cause coulure.)"
+  },
+  {
+    id: "vy-68",
+    type: "connection",
+    topic: "vineyard",
+    question: "What do coulure and millerandage do to the crop?",
+    options: [
+      "They raise the yield",
+      "They add sugar to every berry",
+      "They have no effect on yield",
+      "They lower the yield"
+    ],
+    answer: 3,
+    explanation: "Fewer berries, or many tiny ones, means a smaller crop: both lower the yield (Wikipedia, millerandage)."
+  },
+  {
+    id: "vy-69",
+    type: "connection",
+    topic: "vineyard",
+    question: "In a northern-hemisphere vineyard, when is winter pruning done?",
+    options: [
+      "During dormancy, January to early March",
+      "Just after flowering, in early to mid June",
+      "At véraison, as the grapes change colour in August",
+      "During the harvest itself, in September and October"
+    ],
+    answer: 0,
+    explanation: "Pruning is done while the vine is dormant; in UC Davis's Napa cost study it starts by machine in January and is finished by hand by early March."
+  },
+  {
+    id: "vy-70",
+    type: "connection",
+    topic: "vineyard",
+    question: "In the Napa cost study, when is crop thinning (green harvest) done?",
+    options: [
+      "In winter, at the same time as pruning",
+      "July and August, around véraison",
+      "At budburst, as the first shoots appear in March",
+      "After the harvest, once all the grapes are in"
+    ],
+    answer: 1,
+    explanation: "Crop thinning comes in July, with lagging bunches cut at véraison in August (UC Davis Napa cost study, 2020)."
+  },
+  {
+    id: "vy-71",
+    type: "connection",
+    topic: "vineyard",
+    question: "Why do growers remove leaves around the bunches after fruit set?",
+    options: [
+      "To stop the leaves making any more sugar",
+      "To protect the bunches from strong afternoon sun",
+      "To let light and air reach the grapes",
+      "To make the vine put its energy into growing taller"
+    ],
+    answer: 2,
+    explanation: "Leaf removal around the fruit zone, after fruit set, opens the canopy so light and air reach the bunches (UC Davis Napa cost study)."
+  },
+  {
+    id: "vy-72",
+    type: "scenario",
+    topic: "vineyard",
+    question: "Vines are planted 1 m apart in rows 1 m apart. About how many vines fit on a hectare?",
+    options: [
+      "About 1,000",
+      "About 4,000",
+      "About 10,000",
+      "About 100,000"
+    ],
+    answer: 2,
+    explanation: "A hectare is 10,000 m², and each vine has 1 m × 1 m to itself, so about 10,000 vines: the traditional Bordeaux spacing."
+  },
+  {
+    id: "vy-73",
+    type: "scenario",
+    topic: "vineyard",
+    question: "Rows are 2.5 m apart and vines 1 m apart in the row. About how many vines a hectare?",
+    options: [
+      "About 2,500",
+      "About 4,000",
+      "About 6,500",
+      "About 10,000"
+    ],
+    answer: 1,
+    explanation: "10,000 m² ÷ (2.5 m × 1 m) = 4,000 vines a hectare."
+  },
+  {
+    id: "vy-74",
+    type: "connection",
+    topic: "vineyard",
+    question: "Why are many Australian vineyards planted with wide rows?",
+    options: [
+      "Because the law bans close planting",
+      "To catch more rain between the rows",
+      "Because Australian vines need no trellis",
+      "So machines and tractors can work them"
+    ],
+    answer: 3,
+    explanation: "Australia was quick to adopt machines, and wide rows let them through; many Old World vineyards were planted before machines (Wikipedia, Old World wine)."
+  },
+  {
+    id: "pr-01",
+    type: "connection",
+    topic: "principles",
+    question: "In what order does WSET's tasting grid take a wine?",
+    options: [
+      "Nose, palate, appearance, conclusions",
+      "Appearance, nose, palate, conclusions",
+      "Palate, nose, appearance, conclusions",
+      "Conclusions, appearance, nose, palate"
+    ],
+    answer: 1,
+    explanation: "The Systematic Approach to Tasting has four parts in order: appearance, nose, palate and conclusions (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-02",
+    type: "connection",
+    topic: "principles",
+    question: "In which part of the tasting grid are sweetness, acidity, tannin, alcohol and body judged?",
+    options: [
+      "Palate",
+      "Appearance",
+      "Nose",
+      "Conclusions"
+    ],
+    answer: 0,
+    explanation: "These make up the wine's structure, judged on the palate, along with flavour intensity, flavour characteristics and the finish."
+  },
+  {
+    id: "pr-03",
+    type: "connection",
+    topic: "principles",
+    question: "Where the tasting grid gives a scale, how many steps should you choose?",
+    options: [
+      "Two, to show a range",
+      "One, and only one",
+      "As many as fit",
+      "None: describe it in your own words"
+    ],
+    answer: 1,
+    explanation: "The grid asks you to select one word and only one from each scale (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-04",
+    type: "scenario",
+    topic: "principles",
+    question: "A student writes 'acidity: medium(+) to high'. What is wrong with it?",
+    options: [
+      "Nothing: a range is more accurate",
+      "Acidity has no medium(+) step on the grid",
+      "It is a range, not one word",
+      "Acidity belongs under the nose, not the palate"
+    ],
+    answer: 2,
+    explanation: "The grid asks for one word and only one; a range does not answer the question."
+  },
+  {
+    id: "pr-05",
+    type: "connection",
+    topic: "principles",
+    question: "How many steps does the acidity scale have?",
+    options: [
+      "Three",
+      "Four",
+      "Five",
+      "Seven"
+    ],
+    answer: 2,
+    explanation: "Five: low, medium(-), medium, medium(+) and high. Tannin, body and finish use five steps too (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-06",
+    type: "connection",
+    topic: "principles",
+    question: "Which two of these lines have only three steps?",
+    options: [
+      "Acidity and tannin on the palate",
+      "Body and the length of the finish",
+      "Sweetness and the acidity of the wine",
+      "Alcohol and colour intensity"
+    ],
+    answer: 3,
+    explanation: "Alcohol and colour intensity have three steps (the mousse, for sparkling wine, has three too); acidity, tannin, body and finish have five (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-07",
+    type: "connection",
+    topic: "principles",
+    question: "Where do primary aromas come from?",
+    options: [
+      "The grape and its fermentation",
+      "Ageing in new oak barrels",
+      "Contact with the lees after fermentation",
+      "Years of ageing in the bottle"
+    ],
+    answer: 0,
+    explanation: "Primary aromas come from the grape and alcoholic fermentation; oak and lees give secondary aromas, ageing gives tertiary (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-08",
+    type: "connection",
+    topic: "principles",
+    question: "A buttery note from malolactic conversion counts as which kind of aroma?",
+    options: [
+      "Primary, from the grape and fermentation",
+      "Secondary, from winemaking",
+      "Tertiary, from ageing in barrel or bottle",
+      "A fault: a sign the wine is spoilt"
+    ],
+    answer: 1,
+    explanation: "Secondary aromas come from winemaking after fermentation, such as malolactic conversion (butter) and oak."
+  },
+  {
+    id: "pr-09",
+    type: "connection",
+    topic: "principles",
+    question: "Vanilla from new oak counts as which kind of aroma?",
+    options: [
+      "Primary",
+      "Tertiary",
+      "Secondary",
+      "None: oak gives no aroma"
+    ],
+    answer: 2,
+    explanation: "Oak is winemaking after fermentation, so vanilla from oak is a secondary aroma (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-10",
+    type: "connection",
+    topic: "principles",
+    question: "Where do tertiary aromas come from?",
+    options: [
+      "The grape skins",
+      "Fermentation",
+      "The vineyard's soil",
+      "Ageing"
+    ],
+    answer: 3,
+    explanation: "Tertiary aromas develop with ageing, in barrel or bottle (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-11",
+    type: "connection",
+    topic: "principles",
+    question: "Bread or biscuit notes from lees contact count as which kind of aroma?",
+    options: [
+      "Secondary, from winemaking",
+      "Primary, from the grape and fermentation",
+      "Tertiary, from ageing in barrel or bottle",
+      "A fault: a sign the wine is spoilt"
+    ],
+    answer: 0,
+    explanation: "Lees contact is winemaking after fermentation, so bread and biscuit notes from it are secondary; the SAT lists yeast (lees, autolysis) under secondary aromas."
+  },
+  {
+    id: "pr-12",
+    type: "connection",
+    topic: "principles",
+    question: "On the nose, what does 'condition' ask?",
+    options: [
+      "How long the aromas last",
+      "Clean or unclean",
+      "How intense the aromas are",
+      "How old the wine is"
+    ],
+    answer: 1,
+    explanation: "Condition asks whether the wine is clean or unclean (possibly faulty) (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-13",
+    type: "connection",
+    topic: "principles",
+    question: "On the nose, the 'development' line runs from what to what?",
+    options: [
+      "Pale to deep, for the colour intensity",
+      "Youthful to tired/past its best",
+      "Dry to sweet, on the palate",
+      "Light to full, for the body of the wine"
+    ],
+    answer: 1,
+    explanation: "Development runs from youthful, through developing and fully developed, to tired/past its best (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-14",
+    type: "connection",
+    topic: "principles",
+    question: "For which wines does the palate include a line on the mousse?",
+    options: [
+      "Fortified wines",
+      "Sweet wines",
+      "Sparkling wines",
+      "Rosé wines"
+    ],
+    answer: 2,
+    explanation: "The mousse, the texture of the bubbles, is judged for sparkling wines (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-15",
+    type: "connection",
+    topic: "principles",
+    question: "What two conclusions does the printed tasting grid ask for?",
+    options: [
+      "Grape variety and region of origin",
+      "Price band and likely vintage",
+      "Food match and serving temperature",
+      "Quality and readiness for drinking"
+    ],
+    answer: 3,
+    explanation: "The grid prints only two conclusions: the quality level and readiness for drinking (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-16",
+    type: "connection",
+    topic: "principles",
+    question: "The quality level on the grid runs from what to what?",
+    options: [
+      "Faulty to outstanding",
+      "Cheap to very expensive",
+      "Young to old and tired",
+      "Simple to very complex"
+    ],
+    answer: 0,
+    explanation: "Quality runs from faulty, through poor, acceptable, good and very good, to outstanding (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-17",
+    type: "connection",
+    topic: "principles",
+    question: "Courses teach BLIC to explain a quality judgement. What does it stand for?",
+    options: [
+      "Balance, length, intensity, complexity",
+      "Body, length, intensity and colour",
+      "Balance, legs, intensity and clarity",
+      "Body, lightness, interest and character"
+    ],
+    answer: 0,
+    explanation: "Balance, length, intensity and complexity. It is common teaching, not printed on the grid itself."
+  },
+  {
+    id: "pr-18",
+    type: "connection",
+    topic: "principles",
+    question: "Is BLIC printed on WSET's tasting grid?",
+    options: [
+      "Yes, printed under the conclusions",
+      "No: it is how courses teach it",
+      "Yes, printed under the palate",
+      "Only on WSET's Level 2 tasting grid"
+    ],
+    answer: 1,
+    explanation: "The grid prints only two conclusions, quality and readiness; BLIC is how courses commonly teach the reasons for a quality judgement."
+  },
+  {
+    id: "pr-19",
+    type: "connection",
+    topic: "principles",
+    question: "Which of these is NOT one of the grid's answers for readiness for drinking?",
+    options: [
+      "Too young",
+      "Can drink now, but has potential for ageing",
+      "Needs decanting before serving",
+      "Too old"
+    ],
+    answer: 2,
+    explanation: "The four answers are too young; can drink now but has potential for ageing; drink now, not suitable for ageing or further ageing; and too old."
+  },
+  {
+    id: "pr-20",
+    type: "scenario",
+    topic: "principles",
+    question: "A wine is enjoyable now and would not improve with more time. Which readiness answer fits?",
+    options: [
+      "Too young to drink yet",
+      "Can drink now, but has potential for ageing",
+      "Too old: past its best",
+      "Drink now: not for further ageing"
+    ],
+    answer: 3,
+    explanation: "Ready now and not improving: the grid's answer is 'drink now: not suitable for ageing or further ageing' (WSET Level 3 SAT)."
+  },
+  {
+    id: "pr-21",
+    type: "connection",
+    topic: "principles",
+    question: "Which usually costs more per bottle?",
+    options: [
+      "Hand picking",
+      "Machine picking on flat land",
+      "Both cost exactly the same",
+      "It depends only on the grape"
+    ],
+    answer: 0,
+    explanation: "Hand picking needs far more labour than a machine, and on steep slopes it is the only choice, so it costs more per bottle."
+  },
+  {
+    id: "pr-22",
+    type: "connection",
+    topic: "principles",
+    question: "What do low yields do to the cost of each bottle?",
+    options: [
+      "Lower it",
+      "Raise it",
+      "Leave it the same",
+      "Halve it"
+    ],
+    answer: 1,
+    explanation: "Fewer grapes from the same vineyard means each bottle carries more of the cost; very high yields, though, dilute flavour."
+  },
+  {
+    id: "pr-23",
+    type: "connection",
+    topic: "principles",
+    question: "Why are noble-rot sweet wines expensive?",
+    options: [
+      "They must, by law, be aged for decades first",
+      "Their grapes always have to be bought from abroad",
+      "Unreliable weather, slow picking, tiny yields",
+      "The law sets a high minimum price for every bottle"
+    ],
+    answer: 2,
+    explanation: "Noble rot needs the right weather, which does not come every year; picking is slow and the yields are very small."
+  },
+  {
+    id: "pr-24",
+    type: "connection",
+    topic: "principles",
+    question: "Why do volume wines often use oak chips or staves?",
+    options: [
+      "They give stronger flavour than barrels",
+      "The wine laws of most regions require them",
+      "They add sweetness as well as oak flavour",
+      "Oak flavour more cheaply than barrels"
+    ],
+    answer: 3,
+    explanation: "New oak barrels are expensive, so the best wines get them and volume wines use chips or staves for oak flavour at lower cost."
+  },
+  {
+    id: "pr-25",
+    type: "connection",
+    topic: "principles",
+    question: "Which of these is NOT in WSET's commerce heading on what sets a wine's price?",
+    options: [
+      "The colour of the label",
+      "Cost of the grapes",
+      "Cost of transport",
+      "Margins and market forces"
+    ],
+    answer: 0,
+    explanation: "The specification names the cost of grapes, of production and of transport, margin and market forces."
+  },
+  {
+    id: "pr-26",
+    type: "connection",
+    topic: "principles",
+    question: "Which costs are added after the wine leaves the winery?",
+    options: [
+      "Pruning, spraying and canopy work",
+      "Transport, taxes, duties and margins",
+      "New oak barrels and the time in them",
+      "Picking, crushing and pressing the grapes"
+    ],
+    answer: 1,
+    explanation: "After the winery come transport, taxes and duties, and the margins of importers, distributors and retailers."
+  },
+  {
+    id: "pr-27",
+    type: "connection",
+    topic: "principles",
+    question: "Why can even a famous region's basic wines be expensive?",
+    options: [
+      "The law makes them age for longer",
+      "They are always made from very old vines",
+      "A famous name in short supply",
+      "They use more grapes in every bottle"
+    ],
+    answer: 2,
+    explanation: "Market forces: famous names in small supply command high prices, even for a region's basic wines."
+  },
+  {
+    id: "pr-28",
+    type: "connection",
+    topic: "principles",
+    question: "What does a short harvest after poor weather usually do to prices?",
+    options: [
+      "Pushes them down",
+      "Leaves them unchanged",
+      "Fixes them by law",
+      "Pushes them up"
+    ],
+    answer: 3,
+    explanation: "Less wine for the same demand: a short harvest after poor weather pushes prices up."
+  },
+  {
+    id: "pr-29",
+    type: "connection",
+    topic: "principles",
+    question: "How much pure alcohol is one UK unit?",
+    options: [
+      "10 ml, or 8 g",
+      "14 g",
+      "25 ml",
+      "1% of a bottle"
+    ],
+    answer: 0,
+    explanation: "One UK unit is 10 ml, or 8 g, of pure alcohol (NHS). A US standard drink is larger, 14 g."
+  },
+  {
+    id: "pr-30",
+    type: "connection",
+    topic: "principles",
+    question: "How do you work out the UK units in a drink?",
+    options: [
+      "ABV × ml ÷ 1,000",
+      "ABV ÷ ml × 100",
+      "ml ÷ 100, whatever the strength",
+      "ABV × 10, whatever the volume"
+    ],
+    answer: 0,
+    explanation: "Units = strength (ABV) × volume in ml ÷ 1,000 (NHS)."
+  },
+  {
+    id: "pr-31",
+    type: "scenario",
+    topic: "principles",
+    question: "About how many UK units are in a 750 ml bottle at 13.5%?",
+    options: [
+      "About 5",
+      "About 7",
+      "About 10",
+      "About 14"
+    ],
+    answer: 2,
+    explanation: "13.5 × 750 ÷ 1,000 = 10.1, so about 10 units (NHS)."
+  },
+  {
+    id: "pr-32",
+    type: "scenario",
+    topic: "principles",
+    question: "About how many units are in a 175 ml glass at 13%?",
+    options: [
+      "About 1.3",
+      "About 2.3",
+      "About 3.3",
+      "About 4.3"
+    ],
+    answer: 1,
+    explanation: "13 × 175 ÷ 1,000 = 2.275, about 2.3 units; so 14 units is about six such glasses."
+  },
+  {
+    id: "pr-33",
+    type: "connection",
+    topic: "principles",
+    question: "What do the UK Chief Medical Officers advise as the weekly limit?",
+    options: [
+      "21 units for men and 14 units for women",
+      "Not regularly over 14 units",
+      "28 units, spread across the week",
+      "No more than 7 units in any one week"
+    ],
+    answer: 1,
+    explanation: "It is safest not to drink more than 14 units a week on a regular basis, for men and women alike (UK CMOs, 2016)."
+  },
+  {
+    id: "pr-34",
+    type: "connection",
+    topic: "principles",
+    question: "How do the UK guidelines say 14 units a week should be drunk?",
+    options: [
+      "All on one day, then none for a week",
+      "Only at weekends, Friday to Sunday",
+      "Spread over three or more days",
+      "Only with food, before about 6 pm"
+    ],
+    answer: 2,
+    explanation: "Spread evenly over three or more days; drink-free days help you cut down (UK CMOs, 2016)."
+  },
+  {
+    id: "pr-35",
+    type: "connection",
+    topic: "principles",
+    question: "How much pure alcohol is a US standard drink?",
+    options: [
+      "8 g",
+      "10 g",
+      "14 g",
+      "20 g"
+    ],
+    answer: 2,
+    explanation: "A US standard drink is 14 g of pure alcohol, about 150 ml (5 fl oz) of 12% wine (CDC)."
+  },
+  {
+    id: "pr-36",
+    type: "connection",
+    topic: "principles",
+    question: "What do the US Dietary Guidelines for 2025 to 2030 say about alcohol?",
+    options: [
+      "Two drinks a day for men, one for women",
+      "No limit at all for wine with meals",
+      "Seven drinks a week for every adult",
+      "Consume less alcohol"
+    ],
+    answer: 3,
+    explanation: "Their general advice is 'consume less alcohol for better overall health'; the old limit of two drinks a day for men and one for women is gone. They also say some people, such as pregnant women, should avoid alcohol completely."
+  },
+  {
+    id: "pr-37",
+    type: "connection",
+    topic: "principles",
+    question: "What does the World Health Organization say about a safe level of drinking?",
+    options: [
+      "No drinking is risk-free",
+      "Up to one glass a day is safe for everyone",
+      "Wine is safe; only spirits carry real risk",
+      "Drinking is safe below 14 units a week"
+    ],
+    answer: 0,
+    explanation: "The WHO says no form of alcohol consumption is risk-free."
+  },
+  {
+    id: "pr-38",
+    type: "connection",
+    topic: "principles",
+    question: "Which of these is a long-term health harm of drinking too much?",
+    options: [
+      "A hangover",
+      "Liver disease",
+      "Spilling a glass",
+      "A missed train"
+    ],
+    answer: 1,
+    explanation: "Long-term harms include liver disease, heart disease and stroke, several cancers, and dependence (WHO, NHS)."
+  },
+  {
+    id: "pr-39",
+    type: "connection",
+    topic: "principles",
+    question: "What do the UK Chief Medical Officers advise in pregnancy?",
+    options: [
+      "Up to one unit a day is fine in pregnancy",
+      "Wine is fine in pregnancy, but not spirits",
+      "Safest not to drink at all",
+      "No change to drinking is needed in pregnancy"
+    ],
+    answer: 2,
+    explanation: "The safest approach in pregnancy is not to drink at all (UK CMOs); the US guidelines also say to avoid alcohol completely."
+  },
+  {
+    id: "pr-40",
+    type: "connection",
+    topic: "principles",
+    question: "In the UK, what is an offence under the Licensing Act 2003?",
+    options: [
+      "Serving any wine stronger than 15%",
+      "Selling any wine on a Sunday morning",
+      "Serving red wine colder than the room",
+      "Selling alcohol to someone drunk"
+    ],
+    answer: 3,
+    explanation: "Section 141 makes it an offence knowingly to sell alcohol to a person who is drunk."
   }
 ];
