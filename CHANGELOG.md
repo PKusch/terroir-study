@@ -7,6 +7,7 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 5 December
+- **Visual learning leads with the question:** the diagram no longer comes first. Each question stands on its own, and *Show the visual explanation* below it opens the diagram when you want it; it closes again for the next question.
 - **50 new questions, so Visual learning covers every diagram:** 10 on viticulture (coulure and millerandage, the grower's year, planting density) and 40 in a new *Principles* quiz topic on tasting, price and health. A second reviewer passed 43 as written and found nothing wrong; the other 7 were tightened. Along the way the Tasting page now says the mousse has three steps too, as the grid shows.
 - **Visual learning:** a new choice in the Mock exam tab, next to Multiple choice and Full theory paper. It shows a diagram, then the multiple-choice questions it explains, one after another (49 diagrams, from every page or just one). After each answer you see why and the line to remember. You can hide the diagram to test yourself first. It is untimed, and its answers count in your quiz record. Open it directly at `#exam/visual`.
 
