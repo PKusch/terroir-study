@@ -23,7 +23,8 @@
     "preview": "vite preview",
     "readme": "node scripts/sync-readme.mjs",
     "remember": "node scripts/build-remember.mjs",
-    "check": "npm test && node scripts/sync-readme.mjs --check && node scripts/build-remember.mjs --check"
+    "diagrams": "node scripts/build-diagram-registry.mjs",
+    "check": "npm test && node scripts/sync-readme.mjs --check && node scripts/build-remember.mjs --check && node scripts/build-diagram-registry.mjs --check"
   },
   "dependencies": {
     "react": "^19.3.1",

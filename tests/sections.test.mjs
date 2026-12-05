@@ -100,3 +100,12 @@ test("the revision sheet holds every diagram's Remember line, and is current", a
   assert.equal(REMEMBER.reduce((n, p) => n + p.lines.length, 0), DIAGRAM_INDEX.reduce((n, p) => n + p.titles.length, 0));
   for (const p of REMEMBER) for (const [t, line] of p.lines) assert.ok(line.length > 30, `${t}: line too short`);
 });
+
+test("every diagram can be opened on its own by title, and the lookup is current", async () => {
+  const { execFileSync } = await import("node:child_process");
+  execFileSync(process.execPath, [new URL("../scripts/build-diagram-registry.mjs", import.meta.url).pathname, "--check"]);
+  const src = readFileSync(new URL("../src/data/diagramRegistry.js", import.meta.url), "utf8");
+  const keys = [...src.matchAll(/^  ("[^"]+"):/gm)].map((m) => JSON.parse(m[1]));
+  const { DIAGRAM_INDEX } = await import("../src/data/diagramIndex.js");
+  assert.deepEqual(keys.sort(), DIAGRAM_INDEX.flatMap((p) => p.titles).sort());
+});
