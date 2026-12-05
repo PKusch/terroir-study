@@ -22,7 +22,7 @@ export const PRINCIPLES = [
         points: [
           "Four parts: appearance, nose, palate and conclusions.",
           "Where the grid gives a scale, choose one word and only one: a range such as 'medium(+) to high' does not answer it.",
-          "Some lines have five steps (for example acidity, tannin, body and finish, from low or light to high, full or long, with medium(-) and medium(+) between); alcohol and colour intensity have only three.",
+          "Some lines have five steps (for example acidity, tannin, body and finish, from low or light to high, full or long, with medium(-) and medium(+) between); alcohol, colour intensity and the mousse have only three.",
           "Aromas and flavours are listed as primary (from the grape), secondary (from winemaking, such as oak or malolactic conversion) and tertiary (from ageing)."
         ]
       },
@@ -50,7 +50,7 @@ export const PRINCIPLES = [
         ]
       }
     ],
-    practise: [["Taste › Describe a wine", "taste"], ["Taste › Spot the errors", "taste"]],
+    practise: [["Taste › Describe a wine", "taste"], ["Taste › Spot the errors", "taste"], ["Quiz › Principles", "quiz", "Principles"]],
     sources: [SAT, SPEC]
   },
   {
@@ -382,7 +382,7 @@ export const PRINCIPLES = [
         ]
       }
     ],
-    practise: [["Explore", "explore"]],
+    practise: [["Explore", "explore"], ["Quiz › Principles", "quiz", "Principles"]],
     sources: [
       SPEC,
       L2,
@@ -442,7 +442,7 @@ export const PRINCIPLES = [
         ]
       }
     ],
-    practise: [["Styles › Service", "styles"]],
+    practise: [["Styles › Service", "styles"], ["Quiz › Principles", "quiz", "Principles"]],
     sources: [
       SPEC,
       { title: "World Health Organization: alcohol fact sheet (June 2024)", url: "https://www.who.int/news-room/fact-sheets/detail/alcohol" },
