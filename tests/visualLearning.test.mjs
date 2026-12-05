@@ -24,8 +24,10 @@ test("rounds can be limited to one page", () => {
   assert.deepEqual(visualRounds(QUIZ_QUESTIONS, { part: "nowhere" }), []);
 });
 
-test("the page picker lists only pages that have questions", () => {
-  const pages = visualPages(QUIZ_QUESTIONS);
-  assert.ok(pages.some((p) => p.part === "climate"));
-  assert.ok(!pages.some((p) => p.part === "price"), "Price has no mapped questions");
+test("every diagram has questions, so Visual learning covers every page", async () => {
+  const { DIAGRAM_INDEX } = await import("../src/data/diagramIndex.js");
+  const rounds = visualRounds(QUIZ_QUESTIONS);
+  const without = DIAGRAM_INDEX.flatMap((p) => p.titles).filter((t) => !rounds.some((r) => r.title === t));
+  assert.deepEqual(without, []);
+  assert.equal(visualPages(QUIZ_QUESTIONS).length, DIAGRAM_INDEX.length);
 });

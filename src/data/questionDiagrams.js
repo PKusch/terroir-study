@@ -30,6 +30,13 @@ export const QUESTION_DIAGRAMS = {
     R(21, 22, "Naming the grapes: build a blend"), R(23, 24, "Places inside places"), [[25, "What a label promises: the percentage rules"], [26, "Naming the grapes: build a blend"], [27, "Places inside places"], [28, "What a label promises: the percentage rules"], [29, "Places inside places"]],
     R(30, 35, "Reading an EU wine label"), R(36, 38, "How the rules grew"), [[40, "White, red and rosé, step by step"]]
   ]),
+  ...ids("vy", [R(65, 68, "Poor fruit set: coulure and millerandage"), R(69, 71, "The grower's year"), R(72, 74, "Planting density")]),
+  ...ids("pr", [
+    [[1, "A tasting note in four parts"], [2, "A tasting note in four parts"]], R(3, 6, "One word, and only one"),
+    R(7, 11, "Where the aromas come from"), [[12, "A tasting note in four parts"], [13, "A tasting note in four parts"], [14, "A tasting note in four parts"]],
+    R(15, 20, "Readiness for drinking"), R(21, 28, "What builds a wine's price"),
+    R(29, 35, "What 14 units a week looks like"), R(36, 40, "Guidelines and harms at a glance")
+  ]),
   // Service and food questions, picked by hand.
   ...ids("sv", [R(1, 6, "Serving temperature"), R(7, 9, "Which glass?"), R(28, 32, "What food does to wine"), R(34, 40, "What food does to wine")]),
   // Sparkling and fortified questions sit in their regions; these are the
