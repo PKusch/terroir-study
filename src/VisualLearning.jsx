@@ -8,8 +8,9 @@ import { loadProgress, saveProgress, recordAnswer } from "./progress.js";
 import { markStudied } from "./studyplan.js";
 
 // ─── Visual learning ─────────────────────────────────────────────────────────
-// Multiple choice with the picture: study a diagram, then answer the questions
-// it explains, one after another. Untimed; answers count in your quiz record,
+// Multiple choice first, with the picture as an explanation: each question
+// comes on its own, and the diagram that explains it waits below, shown only
+// when asked for. Untimed; answers count in your quiz record,
 // so the Quiz's weak areas and "Diagrams to look at again" learn from them.
 const gold = "#C4A962";
 const serif = "'Cormorant Garamond', Georgia, serif";
@@ -37,7 +38,8 @@ export const VisualLearning = () => {
   const [r, setR] = useState(0);
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState(null);
-  const [showPic, setShowPic] = useState(true);
+  // The picture waits below the question until asked for.
+  const [showPic, setShowPic] = useState(false);
   const [score, setScore] = useState({ right: 0, done: 0 });
 
   const round = rounds[r];
@@ -45,7 +47,7 @@ export const VisualLearning = () => {
 
   const start = (p) => {
     setPart(p); setRounds(visualRounds(QUIZ_QUESTIONS, { part: p }));
-    setR(0); setI(0); setPicked(null); setShowPic(true); setScore({ right: 0, done: 0 });
+    setR(0); setI(0); setPicked(null); setShowPic(false); setScore({ right: 0, done: 0 });
   };
   const choose = (k) => {
     if (picked !== null) return;
@@ -57,15 +59,17 @@ export const VisualLearning = () => {
   };
   const next = () => {
     setPicked(null);
+    setShowPic(false);
     if (i + 1 < round.questions.length) setI(i + 1);
-    else { setR(r + 1); setI(0); setShowPic(true); window.scrollTo?.({ top: 0 }); }
+    else { setR(r + 1); setI(0); }
+    window.scrollTo?.({ top: 0 });
   };
 
   return (
     <div>
       <p style={{ color: "#B8B0A0", fontSize: "14px", lineHeight: 1.6, margin: "0 0 10px" }}>
-        Multiple choice with the picture in front of you. Study a diagram, then answer the questions it explains.
-        Untimed; your answers count in your quiz record.
+        Multiple choice with a picture to explain it. Answer the question first; when you want the explanation, open
+        the diagram below it. Untimed; your answers count in your quiz record.
       </p>
       <div style={{ display: "flex", gap: "10px", alignItems: "center", flexWrap: "wrap", marginBottom: "12px" }}>
         <label htmlFor="visual-page" style={{ fontSize: "12px", color: "#9c815f" }}>Diagrams from </label>
@@ -86,19 +90,8 @@ export const VisualLearning = () => {
         </div>
       ) : (
         <>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px", flexWrap: "wrap", marginBottom: "8px" }}>
-            <span style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f" }}>{round.page}</span>
-            <button aria-pressed={!showPic} onClick={() => setShowPic(!showPic)} style={pill(!showPic)}>
-              {showPic ? "Hide the diagram and test yourself" : "Show the diagram"}
-            </button>
-          </div>
-          {showPic ? <Diagram title={round.title} /> : (
-            <div style={{ background: "#1f1c18", border: "1px dashed #3a3530", borderRadius: "8px", padding: "14px", color: "#9c815f", fontSize: "13px" }}>
-              Diagram hidden: {round.title}. Answer from memory, then show it to check.
-            </div>
-          )}
-
-          <section aria-label="Question" style={{ background: "#1E1E1E", border: "1px solid #3a3530", borderRadius: "10px", padding: "16px", marginTop: "14px" }}>
+          <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f", marginBottom: "8px" }}>{round.page}</div>
+          <section aria-label="Question" style={{ background: "#1E1E1E", border: "1px solid #3a3530", borderRadius: "10px", padding: "16px" }}>
             <div style={{ fontSize: "11px", color: "#9c815f", marginBottom: "6px" }}>Question {i + 1} of {round.questions.length} on this diagram</div>
             <div style={{ fontFamily: serif, fontSize: "19px", color: "#E8E4D9", lineHeight: 1.4, marginBottom: "12px" }}>{q.question}</div>
             <div role="group" aria-label="Options" style={{ display: "grid", gap: "8px" }}>
@@ -130,6 +123,14 @@ export const VisualLearning = () => {
               </div>
             )}
           </section>
+
+          {/* The visual explanation: below the question, shown only when asked for. */}
+          <div style={{ marginTop: "14px" }}>
+            <button aria-expanded={showPic} onClick={() => setShowPic(!showPic)} style={{ ...pill(showPic), padding: "8px 14px" }}>
+              {showPic ? "Hide the visual explanation" : "Show the visual explanation"}
+            </button>
+            {showPic && <div style={{ marginTop: "10px" }}><Diagram title={round.title} /></div>}
+          </div>
         </>
       )}
     </div>
