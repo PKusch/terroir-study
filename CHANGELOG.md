@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 5 December
+- **Visual learning:** a new choice in the Mock exam tab, next to Multiple choice and Full theory paper. It shows a diagram, then the multiple-choice questions it explains, one after another (49 diagrams, from every page or just one). After each answer you see why and the line to remember. You can hide the diagram to test yourself first. It is untimed, and its answers count in your quiz record. Open it directly at `#exam/visual`.
+
 ### 4 December
 - Housekeeping: the README describes the Tasting, Price and Health diagrams, the revision sheet and the newer tests, and its home-page screenshot is current. The bug form asks whether the app was used online, offline or from the home screen, and the pull-request checklist asks for `npm run check` and a second reviewer for new facts. Two new tests check the home-screen shortcuts and the sitemap.
 
