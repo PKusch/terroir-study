@@ -115,6 +115,7 @@ npm test           # the tests over the data and the logic, no browser needed
 npm run dev        # the app, for a visual change
 npm run readme     # update the counts the README quotes after adding content
 npm run remember   # update the revision sheet after changing a diagram
+npm run diagrams   # update the diagram lookup after adding or renaming one
 npm run check      # everything CI checks, in one go
 npm run coverage   # questions per region, fewest first, per topic, and why vs recall
 npm run quizcheck  # quiz questions where the right answer is the longest option
