@@ -208,7 +208,7 @@ export const REMEMBER = [
    ],
    [
     "One word, and only one",
-    "Pick exactly one step: the grid asks for one and only one, so a range such as 'medium(+) to high' does not answer it. Five steps for acidity, tannin, body and finish (with medium(-) and medium(+)); three for alcohol and colour intensity."
+    "Pick exactly one step: the grid asks for one and only one, so a range such as 'medium(+) to high' does not answer it. Five steps for acidity, tannin, body and finish (with medium(-) and medium(+)); three for alcohol, colour intensity and the mousse."
    ],
    [
     "Where the aromas come from",

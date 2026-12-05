@@ -25,8 +25,8 @@ export const PickOne = () => {
   return (
     <Figure
       title="One word, and only one"
-      idea="Where the grid gives a scale, you choose a single step. Most structure lines have five steps; alcohol and colour intensity have three. Try them."
-      remember="Pick exactly one step: the grid asks for one and only one, so a range such as 'medium(+) to high' does not answer it. Five steps for acidity, tannin, body and finish (with medium(-) and medium(+)); three for alcohol and colour intensity.">
+      idea="Where the grid gives a scale, you choose a single step. Most structure lines have five steps; alcohol and colour intensity (and, for sparkling wine, the mousse) have three. Try them."
+      remember="Pick exactly one step: the grid asks for one and only one, so a range such as 'medium(+) to high' does not answer it. Five steps for acidity, tannin, body and finish (with medium(-) and medium(+)); three for alcohol, colour intensity and the mousse.">
       <Scale label="Acidity (five steps)" steps={FIVE} value={acid} onPick={setAcid} />
       <Scale label="Alcohol (three steps)" steps={THREE} value={alc} onPick={setAlc} />
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "8px", fontSize: "13px" }}>
