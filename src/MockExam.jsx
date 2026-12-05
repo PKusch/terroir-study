@@ -1,4 +1,6 @@
 import { useState, useEffect, useRef } from "react";
+import { VisualLearning } from "./VisualLearning.jsx";
+import { subFromHash } from "./tabs.js";
 import { DiagramLinks } from "./DiagramLinks.jsx";
 import { COUNTRIES } from "./data/regions.js";
 import { QUIZ_QUESTIONS } from "./data/quiz.js";
@@ -376,14 +378,21 @@ const ChoiceExam = ({ active = true }) => {
 
 // Two kinds of mock: the multiple-choice part alone, or the whole theory paper
 // with its written questions. Both stay mounted, so switching between them
-// never throws away a paper in progress.
+// never throws away a paper in progress. A third tab, Visual learning, is
+// untimed multiple choice beside the diagram that explains each question.
 const KINDS = [
   { id: "choice", label: "Multiple choice" },
-  { id: "full", label: "Full theory paper" }
+  { id: "full", label: "Full theory paper" },
+  { id: "visual", label: "Visual learning" }
 ];
 
 export const MockExam = ({ active = true }) => {
-  const [kind, setKind] = useState("choice");
+  // #exam/visual opens Visual learning directly; the address follows the choice.
+  const [kind, setKindState] = useState(() => (typeof window !== "undefined" && subFromHash(window.location.hash) === "visual" ? "visual" : "choice"));
+  const setKind = (k) => {
+    setKindState(k);
+    if (window.location.hash.startsWith("#exam")) window.history.replaceState(null, "", k === "visual" ? "#exam/visual" : "#exam");
+  };
   return (
     <div>
       <div role="group" aria-label="Kind of mock exam" style={{ display: "flex", gap: "6px", marginBottom: "12px", flexWrap: "wrap" }}>
@@ -400,6 +409,7 @@ export const MockExam = ({ active = true }) => {
       </div>
       <div hidden={kind !== "choice"}><ChoiceExam active={active && kind === "choice"} /></div>
       <div hidden={kind !== "full"}><FullPaper /></div>
+      {kind === "visual" && <VisualLearning />}
     </div>
   );
 };
