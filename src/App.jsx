@@ -340,7 +340,7 @@ export default function WsetStudyApp() {
           {mode === "principles" && <PrinciplesPanel onMode={setMode} onQuizTopic={quizTopic} />}
           {mode === "explore" && <ExplorePanel region={activeRegion} />}
           {mode === "connect" && <ConnectionChain region={activeRegion} />}
-          {mode === "taste" && <TastePanel region={activeRegion} />}
+          {mode === "taste" && <TastePanel region={activeRegion} onRegion={(key) => { const c = countryOf(key); if (c) setCountry(c); setActiveRegion(key); setZoomed(false); }} />}
           {/* Always mounted, so a paper in progress and its clock survive a trip to another tab */}
           {examSeen && (
             <div style={{ display: mode === "exam" ? "block" : "none" }}>

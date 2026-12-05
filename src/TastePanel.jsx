@@ -25,7 +25,7 @@ const LEVEL_LABEL = { low: "Low", medium: "Medium", high: "High" };
 
 const emptyGiven = () => ({ body: null, acidity: null, tannin: null, aromas: [] });
 
-const TasteExercise = ({ region }) => {
+const TasteExercise = ({ region, onRegion }) => {
   // A new wine is drawn from the selected region each time it changes, and
   // from a random region after "Next wine".
   const [exercise, setExercise] = useState(() => buildExercise(REGIONS, GRAPES, Math.random, region));
@@ -44,6 +44,13 @@ const TasteExercise = ({ region }) => {
   useEffect(() => {
     if (region && exercise && region !== exercise.regionKey) startWine(region);
   }, [region]);
+
+  // The map follows the wine: when a wine comes from another region (after
+  // "Next wine", or when the clicked region has no grape to taste), the map,
+  // heading and country move there too.
+  useEffect(() => {
+    if (exercise && onRegion && exercise.regionKey !== region) onRegion(exercise.regionKey);
+  }, [exercise]);
 
   if (!exercise) {
     return <div style={{ color: "#B8B0A0", fontSize: "13px" }}>No grape profiles to taste yet.</div>;
@@ -334,7 +341,7 @@ const MODES = [
   { id: "apart", label: "Tell them apart" }
 ];
 
-export const TastePanel = ({ region }) => {
+export const TastePanel = ({ region, onRegion }) => {
   const [mode, setMode] = useState("describe");
   return (
     <div>
@@ -350,7 +357,7 @@ export const TastePanel = ({ region }) => {
           }}>{m.label}</button>
         ))}
       </div>
-      {mode === "describe" ? <TasteExercise region={region} /> : mode === "errors" ? <NoteDrill /> : <TellApart />}
+      {mode === "describe" ? <TasteExercise region={region} onRegion={onRegion} /> : mode === "errors" ? <NoteDrill /> : <TellApart />}
     </div>
   );
 };
