@@ -246,7 +246,7 @@ function idsFor(questions, paperId, progress) {
 export function paperPoolSize(questions, paperId, { progress = {}, country = "All" } = {}) {
   const only = idsFor(questions, paperId, progress);
   const filter = isFixedPaper(paperId) ? "All" : country;
-  return only ? buildExam(questions, { length: 1000, country: filter, only }).entries.length : examPoolSize(questions, filter);
+  return only ? buildExam(questions, { length: Infinity, country: filter, only }).entries.length : examPoolSize(questions, filter);
 }
 
 // The exam for a kind of paper. A numbered paper is fully fixed: its questions,

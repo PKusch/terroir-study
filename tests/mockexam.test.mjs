@@ -324,3 +324,8 @@ test("every quiz topic has a place in the real paper's mix", async () => {
   const topics = new Set(QUIZ_QUESTIONS.map((q) => q.topic).filter(Boolean));
   for (const t of topics) assert.ok(t in TOPIC_OUTCOMES, `add topic "${t}" to TOPIC_OUTCOMES in src/mockexam.js`);
 });
+
+test("Not yet seen counts every unseen question, past a thousand", () => {
+  assert.equal(paperPoolSize(QUIZ_QUESTIONS, "unseen", { progress: {} }), multipleChoice(QUIZ_QUESTIONS).length);
+  assert.ok(multipleChoice(QUIZ_QUESTIONS).length > 1000);
+});
