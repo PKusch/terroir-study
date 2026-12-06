@@ -170,7 +170,7 @@ const ChoiceExam = ({ active = true }) => {
             mark each, nothing lost for a wrong answer, and a pass mark of {Math.round(PASS_MARK * 100)}%. WSET sets
             no time for that part on its own (it gives two hours for the whole theory paper, which also has four
             written questions of 25 marks each, and each part needs 55% on its own), so the clock here is this
-            app's own: 72 seconds a question. Your quiz progress is not touched.
+            app's own: 72 seconds a question. A random mix from every country follows WSET's split of the 50 marks across the syllabus. Your quiz progress is not touched.
           </p>
         </div>
 
