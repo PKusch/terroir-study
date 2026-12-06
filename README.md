@@ -110,7 +110,7 @@ The Quiz, Taste and the revision sheet's *Test me* keep a record in your browser
 
 **Works on a phone.** The ten tabs and nine country buttons fit a small screen, the map scales to the width, and every drill works with a finger. On Taste the tasting tools come first, with the map below them. Nothing is installed and nothing is sent anywhere: your progress stays in your browser, and a button at the foot of the page saves it to a file.
 
-**Choose your paper.** The mock exam offers a random mix, three fixed numbered papers you can compare week to week, and papers built from what you have missed or not yet seen.
+**Choose your paper.** The mock exam offers a random mix in the real paper's proportions, thirty fixed numbered papers you can compare week to week, and papers built from what you have missed or not yet seen.
 
 <img src="docs/screenshots/exam-setup.jpg" alt="Choosing a mock exam paper" width="420" />
 
