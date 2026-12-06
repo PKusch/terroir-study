@@ -101,6 +101,12 @@ point to, not from memory.
 - A new multiple-choice question joins the mock exams automatically. Papers 1 and
   2 are frozen and do not change; the new question lands on one of the later
   papers, which appear as the bank grows.
+- A random mix and the full theory paper draw questions in WSET's split of the
+  50 marks, using `outcomeOf` in `src/mockexam.js` to place each question. A new
+  quiz topic must be added there (a test fails until it is). The Principles
+  questions are placed by id: pr-01 to pr-20 tasting (left out of the theory
+  papers), pr-21 to pr-28 price, pr-29 to pr-40 health. New Principles
+  questions need new ranges there.
 
 ## Telling people what changed
 
