@@ -280,12 +280,14 @@ export default function WsetStudyApp() {
             {showDetail ? (
               <Suspense fallback={null}><DetailMap regionKey={activeRegion} /></Suspense>
             ) : (
+              <Suspense fallback={<div style={{ aspectRatio: "500 / 420" }} />}>
               <CountryMap
                 activeRegion={mode === "quiz" ? null : activeRegion}
                 onRegionClick={handleRegionClick}
                 quizMode={mode === "quiz"}
                 heat={heat?.colours}
               />
+              </Suspense>
             )}
           </div>
         </div>

@@ -167,8 +167,13 @@ test("every country in the region table has a map, and every map a country", asy
   const { readFileSync } = await import("node:fs");
   const src = readFileSync(new URL("../src/maps.jsx", import.meta.url), "utf8");
   const { COUNTRIES } = await import("../src/data/regions.js");
-  const listed = [...src.matchAll(/"?([\w ]+)"?: \w+Map/g)].map((m) => m[1].trim()).sort();
-  assert.deepEqual(listed, Object.keys(COUNTRIES).sort());
+  const rows = [...src.matchAll(/"?([\w ]+)"?: load\(\(\) => import\("\.\/(\w+)\.jsx"\), "(\w+)"\)/g)];
+  assert.deepEqual(rows.map((m) => m[1].trim()).sort(), Object.keys(COUNTRIES).sort());
+  // Each line names a map file that exists and the component it exports.
+  for (const [, , file, name] of rows) {
+    const map = readFileSync(new URL(`../src/${file}.jsx`, import.meta.url), "utf8");
+    assert.match(map, new RegExp(`export const ${name}\\b`), `${file}.jsx exports ${name}`);
+  }
 });
 
 test("the New World map draws exactly the regions the data describes", () => {
