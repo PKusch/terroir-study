@@ -3,7 +3,6 @@ import { tabFromHash, subFromHash, tabTitle } from "./tabs.js";
 import { REGIONS, COUNTRIES } from "./data/regions.js";
 import { MAPS } from "./maps.jsx";
 import { PrintSheet } from "./PrintSheet.jsx";
-import { PLACES } from "./data/places.js";
 import { countryOf } from "./data/projections.js";
 // Tabs that are not the first screen load only when opened, so a phone
 // downloads the home page first instead of every quiz question and diagram.
@@ -123,7 +122,9 @@ export default function WsetStudyApp() {
   // Zooming in shows the region's own places; only where there are some to show.
   // These tabs are whole pages of their own, with no map above them.
   const noMap = mode === "home" || mode === "principles" || mode === "exam" || mode === "drill" || mode === "styles" || mode === "written";
-  const canZoom = mode !== "quiz" && !noMap && Object.keys(PLACES[activeRegion] ?? {}).length > 0;
+  // Every region has places to zoom into (tests/places.test.mjs checks at least
+  // three), so the places themselves load only with the zoomed-in map.
+  const canZoom = mode !== "quiz" && !noMap && Boolean(REGIONS[activeRegion]);
   const showDetail = zoomed && canZoom;
 
   const quietButton = {
