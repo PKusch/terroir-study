@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { COUNTRIES, REGIONS } from "./data/regions.js";
-import { countryOf } from "./data/projections.js";
+import { COUNTRIES, REGIONS, countryOf } from "./data/regions.js";
 import { COMMAND_WORDS, KINDS, randomWritten, selfScore, wordCount } from "./written.js";
 import { FullWritten } from "./FullWritten.jsx";
 

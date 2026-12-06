@@ -9,7 +9,7 @@
 // such paper from the app's own questions and notes.
 import { buildExam, marksToPass, FULL_LENGTH } from "./mockexam.js";
 import { buildFull, fullChoices, fullRegions, TOTAL } from "./fullwritten.js";
-import { countryOf } from "./data/projections.js";
+import { countryOf } from "./data/regions.js";
 import { shuffled } from "./random.js";
 
 export const PAPER_SECONDS = 2 * 60 * 60;
