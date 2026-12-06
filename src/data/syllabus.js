@@ -76,5 +76,6 @@ export const SYLLABUS = [
 export const EXAM_FACTS = [
   "Theory: 50 multiple-choice questions and four written questions of 25 marks, in two hours.",
   "Tasting: two still wines, blind, in 30 minutes.",
+  "The 50 multiple-choice marks: 8 vineyard and winery, 28 still wines, 5 sparkling, 5 fortified, 4 service, food and health.",
   "Each part needs 55% on its own."
 ];
