@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { VisualLearning } from "./VisualLearning.jsx";
+import { ScoreRows } from "./ScoreRows.jsx";
 import { subFromHash } from "./tabs.js";
 import { DiagramLinks } from "./DiagramLinks.jsx";
 import { COUNTRIES } from "./data/regions.js";
@@ -265,22 +266,13 @@ const ChoiceExam = ({ active = true }) => {
         </div>
 
         <div style={{ ...card, marginBottom: "16px" }}>
+          <div style={label}>By part of the syllabus</div>
+          <ScoreRows rows={result.byOutcome.map((o) => ({ key: o.id, name: o.label, correct: o.correct, total: o.total }))} />
+        </div>
+
+        <div style={{ ...card, marginBottom: "16px" }}>
           <div style={label}>By country</div>
-          <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            {result.byCountry.map((row) => (
-              <div key={row.country}>
-                <div style={{ display: "flex", justifyContent: "space-between", fontSize: "12px", color: "#D5D0C4" }}>
-                  <span>{row.country}</span>
-                  <span style={{ color: row.correct / row.total < PASS_MARK ? "#C47B7B" : "#B8B0A0" }}>
-                    {row.correct} of {row.total}
-                  </span>
-                </div>
-                <div style={{ height: "4px", background: "#2a2520", borderRadius: "2px", marginTop: "3px" }}>
-                  <div style={{ height: "4px", width: `${(row.correct / row.total) * 100}%`, background: row.correct / row.total < PASS_MARK ? "#C47B7B" : "#7BC47B", borderRadius: "2px" }} />
-                </div>
-              </div>
-            ))}
-          </div>
+          <ScoreRows rows={result.byCountry.map((r) => ({ key: r.country, name: r.country, correct: r.correct, total: r.total }))} />
         </div>
 
         {result.missed.length > 0 && (
