@@ -2,7 +2,7 @@ import { lazy, Suspense } from "react";
 import { COUNTRIES, REGIONS } from "./data/regions.js";
 import { QUIZ_COUNT, GRAPE_COUNT, PLACE_COUNT } from "./data/quizCount.js";
 import { DIAGRAM_INDEX, diagramOfTheDay } from "./data/diagramIndex.js";
-import { figureId } from "./Figure.jsx";
+import { figureId } from "./figureId.js";
 import { SYLLABUS, SPEC_SOURCE, SAT_SOURCE, EXAM_FACTS } from "./data/syllabus.js";
 import { WINE_COUNTRIES, regionsOf } from "./data/wineCountries.js";
 

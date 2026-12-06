@@ -1,5 +1,6 @@
 import { regionsFor } from "./data/regionDiagrams.js";
 import { REGIONS } from "./data/regions.js";
+import { figureId } from "./figureId.js";
 
 // A card for one diagram (climate, winemaking): a title, the idea in a sentence, the
 // picture, and what to remember for the exam.
@@ -9,7 +10,7 @@ export const COLD = "#6FA8DC";
 export const WARM = "#E07A5F";
 
 // Each diagram gets an id from its title, so summary cards can link to it.
-export const figureId = (title) => "fig-" + title.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+export { figureId };
 
 export const Figure = ({ title, idea, remember, source, children }) => (
   <figure id={figureId(title)} style={{ scrollMarginTop: "80px", minWidth: 0, margin: 0, background: "#1f1c18", border: "1px solid #2a2520", borderRadius: "8px", padding: "14px 16px" }}>
