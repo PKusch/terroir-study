@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 6 December
+- **Mock exams in the real paper's mix:** a random paper drawn from every country, and the multiple choice in the Full theory paper, now split the way WSET splits its 50 marks: 8 on the vineyard and the winery, 28 on still wines, 5 on sparkling, 5 on fortified and 4 on service, food and health. Before, the draw was purely random, so a paper usually had only two or three sparkling or fortified questions. Half papers and quick tens keep the same proportions. Questions on the tasting grid are left out of these papers, because tasting is a separate exam. The numbered papers and *Missed before* / *Not yet seen* are unchanged.
+
 ### 5 December
 - **Visual learning leads with the question:** the diagram no longer comes first. Each question stands on its own, and *Show the visual explanation* below it opens the diagram when you want it; it closes again for the next question.
 - **50 new questions, so Visual learning covers every diagram:** 10 on viticulture (coulure and millerandage, the grower's year, planting density) and 40 in a new *Principles* quiz topic on tasting, price and health. A second reviewer passed 43 as written and found nothing wrong; the other 7 were tightened. Along the way the Tasting page now says the mousse has three steps too, as the grid shows.
