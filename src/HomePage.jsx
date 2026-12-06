@@ -1,9 +1,7 @@
 import { COUNTRIES, REGIONS } from "./data/regions.js";
-import { QUIZ_COUNT } from "./data/quizCount.js";
+import { QUIZ_COUNT, GRAPE_COUNT, PLACE_COUNT } from "./data/quizCount.js";
 import { DIAGRAM_INDEX, diagramOfTheDay } from "./data/diagramIndex.js";
 import { figureId } from "./Figure.jsx";
-import { GRAPES } from "./data/grapes.js";
-import { PLACES } from "./data/places.js";
 import { SYLLABUS, SPEC_SOURCE, SAT_SOURCE, EXAM_FACTS } from "./data/syllabus.js";
 import { WorldMap, WINE_COUNTRIES, regionsOf } from "./WorldMap.jsx";
 
@@ -27,13 +25,12 @@ const COUNTRY_CARDS = [
   ...Object.values(WINE_COUNTRIES).filter((w) => w.region).map((w) => ({ name: w.label, country: "New World", regions: regionsOf(w) }))
 ];
 
-const placeCount = Object.values(PLACES).reduce((n, p) => n + Object.keys(p ?? {}).length, 0);
 const STATS = [
   [COUNTRY_CARDS.length, "countries"],
   [Object.keys(REGIONS).length, "regions"],
-  [placeCount, "places on the map"],
+  [PLACE_COUNT, "places on the map"],
   [QUIZ_COUNT.toLocaleString("en-GB"), "quiz questions"],
-  [Object.keys(GRAPES).length, "grapes"],
+  [GRAPE_COUNT, "grapes"],
   [DIAGRAM_INDEX.reduce((n, p) => n + p.titles.length, 0), "diagrams"]
 ];
 
