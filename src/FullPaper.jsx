@@ -5,6 +5,7 @@ import { scoreFull, TOTAL } from "./fullwritten.js";
 import { scoreExam, shownOptions, formatClock } from "./mockexam.js";
 import { buildFullPaper, judgePaper, PAPER_SECONDS, WRITTEN_TOTAL } from "./fullpaper.js";
 import { useTwoStep } from "./useTwoStep.js";
+import { ScoreRows } from "./ScoreRows.jsx";
 
 const serif = "'Cormorant Garamond', Georgia, serif";
 const gold = "#C4A962";
@@ -198,6 +199,11 @@ export const FullPaper = () => {
         <div style={{ fontSize: "12px", color: "#9c815f", marginTop: "6px" }}>
           Time used: {formatClock(usedSeconds)} of {formatClock(PAPER_SECONDS)}. The written score rises as you tick the points below.
         </div>
+      </div>
+
+      <div style={card}>
+        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#9c815f", marginBottom: "8px" }}>Multiple choice by part of the syllabus</div>
+        <ScoreRows rows={mcqResult.byOutcome.map((o) => ({ key: o.id, name: o.label, correct: o.correct, total: o.total }))} />
       </div>
 
       <h3 style={{ fontFamily: serif, fontSize: "20px", color: "#E8E4D9", margin: "16px 0 8px", fontWeight: 600 }}>Mark your written answers</h3>
