@@ -23,7 +23,7 @@ A visual study tool for WSET Level 3, built around maps, the reasons behind each
 
 <br />
 
-| 🌍 **9** countries | 🗺️ **77** regions | 📍 **439** places on the map | ❓ **1395** quiz questions | 🍇 **124** grapes | ✅ **282** tests |
+| 🌍 **9** countries | 🗺️ **77** regions | 📍 **439** places on the map | ❓ **1395** quiz questions | 🍇 **124** grapes | ✅ **283** tests |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 
 </div>
@@ -464,7 +464,7 @@ Built by someone actively studying for WSET Level 3 who got frustrated with exis
 npm test
 ```
 
-282 tests cover the pure logic with no browser needed: progress and spacing, the taste marker, backups, summaries, the map maths, the region and quiz data (every question points at a real region, every place lands on its region, every grape has a profile), the mock exam (building, shuffling, fixed papers, marking against the pass mark), the map drill (rounds, placing a click, scoring), the diagrams (every one has its idea and a line to remember, every link points at a real diagram, the revision sheet is current), the offline worker, readable text contrast, and that no file imports a name it never uses.
+283 tests cover the pure logic with no browser needed: progress and spacing, the taste marker, backups, summaries, the map maths, the region and quiz data (every question points at a real region, every place lands on its region, every grape has a profile), the mock exam (building, shuffling, fixed papers, marking against the pass mark), the map drill (rounds, placing a click, scoring), the diagrams (every one has its idea and a line to remember, every link points at a real diagram, the revision sheet is current), the offline worker, readable text contrast, and that no file imports a name it never uses.
 
 ## License
 
