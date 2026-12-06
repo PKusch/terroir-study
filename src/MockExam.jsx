@@ -403,6 +403,12 @@ export const MockExam = ({ active = true }) => {
     setKindState(k);
     if (window.location.hash.startsWith("#exam")) window.history.replaceState(null, "", k === "visual" ? "#exam/visual" : "#exam");
   };
+  // A link to #exam/visual while this tab is already open still opens it.
+  useEffect(() => {
+    const follow = () => { if (window.location.hash.startsWith("#exam") && subFromHash(window.location.hash) === "visual") setKindState("visual"); };
+    window.addEventListener("hashchange", follow);
+    return () => window.removeEventListener("hashchange", follow);
+  }, []);
   return (
     <div>
       <div role="group" aria-label="Kind of mock exam" style={{ display: "flex", gap: "6px", marginBottom: "12px", flexWrap: "wrap" }}>
