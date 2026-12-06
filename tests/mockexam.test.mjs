@@ -308,3 +308,13 @@ test("a filtered exam is a plain draw, and a thin outcome is filled from the res
   // The small set has only still-wine questions, yet still gives the length asked for.
   assert.equal(buildExam(Q, { length: 3, rng: counter() }).entries.length, 3);
 });
+
+test("results are split by part of the syllabus, in the specification's order", () => {
+  const ids = ["pr-01", "sv-01", "fr-02", "vy-01"];
+  const exam = { entries: ids.map((id) => ({ id, order: [0, 1, 2, 3] })), seconds: 0 };
+  const right = ids.map((id) => QUIZ_QUESTIONS.find((q) => q.id === id).answer);
+  right[1] = (right[1] + 1) % 4; // get the service question wrong
+  const r = scoreExam(exam, right, QUIZ_QUESTIONS);
+  assert.deepEqual(r.byOutcome.map((o) => [o.id, o.correct, o.total]), [["lo1", 1, 1], ["lo2", 1, 1], ["lo5", 0, 1], ["tasting", 1, 1]]);
+  assert.equal(r.byOutcome[0].label, "Vineyard and winery");
+});

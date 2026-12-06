@@ -43,6 +43,13 @@ export const EXAM_SPLIT = [
   { id: "lo5", label: "Service, food and health", count: 4 }
 ];
 
+// Labels for results by part of the syllabus. Tasting questions can turn up
+// in a numbered or a history paper, so they get a row of their own.
+export const OUTCOME_LABELS = {
+  ...Object.fromEntries(EXAM_SPLIT.map((o) => [o.id, o.label])),
+  tasting: "Tasting grid"
+};
+
 // The Principles questions cover three topics, in this order of ids: tasting
 // (pr-01 to pr-20), price (pr-21 to pr-28) and health (pr-29 to pr-40). Tasting
 // is the separate tasting exam (Unit 2), not the theory paper, so it has no
@@ -258,6 +265,7 @@ export function scoreExam(exam, answers, questions) {
   const byId = new Map(questions.map((q) => [q.id, q]));
   const total = exam.entries.length;
   const countries = new Map();
+  const outcomes = new Map();
   const missed = [];
   let correct = 0;
   let answered = 0;
@@ -268,6 +276,10 @@ export function scoreExam(exam, answers, questions) {
     const row = countries.get(country) ?? { country, correct: 0, total: 0 };
     row.total++;
     countries.set(country, row);
+    const oid = outcomeOf(q) ?? "tasting";
+    const orow = outcomes.get(oid) ?? { id: oid, label: OUTCOME_LABELS[oid], correct: 0, total: 0 };
+    orow.total++;
+    outcomes.set(oid, orow);
 
     const picked = answers[i];
     const given = Number.isInteger(picked) && picked >= 0 && picked < entry.order.length;
@@ -275,6 +287,7 @@ export function scoreExam(exam, answers, questions) {
     if (given && entry.order[picked] === q.answer) {
       correct++;
       row.correct++;
+      orow.correct++;
     } else {
       missed.push({
         id: q.id,
@@ -298,6 +311,8 @@ export function scoreExam(exam, answers, questions) {
     percent: Math.round(fraction * 1000) / 10,
     passed: total > 0 && fraction >= PASS_MARK,
     byCountry: [...countries.values()],
+    // The same score by part of the syllabus, in the specification's order.
+    byOutcome: Object.keys(OUTCOME_LABELS).filter((id) => outcomes.has(id)).map((id) => outcomes.get(id)),
     missed
   };
 }
