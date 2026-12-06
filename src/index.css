@@ -35,6 +35,17 @@ button {
   overflow-x: auto;
 }
 
+/* Ten tabs in one row need a wide screen: on a tablet or a narrow window they
+   squeezed until the labels ran into each other. Two rows of five instead. */
+@media (min-width: 521px) and (max-width: 1100px) {
+  .mode-tabs {
+    flex-wrap: wrap;
+  }
+  .mode-tab {
+    flex: 1 1 18% !important;
+  }
+}
+
 @media (max-width: 520px) {
   /* Ten tabs do not fit one row on a phone: wrap them into rows, so none
      is hidden off the edge. */
