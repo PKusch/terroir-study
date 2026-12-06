@@ -1,9 +1,8 @@
 import { useState, useEffect, lazy, Suspense } from "react";
 import { tabFromHash, subFromHash, tabTitle } from "./tabs.js";
-import { REGIONS, COUNTRIES } from "./data/regions.js";
+import { REGIONS, COUNTRIES, countryOf } from "./data/regions.js";
 import { MAPS } from "./maps.jsx";
 import { PrintSheet } from "./PrintSheet.jsx";
-import { countryOf } from "./data/projections.js";
 // Tabs that are not the first screen load only when opened, so a phone
 // downloads the home page first instead of every quiz question and diagram.
 const QuizMode = lazy(() => import("./QuizMode.jsx").then((m) => ({ default: m.QuizMode })));

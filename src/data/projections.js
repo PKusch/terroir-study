@@ -2,7 +2,7 @@
 // The zoomed view draws the country map with a tighter view box and places
 // markers with the same projection the map itself uses, so the two agree.
 import { geoToSvg, geoToSvgItaly, geoToSvgSpain, geoToSvgGermany, geoToSvgAustria, geoToSvgPortugal, geoToSvgMadeira, geoToSvgHungary, geoToSvgGreece } from "../geo.js";
-import { COUNTRIES } from "./regions.js";
+import { countryOf } from "./regions.js";
 import { FRANCE_REGION_PATHS } from "./france-map.js";
 import { ITALY_REGION_PATHS } from "./italy-map.js";
 import { SPAIN_REGION_PATHS } from "./spain-map.js";
@@ -37,9 +37,9 @@ const PROJECTIONS = {
   "New World": (key) => NEW_WORLD_PROJECTIONS[key]
 };
 
-export function countryOf(regionKey) {
-  return Object.keys(COUNTRIES).find((c) => COUNTRIES[c].includes(regionKey)) ?? null;
-}
+// countryOf lives in regions.js, so screens that only need a region's country
+// do not load every country's outlines; it is passed on here for the map code.
+export { countryOf };
 
 export function pathFor(regionKey) {
   const c = countryOf(regionKey);

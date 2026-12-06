@@ -24,3 +24,8 @@ export const COUNTRIES = {
   Greece: Object.keys(GREECE_REGIONS),
   "New World": Object.keys(NEW_WORLD_REGIONS)
 };
+
+// The country a region belongs to, or null.
+export function countryOf(regionKey) {
+  return Object.keys(COUNTRIES).find((c) => COUNTRIES[c].includes(regionKey)) ?? null;
+}
