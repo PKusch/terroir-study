@@ -3,7 +3,8 @@ import { QUIZ_COUNT, GRAPE_COUNT, PLACE_COUNT } from "./data/quizCount.js";
 import { DIAGRAM_INDEX, diagramOfTheDay } from "./data/diagramIndex.js";
 import { figureId } from "./Figure.jsx";
 import { SYLLABUS, SPEC_SOURCE, SAT_SOURCE, EXAM_FACTS } from "./data/syllabus.js";
-import { WorldMap, WINE_COUNTRIES, regionsOf } from "./WorldMap.jsx";
+import { WorldMap } from "./WorldMap.jsx";
+import { WINE_COUNTRIES, regionsOf } from "./data/wineCountries.js";
 
 // ─── Home page ───────────────────────────────────────────────────────────────
 // What the app is, a world map to start from, every country and region one

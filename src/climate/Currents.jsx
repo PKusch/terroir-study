@@ -1,5 +1,5 @@
 import { WORLD_COUNTRIES, WORLD_VIEWBOX, WORLD_FIT } from "../data/world-map.js";
-import { WINE_COUNTRIES } from "../WorldMap.jsx";
+import { WINE_COUNTRIES } from "../data/wineCountries.js";
 import { toMap } from "../projection.js";
 import { CURRENTS } from "./data.js";
 import { Figure, ink, COLD, WARM } from "../Figure.jsx";
