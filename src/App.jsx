@@ -256,7 +256,7 @@ export default function WsetStudyApp() {
       </div>
 
       {/* ── Main Content ── */}
-      <main style={{
+      <main className={mode === "taste" ? "taste-first" : undefined} style={{
         display: "flex",
         flexDirection: "column",
         maxWidth: "900px",
@@ -334,7 +334,7 @@ export default function WsetStudyApp() {
         )}
 
         {/* Content Panel */}
-        <div key={restored} style={{ padding: "16px 20px 40px" }}>
+        <div key={restored} className="content-panel" style={{ padding: "16px 20px 40px" }}>
           <Suspense fallback={<p style={{ color: "#9c815f", fontSize: "13px" }}>Loading…</p>}>
           {mode === "home" && <HomePage onCountry={(c) => { setCountry(c); setActiveRegion(COUNTRIES[c][0]); setZoomed(false); setMode("explore"); }} onRegion={studyRegion} onMode={openTab} />}
           {mode === "principles" && <PrinciplesPanel onMode={setMode} onQuizTopic={quizTopic} />}

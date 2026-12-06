@@ -53,6 +53,12 @@ button {
   .mode-icon {
     display: none;
   }
+  /* On Taste the tools come first: the map would otherwise fill the whole
+     first screen. The map, which follows the wine, sits below them. */
+  main.taste-first > .content-panel {
+    order: -1;
+    padding-bottom: 8px !important;
+  }
 }
 
 /* ── Printing: one revision sheet per region ─────────────────────────────── */

@@ -7,6 +7,8 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 6 December
+- **Taste on a phone:** the tasting tools now come first, so you can start describing a wine without scrolling past the map. The map, which follows the wine, sits below them. On a wider screen nothing changes.
+- On a phone the README's screenshot now shows all ten tabs, and a link to `#exam/visual` opens Visual learning even when the Mock exam tab is already open.
 - **Mock exams in the real paper's mix:** a random paper drawn from every country, and the multiple choice in the Full theory paper, now split the way WSET splits its 50 marks: 8 on the vineyard and the winery, 28 on still wines, 5 on sparkling, 5 on fortified and 4 on service, food and health. Before, the draw was purely random, so a paper usually had only two or three sparkling or fortified questions. Half papers and quick tens keep the same proportions. Questions on the tasting grid are left out of these papers, because tasting is a separate exam. The numbered papers and *Missed before* / *Not yet seen* are unchanged.
 
 ### 5 December
