@@ -60,23 +60,24 @@ function principlesOutcome(id) {
   return n <= 28 ? "lo2" : "lo5";
 }
 
+// The learning outcome of each quiz topic. A region question has no topic and
+// is a still wine. A new topic must be added here: a test checks every topic in
+// the bank has a place.
+export const TOPIC_OUTCOMES = {
+  vineyard: "lo1",
+  winery: "lo1",
+  law: "lo2",
+  sparkling: "lo3",
+  fortified: "lo4",
+  service: "lo5",
+  principles: principlesOutcome
+};
+
 // The learning outcome a question belongs to, or null if it is not theory.
 export function outcomeOf(q) {
-  switch (q.topic) {
-    case "vineyard":
-    case "winery":
-      return "lo1";
-    case "sparkling":
-      return "lo3";
-    case "fortified":
-      return "lo4";
-    case "service":
-      return "lo5";
-    case "principles":
-      return principlesOutcome(q.id);
-    default:
-      return "lo2"; // region questions and wine law
-  }
+  if (!q.topic) return "lo2";
+  const o = TOPIC_OUTCOMES[q.topic];
+  return typeof o === "function" ? o(q.id) : o ?? "lo2";
 }
 
 // How many questions of each outcome a paper of `length` gets: the real split,

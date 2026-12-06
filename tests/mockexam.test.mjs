@@ -318,3 +318,9 @@ test("results are split by part of the syllabus, in the specification's order", 
   assert.deepEqual(r.byOutcome.map((o) => [o.id, o.correct, o.total]), [["lo1", 1, 1], ["lo2", 1, 1], ["lo5", 0, 1], ["tasting", 1, 1]]);
   assert.equal(r.byOutcome[0].label, "Vineyard and winery");
 });
+
+test("every quiz topic has a place in the real paper's mix", async () => {
+  const { TOPIC_OUTCOMES } = await import("../src/mockexam.js");
+  const topics = new Set(QUIZ_QUESTIONS.map((q) => q.topic).filter(Boolean));
+  for (const t of topics) assert.ok(t in TOPIC_OUTCOMES, `add topic "${t}" to TOPIC_OUTCOMES in src/mockexam.js`);
+});
