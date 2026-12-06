@@ -1,10 +1,14 @@
+import { lazy, Suspense } from "react";
 import { COUNTRIES, REGIONS } from "./data/regions.js";
 import { QUIZ_COUNT, GRAPE_COUNT, PLACE_COUNT } from "./data/quizCount.js";
 import { DIAGRAM_INDEX, diagramOfTheDay } from "./data/diagramIndex.js";
 import { figureId } from "./Figure.jsx";
 import { SYLLABUS, SPEC_SOURCE, SAT_SOURCE, EXAM_FACTS } from "./data/syllabus.js";
-import { WorldMap } from "./WorldMap.jsx";
 import { WINE_COUNTRIES, regionsOf } from "./data/wineCountries.js";
+
+// The world map is the heaviest thing on this page (every country's outline),
+// so it follows the page's text instead of holding it up.
+const WorldMap = lazy(() => import("./WorldMap.jsx").then((m) => ({ default: m.WorldMap })));
 
 // ─── Home page ───────────────────────────────────────────────────────────────
 // What the app is, a world map to start from, every country and region one
@@ -77,7 +81,9 @@ export const HomePage = ({ onCountry, onRegion, onMode }) => (
     <section>
       <h2 style={h2}>The wine world of WSET Level 3</h2>
       <p style={lead}>The fifteen countries in the syllabus are in gold. Click one to open its map, then any region to study it.</p>
-      <WorldMap onCountry={onCountry} onRegion={onRegion} />
+      <Suspense fallback={<div style={{ aspectRatio: "1000 / 439" }} />}>
+        <WorldMap onCountry={onCountry} onRegion={onRegion} />
+      </Suspense>
     </section>
 
     {/* Countries and regions */}
