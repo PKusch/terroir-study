@@ -363,7 +363,7 @@ A list of which regions the WSET Level 3 specification names, and which of them 
 - **Vite** builds the site.
 - **The map is drawn by hand** from real latitude and longitude, not with a map library.
 - **GitHub Pages** hosts it, and every change to `main` is tested and published automatically.
-- **Each tab loads when first opened**, so the home page needs about 164 KB (compressed), and a small offline worker saves the whole app for use with no connection.
+- **Each tab loads when first opened**, so the home page needs about 145 KB (compressed; the world map follows just after), and a small offline worker saves the whole app for use with no connection.
 - **No outside design kits**: every button and panel is the app's own.
 
 ## Keeping your progress
@@ -441,7 +441,7 @@ npm run check   # the tests and checks that run before each publish
 - [x] Social and health issues, 2026-11-27: the Health topic in Principles, with a units calculator
 - [x] Diagrams, 2026-11-28 and 29: every Principles topic and every Styles family explained in pictures, most of them interactive, each with its sources and checked by a second reviewer
 - [x] Vineyard, Winery and Law quizzes, 2026-11-27 to 29: 144 questions on viticulture, winemaking and wine law, each with its own filter and a button at the end of its page
-- [x] Faster first load, 2026-11-29 and 30: each tab is downloaded when first opened, so the home page needs about a third of what it did (164 KB instead of 480 KB, compressed)
+- [x] Faster first load, 2026-11-29 and 30: each tab is downloaded when first opened, so the home page needs about a third of what it did (164 KB instead of 480 KB, compressed; it had crept back to 229 KB by December and is 145 KB since 6 December)
 - [x] Works offline and installs on a phone, 2026-11-30; a preview picture for shared links and a sitemap, 2026-12-02
 - [x] Visual learning, 2026-12-05: untimed multiple choice beside the diagram that explains each question, in the mock exam tab
 - [x] Answers link to diagrams, and a revision sheet, 2026-12-01: quiz and mock-exam answers open the diagram that explains them (now including service, sparkling and fortified questions); all 59 lines to remember on one page you can print, or test yourself on as cards (one page at a time, or just the diagrams behind the quiz answers you get wrong, with keys, counted in your study streak)

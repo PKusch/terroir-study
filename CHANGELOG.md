@@ -7,6 +7,7 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 6 December
+- **Faster first visit:** the home page had crept up to about 229 KB (compressed). It is now about 145 KB: the grape profiles, the map places, the country maps and their outlines load only when a screen needs them, and the world map arrives just after the page's text.
 - **Results by part of the syllabus:** after a mock exam or a full theory paper, your multiple-choice score is also shown for each part of the syllabus (vineyard and winery, still wines, sparkling, fortified, service, food and health), so you can see which part to revise. The split by country is still there.
 - **Tabs on a tablet:** on a tablet or a narrow window the ten tabs now sit in two rows of five. Before, they squeezed into one row and the labels ran into each other.
 - **Not yet seen** now counts every question you have not met. It stopped at 1,000 before.
