@@ -69,7 +69,8 @@ export const FullPaper = () => {
       <div style={card}>
         <h3 style={{ fontFamily: serif, fontSize: "22px", color: "#E8E4D9", margin: "0 0 8px", fontWeight: 600 }}>Full theory paper</h3>
         <p style={{ fontSize: "13px", color: "#B8B0A0", lineHeight: 1.6, margin: "0 0 8px" }}>
-          The whole WSET Level 3 theory paper in one sitting: two hours for 50 multiple-choice questions, then four
+          The whole WSET Level 3 theory paper in one sitting: two hours for 50 multiple-choice questions in the real paper's mix (8 vineyard and winery, 28 still wines,
+          5 sparkling, 5 fortified, 4 service, food and health), then four
           written questions of 25 marks each. Questions 1 to 3 are on still wines; question 4 is on a sparkling or
           fortified wine. Every written question ends with service or food, as in WSET's sample paper.
         </p>

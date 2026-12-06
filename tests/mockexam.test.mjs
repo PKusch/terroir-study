@@ -260,3 +260,51 @@ test("a missed question keeps its region, so the review can offer its diagrams",
   const r = scoreExam(exam, [wrong], QUIZ_QUESTIONS);
   assert.equal(r.missed[0].region, q.region);
 });
+
+// ── The real paper's mix ─────────────────────────────────────────────────────
+import { EXAM_SPLIT, outcomeOf, splitCounts } from "../src/mockexam.js";
+import { SYLLABUS } from "../src/data/syllabus.js";
+
+test("the mix adds up to 50 and matches the syllabus marks", () => {
+  assert.equal(EXAM_SPLIT.reduce((n, o) => n + o.count, 0), FULL_LENGTH);
+  for (const o of EXAM_SPLIT) {
+    const lo = SYLLABUS.find((s) => s.id === o.id);
+    assert.ok(lo.marks.startsWith(`${o.count} `), `${o.id}: ${lo.marks}`);
+  }
+});
+
+test("shorter papers keep the mix in proportion and the length asked for", () => {
+  assert.deepEqual(splitCounts(50), { lo1: 8, lo2: 28, lo3: 5, lo4: 5, lo5: 4 });
+  for (const n of [1, 10, 25, 50]) assert.equal(Object.values(splitCounts(n)).reduce((a, b) => a + b, 0), n);
+  assert.equal(splitCounts(10).lo2, 6);
+});
+
+test("every question knows its outcome; tasting questions are not theory", () => {
+  const by = (id) => outcomeOf(QUIZ_QUESTIONS.find((q) => q.id === id));
+  assert.equal(by("pr-01"), null);   // tasting grid
+  assert.equal(by("pr-21"), "lo2");  // price
+  assert.equal(by("pr-29"), "lo5");  // health
+  assert.match(QUIZ_QUESTIONS.find((q) => q.id === "pr-20").question, /improve/i);
+  assert.match(QUIZ_QUESTIONS.find((q) => q.id === "pr-21").question, /cost/i);
+  assert.match(QUIZ_QUESTIONS.find((q) => q.id === "pr-29").question, /unit/i);
+  assert.equal(QUIZ_QUESTIONS.filter((q) => q.topic === "principles").length, 40, "re-check the pr- ranges if this changes");
+});
+
+test("a full exam from the whole bank has exactly the real paper's mix", () => {
+  for (const seed of [1, 2, 3, 4, 5]) {
+    const exam = buildExam(QUIZ_QUESTIONS, { rng: seededRng(seed) });
+    const got = {};
+    for (const e of exam.entries) {
+      const o = outcomeOf(QUIZ_QUESTIONS.find((q) => q.id === e.id));
+      got[o] = (got[o] ?? 0) + 1;
+    }
+    assert.deepEqual(got, splitCounts(FULL_LENGTH));
+  }
+});
+
+test("a filtered exam is a plain draw, and a thin outcome is filled from the rest", () => {
+  const spain = buildExam(QUIZ_QUESTIONS, { country: "Spain", length: 50, rng: seededRng(9) });
+  assert.equal(spain.entries.length, 50);
+  // The small set has only still-wine questions, yet still gives the length asked for.
+  assert.equal(buildExam(Q, { length: 3, rng: counter() }).entries.length, 3);
+});

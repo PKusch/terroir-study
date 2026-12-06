@@ -15,11 +15,19 @@ import {
   isFixedPaper,
   paperPoolSize,
   buildPaper,
+  EXAM_SPLIT,
+  splitCounts,
   shownOptions,
   scoreExam,
   marksToPass,
   formatClock
 } from "./mockexam.js";
+
+// "8 vineyard and winery, 28 still wines, ..." for a paper of `length`.
+const mixLine = (length) => {
+  const want = splitCounts(length);
+  return EXAM_SPLIT.filter((o) => want[o.id] > 0).map((o) => `${want[o.id]} ${o.label.toLowerCase()}`).join(", ");
+};
 
 const serif = "'Cormorant Garamond', Georgia, serif";
 const gold = "#C4A962";
@@ -219,6 +227,8 @@ const ChoiceExam = ({ active = true }) => {
               ? `${available} questions, the same every time, ${minutesFor(available)} minutes.`
               : length < size
               ? `There are only ${available} multiple-choice questions for ${country}, so this paper will have ${length}, with ${minutesFor(length)} minutes.`
+              : paper === "random" && country === "All"
+              ? `${length} questions drawn from ${available} in the real paper's mix (${mixLine(length)}), ${minutesFor(length)} minutes.`
               : `${length} questions drawn at random from ${available}, ${minutesFor(length)} minutes.`}
         </div>
 

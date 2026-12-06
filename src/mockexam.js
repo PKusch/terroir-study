@@ -24,13 +24,86 @@ export const EXAM_SIZES = [10, 25, FULL_LENGTH];
 export const multipleChoice = (questions) => questions.filter((q) => Array.isArray(q.options));
 
 // How many multiple-choice questions there are to draw from for this country.
+// Drawn from the whole bank, the tasting questions are left out (see buildExam).
 export function examPoolSize(questions, country = "All") {
-  return poolFor(multipleChoice(questions), country).length;
+  const pool = poolFor(multipleChoice(questions), country);
+  return country === "All" ? pool.filter((q) => outcomeOf(q)).length : pool.length;
 }
 
-// The exam: a random sample of the multiple-choice questions (all of them if
-// there are fewer than `length`), each with its options in a random order so a
-// question cannot be learned by where its answer sits.
+// ── The real paper's mix ─────────────────────────────────────────────────────
+// WSET's specification (Issue 2, 2022) fixes how the 50 multiple-choice marks
+// fall across the five learning outcomes: 8 on the vineyard and the winery, 28 on
+// the still wines of the world, 5 on sparkling, 5 on fortified and 4 on advising
+// customers (storage, service, food, health). See src/data/syllabus.js.
+export const EXAM_SPLIT = [
+  { id: "lo1", label: "Vineyard and winery", count: 8 },
+  { id: "lo2", label: "Still wines", count: 28 },
+  { id: "lo3", label: "Sparkling", count: 5 },
+  { id: "lo4", label: "Fortified", count: 5 },
+  { id: "lo5", label: "Service, food and health", count: 4 }
+];
+
+// The Principles questions cover three topics, in this order of ids: tasting
+// (pr-01 to pr-20), price (pr-21 to pr-28) and health (pr-29 to pr-40). Tasting
+// is the separate tasting exam (Unit 2), not the theory paper, so it has no
+// learning outcome here. Price is commerce, part of the still wines outcome.
+function principlesOutcome(id) {
+  const n = Number(id.slice(3));
+  if (n <= 20) return null;
+  return n <= 28 ? "lo2" : "lo5";
+}
+
+// The learning outcome a question belongs to, or null if it is not theory.
+export function outcomeOf(q) {
+  switch (q.topic) {
+    case "vineyard":
+    case "winery":
+      return "lo1";
+    case "sparkling":
+      return "lo3";
+    case "fortified":
+      return "lo4";
+    case "service":
+      return "lo5";
+    case "principles":
+      return principlesOutcome(q.id);
+    default:
+      return "lo2"; // region questions and wine law
+  }
+}
+
+// How many questions of each outcome a paper of `length` gets: the real split,
+// scaled down for a shorter paper (largest remainder, ties to the bigger share).
+export function splitCounts(length) {
+  const total = EXAM_SPLIT.reduce((n, o) => n + o.count, 0);
+  // Whole numbers throughout, so 5.6 and 1.6 have exactly equal remainders.
+  const counts = EXAM_SPLIT.map((o) => Math.floor((o.count * length) / total));
+  let left = length - counts.reduce((a, b) => a + b, 0);
+  const order = EXAM_SPLIT.map((o, i) => [(o.count * length) % total, o.count, i]).sort((a, b) => b[0] - a[0] || b[1] - a[1]);
+  for (const [, , i] of order) if (left-- > 0) counts[i]++;
+  return Object.fromEntries(EXAM_SPLIT.map((o, i) => [o.id, counts[i]]));
+}
+
+// Draws `length` questions in the real paper's mix. If an outcome has too few
+// questions, the gap is filled from the rest, so the paper is never short.
+function drawInMix(pool, length, rng) {
+  const want = splitCounts(length);
+  const picked = [];
+  const rest = [];
+  for (const o of EXAM_SPLIT) {
+    const mine = shuffled(pool.filter((q) => outcomeOf(q) === o.id), rng);
+    picked.push(...mine.slice(0, want[o.id]));
+    rest.push(...mine.slice(want[o.id]));
+  }
+  picked.push(...shuffled(rest, rng).slice(0, Math.max(0, length - picked.length)));
+  return shuffled(picked, rng);
+}
+
+// The exam: a sample of the multiple-choice questions (all of them if there
+// are fewer than `length`), each with its options in a random order so a
+// question cannot be learned by where its answer sits. Drawn from the whole
+// bank, it follows the real paper's mix (EXAM_SPLIT) and leaves out tasting
+// questions; filtered by country, topic or a list of ids, it is a plain draw.
 //   entries[i] = { id, order }, where order[k] is the original index of the
 //   option shown in position k.
 //   seconds = the time allowed.
@@ -40,9 +113,10 @@ export function buildExam(questions, { length = FULL_LENGTH, country = "All", rn
     const keep = new Set(only);
     pool = pool.filter((q) => keep.has(q.id));
   }
-  const entries = shuffled(pool, rng)
-    .slice(0, Math.max(0, length))
-    .map((q) => ({ id: q.id, order: shuffled(q.options.map((_, i) => i), rng) }));
+  const n = Math.max(0, length);
+  const inMix = !only && country === "All";
+  const drawn = inMix ? drawInMix(pool.filter((q) => outcomeOf(q)), n, rng) : shuffled(pool, rng).slice(0, n);
+  const entries = drawn.map((q) => ({ id: q.id, order: shuffled(q.options.map((_, i) => i), rng) }));
   return { entries, seconds: entries.length * SECONDS_PER_QUESTION };
 }
 
