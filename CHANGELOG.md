@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 7 December
+- **A little lighter again:** the progress backup panel and the printable region sheet now load on their own, so the first visit is about 141 KB (compressed). Every publish now checks that it stays under 160 KB.
+
 ### 6 December
 - **Faster first visit:** the home page had crept up to about 229 KB (compressed). It is now about 145 KB: the grape profiles, the map places, the country maps and their outlines load only when a screen needs them, and the world map arrives just after the page's text.
 - **Results by part of the syllabus:** after a mock exam or a full theory paper, your multiple-choice score is also shown for each part of the syllabus (vineyard and winery, still wines, sparkling, fortified, service, food and health), so you can see which part to revise. The split by country is still there.
