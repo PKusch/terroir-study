@@ -125,6 +125,7 @@ npm run diagrams   # update the diagram lookup after adding or renaming one
 npm run check      # everything CI checks, in one go
 npm run coverage   # questions per region, fewest first, per topic, and why vs recall
 npm run quizcheck  # quiz questions where the right answer is the longest option
+npm run size       # after npm run build: what a first visit downloads (budget 160 KB)
 ```
 
 A map or quiz-flow change should be tried in the browser; a data or logic fix is
