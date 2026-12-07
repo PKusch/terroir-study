@@ -2,7 +2,6 @@ import { useState, useEffect, lazy, Suspense } from "react";
 import { tabFromHash, subFromHash, tabTitle } from "./tabs.js";
 import { REGIONS, COUNTRIES, countryOf } from "./data/regions.js";
 import { MAPS } from "./maps.jsx";
-import { PrintSheet } from "./PrintSheet.jsx";
 // Tabs that are not the first screen load only when opened, so a phone
 // downloads the home page first instead of every quiz question and diagram.
 const QuizMode = lazy(() => import("./QuizMode.jsx").then((m) => ({ default: m.QuizMode })));
@@ -15,6 +14,7 @@ const ExplorePanel = lazy(() => import("./ExplorePanel.jsx").then((m) => ({ defa
 const ConnectionChain = lazy(() => import("./ConnectionChain.jsx").then((m) => ({ default: m.ConnectionChain })));
 const DetailMap = lazy(() => import("./DetailMap.jsx").then((m) => ({ default: m.DetailMap })));
 const BackupPanel = lazy(() => import("./BackupPanel.jsx").then((m) => ({ default: m.BackupPanel })));
+const PrintSheet = lazy(() => import("./PrintSheet.jsx").then((m) => ({ default: m.PrintSheet })));
 const PrinciplesPanel = lazy(() => import("./PrinciplesPanel.jsx").then((m) => ({ default: m.PrinciplesPanel })));
 import { RegionChips } from "./RegionChips.jsx";
 import { WeakSpots } from "./WeakSpots.jsx";
@@ -155,7 +155,7 @@ export default function WsetStudyApp() {
 
   return (
     <>
-    <PrintSheet regionKey={activeRegion} />
+    <Suspense fallback={null}><PrintSheet regionKey={activeRegion} /></Suspense>
     <div className="screen" style={{
       minHeight: "100vh",
       background: "#141212",
