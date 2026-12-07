@@ -14,9 +14,9 @@ const WrittenPractice = lazy(() => import("./WrittenPractice.jsx").then((m) => (
 const ExplorePanel = lazy(() => import("./ExplorePanel.jsx").then((m) => ({ default: m.ExplorePanel })));
 const ConnectionChain = lazy(() => import("./ConnectionChain.jsx").then((m) => ({ default: m.ConnectionChain })));
 const DetailMap = lazy(() => import("./DetailMap.jsx").then((m) => ({ default: m.DetailMap })));
+const BackupPanel = lazy(() => import("./BackupPanel.jsx").then((m) => ({ default: m.BackupPanel })));
 const PrinciplesPanel = lazy(() => import("./PrinciplesPanel.jsx").then((m) => ({ default: m.PrinciplesPanel })));
 import { RegionChips } from "./RegionChips.jsx";
-import { BackupPanel } from "./BackupPanel.jsx";
 import { WeakSpots } from "./WeakSpots.jsx";
 import { HomePage } from "./HomePage.jsx";
 import { OfflineNote } from "./OfflineNote.jsx";
@@ -366,7 +366,7 @@ export default function WsetStudyApp() {
           </Suspense>
         </div>
       </main>
-      <BackupPanel onRestored={() => setRestored((n) => n + 1)} />
+      <Suspense fallback={null}><BackupPanel onRestored={() => setRestored((n) => n + 1)} /></Suspense>
     </div>
   
     </>
