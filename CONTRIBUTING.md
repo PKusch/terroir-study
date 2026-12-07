@@ -108,6 +108,13 @@ point to, not from memory.
   papers), pr-21 to pr-28 price, pr-29 to pr-40 health. New Principles
   questions need new ranges there.
 
+## Keeping the first visit light
+
+The home page downloads about 141 KB (compressed), and the deploy fails over
+160 KB. A new screen, data file or diagram should load only when it is opened:
+add it with `lazy()` like the other tabs, and import small helpers (a count,
+an id) from small files rather than from the big data they sit beside.
+
 ## Telling people what changed
 
 A change someone studying would notice (a new drill, a fixed fact, a new
