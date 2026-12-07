@@ -21,6 +21,7 @@
     "coverage": "node scripts/coverage.mjs",
     "build": "vite build",
     "preview": "vite preview",
+    "size": "node scripts/first-load.mjs",
     "readme": "node scripts/sync-readme.mjs",
     "remember": "node scripts/build-remember.mjs",
     "diagrams": "node scripts/build-diagram-registry.mjs",
