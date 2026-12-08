@@ -23,6 +23,9 @@ import {
 import { DiagramLinks } from "./DiagramLinks.jsx";
 import { weakDiagrams, diagramsFor } from "./data/questionDiagrams.js";
 
+// Every country and topic the quiz can be limited to.
+const FILTERS = ["All", ...Object.keys(COUNTRIES), ...TOPICS];
+
 const byId = (id) => QUIZ_QUESTIONS.find((q) => q.id === id) ?? QUIZ_QUESTIONS[0];
 
 export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestionKind, onStudyRegion, startRegion = null, startFilter = null }) => {
@@ -60,6 +63,10 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
     // can leave the map out and fit the question on one screen.
     onQuestionKind?.(isMapQ);
   }, [q.id]);
+
+  const pickFilter = (e) => chooseFilter(e.target.value);
+  // A single region (from the weak-spot map) has no entry of its own in the list.
+  const filterValue = FILTERS.includes(filter) ? filter : "";
 
   const summary = progressSummary(pool, progress);
   const weak = weakAreas(pool, progress, REGIONS).slice(0, 4);
@@ -186,9 +193,22 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
         </div>
       )}
 
-      {/* Country filter: everything, or one country at a time */}
-      <div style={{ display: "flex", gap: "4px", flexWrap: "wrap", marginBottom: "10px" }}>
-        {["All", ...Object.keys(COUNTRIES), ...TOPICS].map((c) => (
+      {/* Country filter: everything, or one country at a time. On a phone the
+          buttons took five rows, so a dropdown stands in for them there. */}
+      <label className="quiz-filter-select" style={{ display: "none", alignItems: "center", gap: "8px", marginBottom: "10px", fontSize: "12px", color: "#9c815f" }}>
+        Questions from
+        <select name="quiz-filter" aria-label="Questions from" value={filterValue} onChange={pickFilter}
+          style={{ flex: 1, background: "#1E1E1E", color: "#E8E4D9", border: "1px solid #3a3530", borderRadius: "6px", padding: "8px", fontSize: "14px" }}>
+          {!FILTERS.includes(filter) && <option value="">One region</option>}
+          {FILTERS.map((c) => <option key={c} value={c}>{c}</option>)}
+        </select>
+        <button onClick={toggleDue} aria-pressed={dueOnly} style={{ padding: "8px 10px", borderRadius: "6px", fontSize: "11px", cursor: "pointer",
+          background: dueOnly ? "#7BC47B" : "transparent", color: dueOnly ? "#1a1a1a" : "#9c815f", border: dueOnly ? "none" : "1px solid #2a2520" }}>
+          {dueOnly ? "✓ Due only" : "Due only"}
+        </button>
+      </label>
+      <div className="quiz-filter-pills" style={{ display: "flex", gap: "4px", flexWrap: "wrap", marginBottom: "10px" }}>
+        {FILTERS.map((c) => (
           <button
             key={c}
             onClick={() => chooseFilter(c)}

@@ -69,6 +69,12 @@ button {
   /* A quiz question answered from its options does not use the map, so on a
      phone the map steps aside and the question and its options fit one screen.
      A map question brings it back. */
+  .quiz-filter-pills {
+    display: none !important;
+  }
+  .quiz-filter-select {
+    display: flex !important;
+  }
   main.quiz-no-map > .map-block {
     display: none !important;
   }
