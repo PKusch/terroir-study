@@ -4935,7 +4935,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "dao",
-    explanation: "It has seven sub-regions."
+    explanation: "The Dão was first demarcated as a wine region in 1908, the same year as Colares in Lisboa."
   },
   {
     id: "pt-22",
