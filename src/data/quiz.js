@@ -4603,7 +4603,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "valdepenas",
-    explanation: "Its arrival was late."
+    explanation: "Phylloxera reached Valdepeñas late, in 1911, decades after it first struck Europe's vineyards in the 1860s."
   },
   {
     id: "es-110",
