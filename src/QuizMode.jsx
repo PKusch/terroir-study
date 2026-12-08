@@ -358,7 +358,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
       )}
 
       {!isMapQ && !showAnswer && (
-        <div style={{ fontSize: "11px", color: "#8e8479", marginTop: "-6px", marginBottom: "12px" }}>
+        <div className="key-hint" style={{ fontSize: "11px", color: "#8e8479", marginTop: "-6px", marginBottom: "12px" }}>
           Keys: 1 to {q.options.length} to answer, then Enter for the next question, or D to open the diagram that explains it.
         </div>
       )}

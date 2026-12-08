@@ -373,7 +373,7 @@ export const MapDrill = ({ onStudyRegion }) => {
         </button>
       )}
       {!answer && drill === "name" && (
-        <div style={{ fontSize: "11px", color: "#8e8479" }}>Keys: 1 to {item.options.length} to answer, then Enter for the next one.</div>
+        <div className="key-hint" style={{ fontSize: "11px", color: "#8e8479" }}>Keys: 1 to {item.options.length} to answer, then Enter for the next one.</div>
       )}
     </div>
   );

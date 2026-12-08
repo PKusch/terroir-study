@@ -333,7 +333,7 @@ const ChoiceExam = ({ active = true }) => {
           </button>
         ))}
       </div>
-      <div style={{ fontSize: "11px", color: "#8e8479", marginBottom: "14px" }}>
+      <div className="key-hint" style={{ fontSize: "11px", color: "#8e8479", marginBottom: "14px" }}>
         Keys: 1 to {options.length} to answer (press again to clear), left and right arrows to move.
       </div>
 
