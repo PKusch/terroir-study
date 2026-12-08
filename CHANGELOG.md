@@ -7,6 +7,9 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 8 December
+- **Quiz filters on a phone:** a *Questions from* dropdown replaces the five rows of country and topic buttons, so the question sits near the top of the screen. *Due only* sits beside it.
+- **Touch screens** no longer show the keyboard hints (1 to 4, Enter) in the quiz, mock exam and map drill.
+- **Clearer explanations** for five quiz answers that did not explain themselves: the Dão's 1908 demarcation, Maria Gomes, phylloxera in Valdepeñas, Rioja's DOCa and the Rías Baixas Albariño label.
 - **Quiz on a phone:** the map now shows only for questions you answer by tapping it. For the others, the question and its four options fit on one screen, with no scrolling past the map.
 - **Explore and Connect on a phone:** picking a region, on the map or with its button, scrolls down to its name and notes, which used to sit out of sight below the map.
 
