@@ -4973,7 +4973,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "bairrada",
-    explanation: "It is one of the main white grapes."
+    explanation: "Maria Gomes is Bairrada's name for Fernão Pires, Portugal's most planted white grape."
   },
   {
     id: "pt-25",
