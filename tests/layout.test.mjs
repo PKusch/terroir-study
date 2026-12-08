@@ -32,3 +32,16 @@ test("on a phone, picking a region scrolls to its notes", () => {
   assert.match(app, /<h2 className="region-heading"/);
   assert.equal((app.match(/showNotesOnPhone\(\)/g) ?? []).length, 2, "both the map and the region buttons scroll");
 });
+
+// On a phone the quiz's twenty filter buttons give way to one dropdown, and
+// keyboard hints hide on touch screens.
+test("on a phone, the quiz filters are a dropdown and key hints are hidden on touch", () => {
+  const phone = css.slice(css.indexOf("@media (max-width: 520px)"), css.indexOf("@media print"));
+  assert.match(phone, /\.quiz-filter-pills \{[^}]*display: none/);
+  assert.match(phone, /\.quiz-filter-select \{[^}]*display: flex/);
+  assert.match(css, /@media \(hover: none\) and \(pointer: coarse\) \{\s*\.key-hint \{[^}]*display: none/);
+  for (const f of ["QuizMode.jsx", "MockExam.jsx", "MapDrill.jsx"]) {
+    const src = readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8");
+    assert.match(src, /className="key-hint"/, `${f} marks its keyboard hint`);
+  }
+});
