@@ -8386,7 +8386,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "riasBaixas",
-    explanation: "The pliego read is the July 2024 version."
+    explanation: "A bottle that names only Rías Baixas and Albariño must be all Albariño. Blends go by other names: Condado do Tea needs at least 70% Albariño and Treixadura together."
   },
   {
     id: "es-164",
