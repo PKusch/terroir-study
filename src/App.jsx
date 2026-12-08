@@ -147,11 +147,19 @@ export default function WsetStudyApp() {
     { id: "written", label: "Written", icon: "✍️" }
   ];
 
+  // On a phone the notes start below the map and the region buttons, out of
+  // sight, so picking a region in Explore or Connect scrolls down to them.
+  const showNotesOnPhone = () => {
+    if ((mode !== "explore" && mode !== "connect") || !window.matchMedia?.("(max-width: 520px)").matches) return;
+    setTimeout(() => document.querySelector(".region-heading")?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+  };
+
   const handleRegionClick = (key) => {
     if (mode === "quiz") {
       setQuizMapClick(key);
     } else {
       setActiveRegion(key);
+      showNotesOnPhone();
     }
   };
 
@@ -294,7 +302,7 @@ export default function WsetStudyApp() {
         </div>
 
         {mode !== "quiz" && !noMap && (
-          <RegionChips country={country} activeRegion={activeRegion} onSelect={(key) => { setActiveRegion(key); setZoomed(false); }} />
+          <RegionChips country={country} activeRegion={activeRegion} onSelect={(key) => { setActiveRegion(key); setZoomed(false); showNotesOnPhone(); }} />
         )}
 
         {/* Zoom and print: their own block, so they never sit on top of the heading */}
@@ -313,7 +321,7 @@ export default function WsetStudyApp() {
 
         {/* Active region name */}
         {mode !== "quiz" && !noMap && (
-          <h2 style={{
+          <h2 className="region-heading" style={{
             textAlign: "center",
             padding: "8px 0 4px",
             fontFamily: "'Cormorant Garamond', Georgia, serif",
