@@ -25,7 +25,7 @@ import { weakDiagrams, diagramsFor } from "./data/questionDiagrams.js";
 
 const byId = (id) => QUIZ_QUESTIONS.find((q) => q.id === id) ?? QUIZ_QUESTIONS[0];
 
-export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRegion, startRegion = null, startFilter = null }) => {
+export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestionKind, onStudyRegion, startRegion = null, startFilter = null }) => {
   // Progress across sessions lives in localStorage (see progress.js). The
   // question order comes from it: unseen first, then the ones you got wrong.
   const [progress, setProgress] = useState(() => loadProgress());
@@ -56,6 +56,9 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onStudyRe
   useEffect(() => {
     // Service and food questions belong to no country, so the map stays as it is.
     if (onQuestionCountry && !hasNoRegion(q)) onQuestionCountry(q.country ?? "France");
+    // Tell the page whether this question is answered on the map, so a phone
+    // can leave the map out and fit the question on one screen.
+    onQuestionKind?.(isMapQ);
   }, [q.id]);
 
   const summary = progressSummary(pool, progress);

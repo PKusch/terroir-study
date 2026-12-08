@@ -65,6 +65,8 @@ export default function WsetStudyApp() {
     if (mode === "explore" && window.location.hash !== `#explore/${activeRegion}`) window.history.replaceState(null, "", `#explore/${activeRegion}`);
   }, [mode, activeRegion]);
   const [quizMapClick, setQuizMapClick] = useState(null);
+  // Is the current quiz question answered by clicking the map?
+  const [quizMapQ, setQuizMapQ] = useState(true);
   const [quizCountry, setQuizCountry] = useState("France");
   const [zoomed, setZoomed] = useState(false);
   // The weak-spot view on the Explore map, and a region to start the quiz on.
@@ -256,7 +258,7 @@ export default function WsetStudyApp() {
       </div>
 
       {/* ── Main Content ── */}
-      <main className={mode === "taste" ? "taste-first" : undefined} style={{
+      <main className={mode === "taste" ? "taste-first" : mode === "quiz" && !quizMapQ ? "quiz-no-map" : undefined} style={{
         display: "flex",
         flexDirection: "column",
         maxWidth: "900px",
@@ -270,7 +272,7 @@ export default function WsetStudyApp() {
         )}
 
         {/* Map (an exam is not an open-book screen, so no map there) */}
-        <div style={{
+        <div className="map-block" style={{
           padding: "16px 20px 0",
           display: noMap ? "none" : "flex",
           justifyContent: "center"
@@ -357,6 +359,7 @@ export default function WsetStudyApp() {
               mapClick={quizMapClick}
               clearMapClick={() => setQuizMapClick(null)}
               onQuestionCountry={setQuizCountry}
+              onQuestionKind={setQuizMapQ}
               onStudyRegion={studyRegion}
               startRegion={quizStart}
               startFilter={quizFilter}

@@ -11,6 +11,16 @@ const app = readFileSync(new URL("../src/App.jsx", import.meta.url), "utf8");
 test("on a phone, Taste puts its tools above the map", () => {
   const phone = css.slice(css.indexOf("@media (max-width: 520px)"), css.indexOf("@media print"));
   assert.match(phone, /main\.taste-first > \.content-panel \{[^}]*order: -1/);
-  assert.match(app, /className=\{mode === "taste" \? "taste-first" : undefined\}/);
+  assert.match(app, /mode === "taste" \? "taste-first"/);
   assert.match(app, /className="content-panel"/);
+});
+
+// On a phone the quiz shows the map only for questions answered on it.
+test("on a phone, the quiz hides the map unless the question needs it", () => {
+  const phone = css.slice(css.indexOf("@media (max-width: 520px)"), css.indexOf("@media print"));
+  assert.match(phone, /main\.quiz-no-map > \.map-block \{[^}]*display: none/);
+  assert.match(app, /mode === "quiz" && !quizMapQ \? "quiz-no-map"/);
+  assert.match(app, /className="map-block"/);
+  const quiz = readFileSync(new URL("../src/QuizMode.jsx", import.meta.url), "utf8");
+  assert.match(quiz, /onQuestionKind\?\.\(isMapQ\)/);
 });
