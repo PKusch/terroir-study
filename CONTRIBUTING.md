@@ -115,6 +115,14 @@ The home page downloads about 141 KB (compressed), and the deploy fails over
 add it with `lazy()` like the other tabs, and import small helpers (a count,
 an id) from small files rather than from the big data they sit beside.
 
+## On a phone
+
+Most studying happens on a phone, so check a change at 375 px wide too. Phone
+rules live in the `@media (max-width: 520px)` block of `src/index.css`, and
+`tests/layout.test.mjs` keeps the ones that matter: Taste puts its tools first,
+the quiz shows the map only for map questions, and picking a region scrolls
+to its notes.
+
 ## Telling people what changed
 
 A change someone studying would notice (a new drill, a fixed fact, a new
