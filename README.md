@@ -105,7 +105,7 @@ The Quiz, Taste and the revision sheet's *Test me* keep a record in your browser
 
 <table>
   <tr>
-    <td width="170"><img src="docs/screenshots/mobile.jpg" alt="The app on a phone" width="170" /></td>
+    <td width="170"><img src="docs/screenshots/mobile.jpg" alt="The app on a phone" width="170" /><br /><img src="docs/screenshots/quiz-phone.jpg" alt="A quiz question on a phone, with no map" width="170" /></td>
     <td valign="top">
 
 **Works on a phone.** The ten tabs and nine country buttons fit a small screen, the map scales to the width, and every drill works with a finger. On Taste the tasting tools come first, with the map below them. Nothing is installed and nothing is sent anywhere: your progress stays in your browser, and a button at the foot of the page saves it to a file.
