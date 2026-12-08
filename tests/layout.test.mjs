@@ -24,3 +24,11 @@ test("on a phone, the quiz hides the map unless the question needs it", () => {
   const quiz = readFileSync(new URL("../src/QuizMode.jsx", import.meta.url), "utf8");
   assert.match(quiz, /onQuestionKind\?\.\(isMapQ\)/);
 });
+
+// On a phone, picking a region in Explore or Connect brings its notes into view.
+test("on a phone, picking a region scrolls to its notes", () => {
+  assert.match(app, /\(mode !== "explore" && mode !== "connect"\) \|\| !window\.matchMedia\?\.\("\(max-width: 520px\)"\)\.matches/);
+  assert.match(app, /querySelector\("\.region-heading"\)\?\.scrollIntoView/);
+  assert.match(app, /<h2 className="region-heading"/);
+  assert.equal((app.match(/showNotesOnPhone\(\)/g) ?? []).length, 2, "both the map and the region buttons scroll");
+});
