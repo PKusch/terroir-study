@@ -6,6 +6,10 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 8 December
+- **Quiz on a phone:** the map now shows only for questions you answer by tapping it. For the others, the question and its four options fit on one screen, with no scrolling past the map.
+- **Explore and Connect on a phone:** picking a region, on the map or with its button, scrolls down to its name and notes, which used to sit out of sight below the map.
+
 ### 7 December
 - **A little lighter again:** the progress backup panel and the printable region sheet now load on their own, so the first visit is about 141 KB (compressed). Every publish now checks that it stays under 160 KB.
 
