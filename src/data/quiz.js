@@ -6423,7 +6423,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "nahe",
-    explanation: "The Nahe is one Bereich, Nahetal."
+    explanation: "The Nahe's rocks are a patchwork of volcanic, sedimentary and metamorphic stone, so neighbouring sites can give very different wines. Its seven Grosslagen all sit in one Bereich, Nahetal."
   },
   {
     id: "de-44",
