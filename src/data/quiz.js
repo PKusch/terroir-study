@@ -6168,7 +6168,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "washington",
-    explanation: "It was designated in 2001."
+    explanation: "Red Mountain sits deep in Washington's rain shadow, and the big day–night range there gives ripe, concentrated reds that keep their acidity."
   },
   {
     id: "nw-87",
