@@ -8556,7 +8556,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "naoussa",
-    explanation: "It is 100% Xinomavro. The specification read is the 2011 text, and no later amendment was found."
+    explanation: "It is 100% Xinomavro.",
+    sourceNote: "The specification read is the 2011 text, and no later amendment was found."
   },
   {
     id: "gr-20",
@@ -8586,7 +8587,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "eger",
-    explanation: "Each of the four must be over 5%. The text read is the 2020 amendment; a later one was not read."
+    explanation: "Each of the four must be over 5%.",
+    sourceNote: "The text read is the 2020 amendment; a later one was not read."
   },
   {
     id: "hu-19",
