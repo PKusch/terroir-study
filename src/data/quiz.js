@@ -2829,7 +2829,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "eger",
-    explanation: "Egri Bikavér has three tiers: Classicus, Superior and Grand Superior."
+    explanation: "All three tiers are blends led by Kékfrankos. Superior and Grand Superior must use at least five grape varieties, more than Classicus."
   },
   {
     id: "hu-16",
