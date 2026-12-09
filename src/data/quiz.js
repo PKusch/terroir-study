@@ -6123,7 +6123,7 @@ export const QUIZ_QUESTIONS = [
     country: "Portugal",
     question: "Which Atlantic region, with Bucelas, Colares and Óbidos, has an Arinto-led white DOC and a sand-grown red DOC?",
     answer: "lisboa",
-    explanation: "Colares was demarcated in 1908."
+    explanation: "Lisboa runs along a cool, windy Atlantic coast. In Colares the deep sand kept phylloxera away, so its Ramisco vines grow on their own roots, while Bucelas is white and at least 75% Arinto."
   },
   {
     id: "nw-84",
