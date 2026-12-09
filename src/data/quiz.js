@@ -5284,7 +5284,7 @@ export const QUIZ_QUESTIONS = [
     country: "Italy",
     question: "Which north-eastern region, known for Collio, Colli Orientali and Friuli Grave, borders Slovenia?",
     answer: "friuli",
-    explanation: "Collio DOC dates from 1968."
+    explanation: "Friuli lies between the Alps and the Adriatic, next to Slovenia. Its main DOCs are Collio, Colli Orientali and Friuli Grave, and over 85% of Collio's wine is white."
   },
   {
     id: "it-57",
