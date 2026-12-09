@@ -5331,7 +5331,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "trentinoAltoAdige",
-    explanation: "Teroldego Rotaliano DOC dates from 1971."
+    explanation: "Teroldego Rotaliano allows no other grape, while most single-grape wines of the region need only 85% of the named grape."
   },
   {
     id: "it-60",
