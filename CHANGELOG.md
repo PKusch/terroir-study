@@ -7,6 +7,8 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 9 December
+- **Explanations without the paperwork:** 26 answers ended with a note on which version of a rule book was read. That note now sits in a small *Source* line under the explanation, in the quiz, the mock exam review and Visual learning, so the explanation is only what to learn. Two answers that had nothing but that note now have a real explanation.
+- **Two more explanations, checked against sources:** Tahbilk's Marsanne, planted in 1927 on its own roots (from Tahbilk), and what the three Egri Bikavér tiers share.
 - **Six more clearer explanations:** Red Mountain's dry, sunny site, the Nahe's patchwork of rocks, Colares' sand and Bucelas' Arinto, why Ontario can ripen grapes, Colline Teramane against the wider DOC, and Cariñena's 1696 wine law.
 - **Twelve more quiz explanations that now teach something:** they used to repeat the question. Each now adds a fact from the region's own checked notes: Valencia's sub-zones, Montsant's ring of mountains round Priorat and its split from Tarragona, Cerasuolo and the Abruzzo pergola, Umbria's Sagrantino and Orvieto, Friuli's DOCs, Teroldego's 100% rule, Washington's rain shadow, the Finger Lakes' warmth, Niagara's sub-appellations, Oregon's Pinot Noir and Rueda's Verdejo.
 
