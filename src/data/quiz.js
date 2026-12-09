@@ -7952,7 +7952,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "valdepenas",
-    explanation: "At least 6 months must be in oak of 330 L or less. The 2019 rule book was read; a renewal may be under way."
+    explanation: "At least 6 months must be in oak of 330 L or less.",
+    sourceNote: "The 2019 rule book was read; a renewal may be under way."
   },
   {
     id: "es-156",
@@ -7997,7 +7998,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "carinena",
-    explanation: "Whites may crop 9,000 kg/ha. The rule book read is the 2025 order."
+    explanation: "Whites may crop 9,000 kg/ha.",
+    sourceNote: "The rule book read is the 2025 order."
   },
   {
     id: "es-159",
@@ -8027,7 +8029,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "calatayud",
-    explanation: "Calatayud Superior is held to an average of 3,500 kg/ha. The rule book read is the 2024 order."
+    explanation: "Calatayud Superior is held to an average of 3,500 kg/ha.",
+    sourceNote: "The rule book read is the 2024 order."
   },
   {
     id: "es-161",
@@ -8042,7 +8045,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "catalunya",
-    explanation: "It needs at least 24 months in oak of 330 L or less. The text read is the April 2026 version, and a further change is proposed."
+    explanation: "It needs at least 24 months in oak of 330 L or less.",
+    sourceNote: "The text read is the April 2026 version, and a further change is proposed."
   },
   {
     id: "es-162",
@@ -8444,7 +8448,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "priorat",
-    explanation: "Whites may crop 8,000 kg/ha. The pliego read is the November 2021 version."
+    explanation: "Whites may crop 8,000 kg/ha.",
+    sourceNote: "The pliego read is the November 2021 version."
   },
   {
     id: "es-167",
@@ -8505,7 +8510,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rueda",
-    explanation: "It is a dry fortified wine of at least 15%. The text read is revision 4 of July 2024."
+    explanation: "It is a dry fortified wine of at least 15%.",
+    sourceNote: "The text read is revision 4 of July 2024."
   },
   {
     id: "es-171",
@@ -11715,7 +11721,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "catalunya",
-    explanation: "Whites and rosés need 4 years, with at least 6 months in oak of 330 L or less and the rest in bottle. The red Gran Reserva needs 5 years with 24 months in oak. The text read is the April 2026 version."
+    explanation: "Whites and rosés need 4 years, with at least 6 months in oak of 330 L or less and the rest in bottle. The red Gran Reserva needs 5 years with 24 months in oak.",
+    sourceNote: "The text read is the April 2026 version."
   },
   {
     id: "es-221",
@@ -11775,7 +11782,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "valdepenas",
-    explanation: "A white Crianza needs 18 months, with at least 6 in oak of 330 L or less; a red Crianza needs 24 months. The 2019 rule book was read; a renewal may be under way."
+    explanation: "A white Crianza needs 18 months, with at least 6 in oak of 330 L or less; a red Crianza needs 24 months.",
+    sourceNote: "The 2019 rule book was read; a renewal may be under way."
   },
   {
     id: "es-225",
@@ -11790,7 +11798,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "valdepenas",
-    explanation: "Valdepeñas quality sparkling wine may be white or rosé, with its bubbles from its own fermentation and at least 11% alcohol. The 2019 rule book was read."
+    explanation: "Valdepeñas quality sparkling wine may be white or rosé, with its bubbles from its own fermentation and at least 11% alcohol.",
+    sourceNote: "The 2019 rule book was read."
   },
   {
     id: "pt-74",
