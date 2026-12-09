@@ -297,6 +297,7 @@ export function scoreExam(exam, answers, questions) {
         yourAnswer: given ? q.options[entry.order[picked]] : null,
         correctAnswer: q.options[q.answer],
         explanation: q.explanation,
+        sourceNote: q.sourceNote ?? null,
         // The question's region, so the review can offer its diagrams.
         region: q.type === "map" ? q.answer : q.region ?? null
       });

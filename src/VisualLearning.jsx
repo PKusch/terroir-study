@@ -5,6 +5,7 @@ import { rememberFor } from "./data/rememberLookup.js";
 import { visualRounds, visualPages } from "./visualLearning.js";
 import { withShuffledOptions } from "./random.js";
 import { loadProgress, saveProgress, recordAnswer } from "./progress.js";
+import { SourceNote } from "./SourceNote.jsx";
 import { markStudied } from "./studyplan.js";
 
 // ─── Visual learning ─────────────────────────────────────────────────────────
@@ -112,6 +113,7 @@ export const VisualLearning = () => {
               <div role="status" style={{ marginTop: "12px", fontSize: "13px", color: "#D5D0C4", lineHeight: 1.6 }}>
                 <strong style={{ color: picked === q.answer ? "#7BC47B" : "#C47B7B" }}>{picked === q.answer ? "Correct." : `Not quite. The answer is: ${q.options[q.answer]}`}</strong>
                 <div style={{ marginTop: "4px" }}>{q.explanation}</div>
+                <SourceNote note={q.sourceNote} />
                 {rememberFor(round.title) && (
                   <p style={{ margin: "8px 0 0", borderLeft: `2px solid ${gold}`, paddingLeft: "8px", color: "#B8B0A0" }}>
                     <span style={{ color: gold }}>Remember: </span>{rememberFor(round.title)}

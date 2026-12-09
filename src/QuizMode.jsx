@@ -21,6 +21,7 @@ import {
   regionOf
 } from "./progress.js";
 import { DiagramLinks } from "./DiagramLinks.jsx";
+import { SourceNote } from "./SourceNote.jsx";
 import { weakDiagrams, diagramsFor } from "./data/questionDiagrams.js";
 
 // Every country and topic the quiz can be limited to.
@@ -381,6 +382,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
           <div style={{ fontSize: "13px", color: "#D5D0C4", lineHeight: "1.6" }}>
             {q.explanation}
           </div>
+          <SourceNote note={q.sourceNote} />
           <DiagramLinks question={q} region={regionOf(q)} />
         </div>
       )}
