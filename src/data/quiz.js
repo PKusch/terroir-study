@@ -6228,7 +6228,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "carinena",
-    explanation: "It was approved in the town of Cariñena."
+    explanation: "The Estatuto de la Vid of 1696 makes Cariñena one of the oldest regulated wine areas in Spain. The town is probably where the Carignan grape got its name."
   },
   {
     id: "es-126",
