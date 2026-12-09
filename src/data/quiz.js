@@ -4331,7 +4331,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "valencia",
-    explanation: "Utiel-Requena is a separate DO."
+    explanation: "Utiel and Requena have their own DO, Utiel-Requena. DO Valencia's four sub-zones are Alto Turia, Valentino, Moscatel de Valencia and Clariano."
   },
   {
     id: "es-90",
