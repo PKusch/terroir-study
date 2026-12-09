@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 9 December
+- **Twelve more quiz explanations that now teach something:** they used to repeat the question. Each now adds a fact from the region's own checked notes: Valencia's sub-zones, Montsant's ring of mountains round Priorat and its split from Tarragona, Cerasuolo and the Abruzzo pergola, Umbria's Sagrantino and Orvieto, Friuli's DOCs, Teroldego's 100% rule, Washington's rain shadow, the Finger Lakes' warmth, Niagara's sub-appellations, Oregon's Pinot Noir and Rueda's Verdejo.
+
 ### 8 December
 - **Quiz filters on a phone:** a *Questions from* dropdown replaces the five rows of country and topic buttons, so the question sits near the top of the screen. *Due only* sits beside it.
 - **Touch screens** no longer show the keyboard hints (1 to 4, Enter) in the quiz, mock exam and map drill.
