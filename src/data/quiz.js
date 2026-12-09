@@ -14741,7 +14741,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rueda",
-    explanation: "DO Rueda, in 1980, was the first DO in Castilla y León."
+    explanation: "Verdejo has been grown in Rueda for more than ten centuries. Today about 95% of its white grapes are picked by machine at night, so the must does not oxidise."
   },
   {
     id: "es-284",
