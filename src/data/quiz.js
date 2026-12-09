@@ -8634,7 +8634,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "bairrada",
-    explanation: "The text read is the 2011 specification; a 2023 amendment was not read."
+    explanation: "Sparkling Bairrada is made by the traditional method: the second fermentation happens in the bottle it is sold in.",
+    sourceNote: "The text read is the 2011 specification; a 2023 amendment was not read."
   },
   {
     id: "pt-40",
@@ -8695,7 +8696,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "ontario",
-    explanation: "The rule is in Ontario Regulation 406/00, read in its July 2026 consolidation."
+    explanation: "A vintage on an Ontario VQA label needs at least 85% of the wine from that year, the same share the EU asks for.",
+    sourceNote: "Ontario Regulation 406/00, read in its July 2026 consolidation."
   },
   {
     id: "nw-95",
