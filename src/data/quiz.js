@@ -8130,7 +8130,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "southWest",
-    explanation: "The rest can only be Merlot and Tannat. The cahier read is the 2011 version; later amendments are unchecked."
+    explanation: "The rest can only be Merlot and Tannat.",
+    sourceNote: "The cahier read is the 2011 version; later amendments are unchecked."
   },
   {
     id: "fr-119",
@@ -8175,7 +8176,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "southWest",
-    explanation: "Saussignac is sweet white only, hand-picked in several passes, with no chaptalisation. The cahier read is the 2017 version."
+    explanation: "Saussignac is sweet white only, hand-picked in several passes, with no chaptalisation.",
+    sourceNote: "The cahier read is the 2017 version."
   },
   {
     id: "fr-122",
@@ -8205,7 +8207,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "southWest",
-    explanation: "Sweet whites are sold as Saussignac, Monbazillac and others. The cahier read is the 2021 version."
+    explanation: "Sweet whites are sold as Saussignac, Monbazillac and others.",
+    sourceNote: "The cahier read is the 2021 version."
   },
   {
     id: "fr-124",
@@ -8220,7 +8223,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "southWest",
-    explanation: "No single grape may be more than 65% of the blend. The cahier read is the 2018 version."
+    explanation: "No single grape may be more than 65% of the blend.",
+    sourceNote: "The cahier read is the 2018 version."
   },
   {
     id: "it-77",
