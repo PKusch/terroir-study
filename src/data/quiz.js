@@ -4724,7 +4724,7 @@ export const QUIZ_QUESTIONS = [
     country: "Spain",
     question: "Which Catalan DO forms a semicircle of mountains around Priorat and used to be the Falset sub-zone of DO Tarragona?",
     answer: "montsant",
-    explanation: "Montsant was approved in 2001."
+    explanation: "Montsant's mountains ring Priorat, open to the south towards the Ebre. Its old Garnacha and Cariñena bush vines give structured, mineral reds."
   },
   {
     id: "es-119",
