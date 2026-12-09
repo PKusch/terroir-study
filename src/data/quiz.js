@@ -5163,7 +5163,7 @@ export const QUIZ_QUESTIONS = [
     country: "Italy",
     question: "Which landlocked region, with Sagrantino and Orvieto, lies between Tuscany and Marche?",
     answer: "umbria",
-    explanation: "Montefalco Sagrantino became a DOCG in 1992."
+    explanation: "Umbria is Italy's landlocked middle: Sagrantino in the Montefalco hills, and Orvieto, where autumn fog off Lake Corbara brings botrytis for sweet wines."
   },
   {
     id: "it-48",
