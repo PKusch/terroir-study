@@ -4852,7 +4852,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "abruzzo",
-    explanation: "It became a DOCG in 2003."
+    explanation: "Colline Teramane DOCG asks for more Montepulciano than the wider Montepulciano d'Abruzzo DOC, which needs at least 85%."
   },
   {
     id: "it-35",
