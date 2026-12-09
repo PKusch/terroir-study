@@ -4656,7 +4656,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "montsant",
-    explanation: "Montsant was approved in 2001."
+    explanation: "Montsant was the Falset sub-zone of DO Tarragona until it became a DO of its own in 2001. Its mountains form a semicircle round Priorat."
   },
   {
     id: "es-114",
