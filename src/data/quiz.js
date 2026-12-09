@@ -5919,7 +5919,7 @@ export const QUIZ_QUESTIONS = [
     country: "New World",
     question: "Which eastern state, with Seneca and Cayuga lakes, has the Finger Lakes AVA?",
     answer: "newYork",
-    explanation: "The AVA was established in 1982."
+    explanation: "The deep Finger Lakes keep nearby slopes warmer in autumn and cooler in spring, so vines survive a very cold climate. Riesling is the most planted vinifera grape."
   },
   {
     id: "nw-75",
