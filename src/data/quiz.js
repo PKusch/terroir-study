@@ -7860,7 +7860,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "marche",
-    explanation: "Up to 15% of other white grapes is allowed. The text read is an older copy, amended to 2011."
+    explanation: "Up to 15% of other white grapes is allowed.",
+    sourceNote: "The text read is an older copy, amended to 2011."
   },
   {
     id: "it-72",
@@ -7875,7 +7876,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "marche",
-    explanation: "The plain and Classico wines need 10.5%. The text read is an older copy, amended to 2011."
+    explanation: "The plain and Classico wines need 10.5%.",
+    sourceNote: "The text read is an older copy, amended to 2011."
   },
   {
     id: "es-151",
@@ -8070,7 +8072,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "veneto",
-    explanation: "Trebbiano di Soave and Chardonnay make up most of the rest. The text read is the 2009 version."
+    explanation: "Trebbiano di Soave and Chardonnay make up most of the rest.",
+    sourceNote: "The text read is the 2009 version."
   },
   {
     id: "it-74",
@@ -8085,7 +8088,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "veneto",
-    explanation: "Plain Soave DOC may crop 15 t/ha. The text read is the 2011 version."
+    explanation: "Plain Soave DOC may crop 15 t/ha.",
+    sourceNote: "The text read is the 2011 version."
   },
   {
     id: "it-75",
@@ -8100,7 +8104,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "veneto",
-    explanation: "The grapes are dried and must reach 14% natural alcohol. The text read is the 2019 version."
+    explanation: "The grapes are dried and must reach 14% natural alcohol.",
+    sourceNote: "The text read is the 2019 version."
   },
   {
     id: "it-76",
@@ -8115,7 +8120,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "veneto",
-    explanation: "Soave Superiore without Riserva is released after 1 April. The text read is the 2011 version."
+    explanation: "Soave Superiore without Riserva is released after 1 April.",
+    sourceNote: "The text read is the 2011 version."
   },
   {
     id: "fr-118",
@@ -8239,7 +8245,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "lazio",
-    explanation: "Bellone, Bombino, Greco and Trebbiano can make up the rest. The text read is an AIS copy; later amendments are unchecked."
+    explanation: "Bellone, Bombino, Greco and Trebbiano can make up the rest.",
+    sourceNote: "The text read is an AIS copy; later amendments are unchecked."
   },
   {
     id: "it-78",
@@ -8284,7 +8291,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "veneto",
-    explanation: "Plain Conegliano Valdobbiadene is held to 13.5 t/ha. The text read is a 2018 translation."
+    explanation: "Plain Conegliano Valdobbiadene is held to 13.5 t/ha.",
+    sourceNote: "The text read is a 2018 translation."
   },
   {
     id: "it-81",
@@ -8299,7 +8307,8 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "veneto",
-    explanation: "Cartizze is a small sub-zone in Valdobbiadene. The text read is a 2018 translation."
+    explanation: "Cartizze is a small sub-zone in Valdobbiadene.",
+    sourceNote: "The text read is a 2018 translation."
   },
   {
     id: "it-82",
