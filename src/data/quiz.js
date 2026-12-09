@@ -5972,7 +5972,7 @@ export const QUIZ_QUESTIONS = [
     country: "New World",
     question: "Which Canadian province, with Niagara Peninsula, Beamsville Bench and Icewine from Vidal, has three designated viticultural areas?",
     answer: "ontario",
-    explanation: "VQA Ontario means 100% Ontario grapes."
+    explanation: "Lake Ontario and the Niagara escarpment give a longer, safer season at a cold latitude, and grapes left to freeze on the vine make Icewine. Ontario's three areas are Niagara Peninsula, Lake Erie North Shore and Prince Edward County."
   },
   {
     id: "nw-79",
