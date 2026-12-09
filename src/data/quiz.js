@@ -6198,7 +6198,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "ontario",
-    explanation: "A sub-appellation wine must be 100% from it."
+    explanation: "Niagara's ten sub-appellations include Beamsville Bench, Four Mile Creek and Twenty Mile Bench. A wine labelled with one must be 100% from it."
   },
   {
     id: "es-124",
