@@ -5444,7 +5444,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "australia",
-    explanation: "Tahbilk's winery dates from 1860."
+    explanation: "Tahbilk planted its Marsanne in 1927, on its own roots, after cuttings planted in 1860 had failed. The estate calls it the oldest and largest single planting of Marsanne in the world."
   },
   {
     id: "nw-42",
