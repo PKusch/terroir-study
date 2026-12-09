@@ -88,6 +88,9 @@ point to, not from memory.
 - After a batch of new questions, have them checked again by someone who did
   not write them, against the same notes and sources: the writer tends to read
   back what they meant, not what they wrote.
+- An explanation should teach something the question did not already say: why
+  the answer is right, or a related fact from the region's notes. Do not repeat
+  the question, and do not add a claim the notes or a rule book cannot back.
 - Prefer a question that asks why, or what a grower or winemaker should do, over
   one that only asks for a number: the exam rewards explaining causes.
 - Make the wrong options as long and as plausible as the right one. `npm test`
