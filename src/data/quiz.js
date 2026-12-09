@@ -4875,7 +4875,7 @@ export const QUIZ_QUESTIONS = [
     country: "Italy",
     question: "Which Adriatic region, with Montepulciano and the pergola abruzzese, makes the cherry-red Cerasuolo rosato?",
     answer: "abruzzo",
-    explanation: "Montepulciano d'Abruzzo DOC dates from 1968."
+    explanation: "Abruzzo is the home of Montepulciano and of the pergola abruzzese, which still covers more than 80% of its vineyards. Cerasuolo is its deep-coloured rosato from Montepulciano."
   },
   {
     id: "pt-18",
