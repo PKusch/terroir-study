@@ -13211,7 +13211,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "oregon",
-    explanation: "The Willamette Valley AVA, the first in Oregon, was approved in 1983."
+    explanation: "Pinot Noir was 60% of Oregon's planted acreage in 2024, and the Willamette Valley holds most of it. Its sub-AVAs include the Dundee Hills and Eola-Amity Hills."
   },
   {
     id: "nw-121",
