@@ -39,3 +39,13 @@ test("every multiple-choice question has four different options", () => {
   const bad = choice.filter((q) => q.options.length !== 4 || new Set(q.options).size !== 4);
   assert.deepEqual(bad.map((q) => q.id), []);
 });
+
+// A note on which rule book was read belongs in sourceNote, not in what the
+// student reads as the explanation.
+test("explanations teach; notes on the rule book read sit in sourceNote", async () => {
+  const { QUIZ_QUESTIONS } = await import("../src/data/quiz.js");
+  const meta = /\b(text|cahier|pliego|specification|rule book) read is\b|\brule book was read\b|\bread in its\b/;
+  const bad = QUIZ_QUESTIONS.filter((q) => meta.test(q.explanation)).map((q) => q.id);
+  assert.deepEqual(bad, []);
+  for (const q of QUIZ_QUESTIONS.filter((x) => x.sourceNote)) assert.ok(q.explanation.length > 20, `${q.id} still needs an explanation`);
+});
