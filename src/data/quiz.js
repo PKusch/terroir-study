@@ -5866,7 +5866,7 @@ export const QUIZ_QUESTIONS = [
     country: "New World",
     question: "Which state has the Columbia Valley, Yakima Valley and Red Mountain, in the rain shadow of the Cascades?",
     answer: "washington",
-    explanation: "Yakima Valley (1983) was its first AVA."
+    explanation: "Washington's Columbia Valley lies in the rain shadow of the Cascades, so its vines need irrigation from the rivers. Yakima Valley (1983) was the state's first AVA."
   },
   {
     id: "nw-71",
