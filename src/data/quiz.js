@@ -4225,7 +4225,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "franken",
-    explanation: "German law allows up to 9 g/L for trocken, but the Franconian term is stricter."
+    explanation: "'Fränkisch trocken' allows 4 g/L of fermentable sugar or less, stricter than the 9 g/L German law allows for plain trocken."
   },
   {
     id: "de-41",
