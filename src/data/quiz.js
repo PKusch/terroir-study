@@ -6498,7 +6498,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "penedes",
-    explanation: "Red grapes are held lower, at 9,000 kg/ha."
+    explanation: "White grapes in DO Penedès may crop up to 12,000 kg/ha; red grapes are held lower, at 9,000 kg/ha."
   },
   {
     id: "es-130",
