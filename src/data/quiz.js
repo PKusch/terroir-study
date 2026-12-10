@@ -5949,7 +5949,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "ontario",
-    explanation: "A sub-appellation needs 100% from it."
+    explanation: "A Niagara Peninsula wine needs at least 85% of its grapes from the region, while a sub-appellation wine needs 100% from that sub-appellation."
   },
   {
     id: "nw-77",
