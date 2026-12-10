@@ -47,7 +47,7 @@ export const EXAM_SPLIT = [
 // in a numbered or a history paper, so they get a row of their own.
 export const OUTCOME_LABELS = {
   ...Object.fromEntries(EXAM_SPLIT.map((o) => [o.id, o.label])),
-  tasting: "Tasting grid"
+  tasting: "Tasting grid (a separate exam)"
 };
 
 // The Principles questions cover three topics, in this order of ids: tasting

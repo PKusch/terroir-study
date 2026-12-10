@@ -317,6 +317,7 @@ test("results are split by part of the syllabus, in the specification's order", 
   const r = scoreExam(exam, right, QUIZ_QUESTIONS);
   assert.deepEqual(r.byOutcome.map((o) => [o.id, o.correct, o.total]), [["lo1", 1, 1], ["lo2", 1, 1], ["lo5", 0, 1], ["tasting", 1, 1]]);
   assert.equal(r.byOutcome[0].label, "Vineyard and winery");
+  assert.equal(r.byOutcome[3].label, "Tasting grid (a separate exam)");
 });
 
 test("every quiz topic has a place in the real paper's mix", async () => {
