@@ -8618,7 +8618,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "eger",
-    explanation: "Classicus needs 8 days. Superior also needs 12 months in oak."
+    explanation: "A Bikavér Superior needs at least 14 days on the skins, against 8 for Classicus, and 12 months in oak."
   },
   {
     id: "pt-39",
