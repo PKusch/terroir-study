@@ -4588,7 +4588,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "valdepenas",
-    explanation: "A rosé needs at least 25% red grapes."
+    explanation: "A Valdepeñas red needs at least 85% red grapes; a rosé needs only 25%."
   },
   {
     id: "es-109",
