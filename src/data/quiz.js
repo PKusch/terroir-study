@@ -7574,7 +7574,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "veneto",
-    explanation: "Rondinella makes up 5 to 30% of the blend."
+    explanation: "Corvina and Corvinone together make up 45 to 95% of Amarone; Rondinella makes up 5 to 30% of the blend."
   },
   {
     id: "it-67",
