@@ -8265,7 +8265,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "lazio",
-    explanation: "Frascati Superiore DOCG is held to 11 t/ha."
+    explanation: "Frascati DOC may crop up to 14 t/ha; Frascati Superiore DOCG is held lower, to 11 t/ha."
   },
   {
     id: "it-79",
