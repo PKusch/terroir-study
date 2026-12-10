@@ -8092,7 +8092,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "veneto",
-    explanation: "Plain Soave DOC may crop 15 t/ha.",
+    explanation: "Soave Superiore DOCG is held to 10 t/ha, against 15 t/ha for plain Soave DOC.",
     sourceNote: "The text read is the 2011 version."
   },
   {
