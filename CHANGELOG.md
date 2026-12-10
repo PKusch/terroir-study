@@ -6,6 +6,10 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 10 December
+- **Seven explanations now state their own answer:** Franken's 4 g/L *fränkisch trocken*, La Mancha's bush-vine yield, and the yield limits of Bucelas, Soave Superiore, Frascati and Cartizze. Before, they gave only the neighbouring figure.
+- In mock exam results, the tasting row now says tasting is a separate exam.
+
 ### 9 December
 - **Explanations without the paperwork:** 26 answers ended with a note on which version of a rule book was read. That note now sits in a small *Source* line under the explanation, in the quiz, the mock exam review and Visual learning, so the explanation is only what to learn. Two answers that had nothing but that note now have a real explanation.
 - **Two more explanations, checked against sources:** Tahbilk's Marsanne, planted in 1927 on its own roots (from Tahbilk), and what the three Egri Bikavér tiers share.
