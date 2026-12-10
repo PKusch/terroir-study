@@ -8029,7 +8029,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "calatayud",
-    explanation: "Calatayud Superior is held to an average of 3,500 kg/ha.",
+    explanation: "Calatayud reds may crop up to 7,000 kg/ha; Calatayud Superior is held to an average of 3,500 kg/ha.",
     sourceNote: "The rule book read is the 2024 order."
   },
   {
