@@ -8603,7 +8603,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "eger",
-    explanation: "It must also be the largest part. Turán may not exceed 10%."
+    explanation: "Kékfrankos must be 30 to 65% of an Egri Bikavér and the largest part of the blend. Turán may not exceed 10%."
   },
   {
     id: "hu-20",
