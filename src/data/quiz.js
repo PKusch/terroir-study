@@ -7937,7 +7937,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "jumilla",
-    explanation: "Intensive, trellised vineyards may crop 8,750 kg/ha."
+    explanation: "Red grapes in Jumilla's non-trellised vineyards are held to 5,000 kg/ha; intensive, trellised vineyards may crop 8,750 kg/ha."
   },
   {
     id: "es-155",
