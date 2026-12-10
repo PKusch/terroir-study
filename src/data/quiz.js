@@ -6513,7 +6513,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "penedes",
-    explanation: "White grapes are allowed 12,000 kg/ha."
+    explanation: "Red grapes in DO Penedès are held to 9,000 kg/ha, lower than the 12,000 kg/ha allowed for white grapes."
   },
   {
     id: "es-131",
