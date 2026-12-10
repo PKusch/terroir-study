@@ -7,6 +7,7 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 10 December
+- **Fourteen more explanations state their own answer** as well as the neighbouring figure: grape shares in Valdepeñas, Côte-Rôtie, Amarone and Egri Bikavér; Penedès yields, ageing and alcohol; Jumilla and Calatayud yields; Niagara's 85%; Alsace Vendange Tardive must weights; Castelli di Jesi Superiore; and Bikavér Superior's skin contact.
 - **Six explanations now state their own answer:** Franken's 4 g/L *fränkisch trocken*, La Mancha's bush-vine yield, and the yield limits of Bucelas, Soave Superiore, Frascati and Cartizze. Before, they gave only the neighbouring figure.
 - In mock exam results, the tasting row now says tasting is a separate exam.
 
