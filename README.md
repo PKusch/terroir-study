@@ -425,7 +425,7 @@ npm run check   # the tests and checks that run before each publish
 - [x] Progress tracking and weak-area identification
 - [x] Map drill: find it, name it and place it, with a round score and a study list
 - [x] Mock exam mode: timed multiple-choice paper, shuffled options, 55% pass mark, results by country and a review of every miss
-- [x] Facts fact-checked against sources, with the gaps listed above
+- [x] Facts fact-checked against sources, with the gaps listed above; where a question rests on one version of a rule book, a small *Source* line under its explanation says which
 - [x] Second fact-check, November 2026: the newest questions and every region's notes checked again against rule books
 - [x] Last open facts closed, 2026-11-20: Greek Reserve ageing, Maury, Colmar's rainfall, Crémant de Bordeaux
 - [x] Clearer explanations, 2026-12-08 and 09: 23 quiz answers whose explanation only repeated the question now teach a fact from the region's checked notes
