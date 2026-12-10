@@ -8295,7 +8295,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "veneto",
-    explanation: "Plain Conegliano Valdobbiadene is held to 13.5 t/ha.",
+    explanation: "Cartizze is held to 12 t/ha, lower than the 13.5 t/ha of plain Conegliano Valdobbiadene.",
     sourceNote: "The text read is a 2018 translation."
   },
   {
