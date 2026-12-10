@@ -7,7 +7,7 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 10 December
-- **Seven explanations now state their own answer:** Franken's 4 g/L *fränkisch trocken*, La Mancha's bush-vine yield, and the yield limits of Bucelas, Soave Superiore, Frascati and Cartizze. Before, they gave only the neighbouring figure.
+- **Six explanations now state their own answer:** Franken's 4 g/L *fränkisch trocken*, La Mancha's bush-vine yield, and the yield limits of Bucelas, Soave Superiore, Frascati and Cartizze. Before, they gave only the neighbouring figure.
 - In mock exam results, the tasting row now says tasting is a separate exam.
 
 ### 9 December
