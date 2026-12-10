@@ -6378,7 +6378,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "lisboa",
-    explanation: "The regional Vinho Regional Lisboa allows up to 200 hl/ha."
+    explanation: "Bucelas is held to 70 hl/ha, far below the 200 hl/ha allowed for the regional wine, Vinho Regional Lisboa."
   },
   {
     id: "pt-37",
