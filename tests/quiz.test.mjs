@@ -49,3 +49,21 @@ test("explanations teach; notes on the rule book read sit in sourceNote", async 
   assert.deepEqual(bad, []);
   for (const q of QUIZ_QUESTIONS.filter((x) => x.sourceNote)) assert.ok(q.explanation.length > 20, `${q.id} still needs an explanation`);
 });
+
+// Every screen that shows an explanation also shows its Source line.
+test("each explanation on screen has its Source line under it", async () => {
+  const { readFileSync } = await import("node:fs");
+  for (const f of ["QuizMode.jsx", "MockExam.jsx", "FullPaper.jsx", "VisualLearning.jsx"]) {
+    const src = readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8");
+    assert.match(src, /\.explanation\}<\/div>\s*<SourceNote note=\{\w+\.sourceNote\} \/>|\{q\.explanation\}\s*<\/div>\s*<SourceNote note=\{q\.sourceNote\} \/>/, `${f} shows the Source line`);
+  }
+});
+
+test("a source note is a short sentence of its own", async () => {
+  const { QUIZ_QUESTIONS } = await import("../src/data/quiz.js");
+  for (const q of QUIZ_QUESTIONS.filter((x) => "sourceNote" in x)) {
+    assert.equal(typeof q.sourceNote, "string", q.id);
+    assert.ok(q.sourceNote.length > 10 && q.sourceNote.length < 200, `${q.id}: ${q.sourceNote}`);
+    assert.ok(!q.explanation.includes(q.sourceNote), `${q.id} repeats its source in the explanation`);
+  }
+});
