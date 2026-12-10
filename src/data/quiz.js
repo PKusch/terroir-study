@@ -6682,7 +6682,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "penedes",
-    explanation: "White and rosé wines need at least 9.5%."
+    explanation: "A still Penedès red needs at least 11% alcohol; whites and rosés need at least 9.5%."
   },
   {
     id: "es-142",
