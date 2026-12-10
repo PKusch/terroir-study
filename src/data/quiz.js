@@ -6652,7 +6652,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "penedes",
-    explanation: "A Gran Reserva red needs 60 months, 24 of them in oak."
+    explanation: "A Penedès red Reserva needs 36 months in all, 12 of them in oak; a Gran Reserva needs 60 months, 24 of them in oak."
   },
   {
     id: "es-140",
