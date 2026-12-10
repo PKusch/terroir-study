@@ -7876,7 +7876,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "marche",
-    explanation: "The plain and Classico wines need 10.5%.",
+    explanation: "Castelli di Jesi Classico Superiore needs 11.5% natural alcohol, a step above the 10.5% for the plain and Classico wines.",
     sourceNote: "The text read is an older copy, amended to 2011."
   },
   {
