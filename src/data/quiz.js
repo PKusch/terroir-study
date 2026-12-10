@@ -7361,7 +7361,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rhoneNorth",
-    explanation: "Syrah must be at least 80% of the holding."
+    explanation: "Viognier may be up to 20% of a Côte-Rôtie vineyard, so Syrah must be at least 80% of the holding."
   },
   {
     id: "fr-100",
