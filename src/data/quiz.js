@@ -5459,7 +5459,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "australia",
-    explanation: "Pinot Noir and Chardonnay drive its traditional-method sparkling wine."
+    explanation: "Tasmania has the lowest January mean temperature of Australia's regions, at 15.6 °C. Pinot Noir and Chardonnay drive its traditional-method sparkling wine."
   },
   {
     id: "nw-43",
