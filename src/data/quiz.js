@@ -5881,7 +5881,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "newYork",
-    explanation: "Without the lakes, winters would be colder and riskier for vinifera."
+    explanation: "The Finger Lakes moderate winter cold; without them, winters would be colder and riskier for vinifera."
   },
   {
     id: "nw-72",
