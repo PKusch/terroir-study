@@ -5685,7 +5685,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "chile",
-    explanation: "Itata soils are sandy and granitic."
+    explanation: "Itata's old vines are País and Moscatel, grown on sandy, granitic soils."
   },
   {
     id: "nw-58",
