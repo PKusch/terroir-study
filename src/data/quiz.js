@@ -6243,7 +6243,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "yecla",
-    explanation: "It also gets only about 300 mm of rain."
+    explanation: "Yecla gets over 3,000 hours of clear sun a year and only about 300 mm of rain."
   },
   {
     id: "it-63",
