@@ -4195,7 +4195,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "franken",
-    explanation: "Buntsandstein is in the Mainviereck and Keuper in the Steigerwald."
+    explanation: "The Maindreieck around Würzburg is Muschelkalk, a shell limestone. Buntsandstein lies in the Mainviereck and Keuper in the Steigerwald."
   },
   {
     id: "de-39",
