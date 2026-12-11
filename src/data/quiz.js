@@ -5361,7 +5361,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "trentinoAltoAdige",
-    explanation: "Dolomitic limestone is found mainly south of Bolzano."
+    explanation: "The vineyards around Bolzano stand on red porphyry rock; dolomitic limestone is found mainly south of the town."
   },
   {
     id: "it-62",
