@@ -5505,7 +5505,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "australia",
-    explanation: "Irrigation is essential in this hot region."
+    explanation: "Riverina turns botrytis-affected Semillon into a sweet dessert wine. It is a hot region where irrigation is essential."
   },
   {
     id: "nw-46",
