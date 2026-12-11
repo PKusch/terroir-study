@@ -7469,7 +7469,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "languedocRoussillon",
-    explanation: "Syrah must be at least 50% of a red."
+    explanation: "Pic Saint-Loup may be red or rosé, never white. A red must be at least 50% Syrah."
   },
   {
     id: "fr-107",
