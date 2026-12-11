@@ -7755,7 +7755,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "rheingau",
-    explanation: "Riesling does best on dry, stony, south-facing slopes."
+    explanation: "The Taunus Hills shelter the Rheingau from cold winds, and Riesling does best on its dry, stony, south-facing slopes."
   },
   {
     id: "at-19",
