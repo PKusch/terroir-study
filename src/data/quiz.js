@@ -5843,7 +5843,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "washington",
-    explanation: "Water comes from the Columbia, Snake, Yakima and Walla Walla rivers."
+    explanation: "Washington's winter freezes kill many vine pests, so many vines can grow on their own roots."
   },
   {
     id: "nw-69",
