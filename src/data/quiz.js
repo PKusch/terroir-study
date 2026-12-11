@@ -5730,7 +5730,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "southAfrica",
-    explanation: "Sauvignon Blanc is the signature."
+    explanation: "Winds from Table Bay and False Bay cool Durbanville, and Sauvignon Blanc is its signature grape."
   },
   {
     id: "nw-61",
