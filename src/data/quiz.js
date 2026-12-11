@@ -5790,7 +5790,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "oregon",
-    explanation: "The share changes a little from year to year."
+    explanation: "Pinot Noir was 60% of Oregon's planted acreage in 2024, and the Willamette Valley holds most of it."
   },
   {
     id: "nw-65",
