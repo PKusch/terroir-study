@@ -5429,7 +5429,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "australia",
-    explanation: "Shiraz is the signature grape."
+    explanation: "Heathcote is known for its red Cambrian greenstone soils, and Shiraz is its signature grape."
   },
   {
     id: "nw-41",
