@@ -5520,7 +5520,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "newZealand",
-    explanation: "Patutahi is known for Gewürztraminer."
+    explanation: "Gisborne has the Ormond Golden Slope, and also Patutahi, which is known for Gewürztraminer."
   },
   {
     id: "nw-47",
