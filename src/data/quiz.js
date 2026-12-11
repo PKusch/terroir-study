@@ -4565,7 +4565,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "laMancha",
-    explanation: "A grape name on the label needs at least 85% of that variety."
+    explanation: "La Mancha does not allow white and red grapes to be mixed in its DO wine. A grape name on the label needs at least 85% of that variety."
   },
   {
     id: "es-107",
