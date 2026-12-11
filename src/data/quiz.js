@@ -6040,7 +6040,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "southAfrica",
-    explanation: "Elim is known for Sauvignon Blanc, Sémillon and Shiraz."
+    explanation: "Strong summer winds cool Elim, which is known for Sauvignon Blanc, Sémillon and Shiraz."
   },
   {
     id: "pt-28",
