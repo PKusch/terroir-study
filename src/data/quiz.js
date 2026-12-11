@@ -5858,7 +5858,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "washington",
-    explanation: "Riesling was second at 15%."
+    explanation: "Cabernet Sauvignon led Washington's 2024 harvest with 27%, and Riesling was second at 15%."
   },
   {
     id: "nw-70",
