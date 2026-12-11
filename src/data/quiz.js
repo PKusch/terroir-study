@@ -5565,7 +5565,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "california",
-    explanation: "It is known for Pinot Noir and sparkling wine."
+    explanation: "Pacific fog cools the Anderson Valley, which is known for Pinot Noir and sparkling wine."
   },
   {
     id: "nw-50",
