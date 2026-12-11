@@ -7,6 +7,7 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 11 December
+- **Nineteen more explanations name their own answer**, among them Klingelberger in the Ortenau, the Taunus Hills, Heathcote's greenstone, Itata's old vines, the Okanagan's rain shadow, Colares' cane palisades, Collio's soils, Yecla's sun, Anderson Valley fog, the Finger Lakes and Tasmania's cool January.
 - **Thirteen quiz explanations now explain their own answer** instead of giving a side fact: La Mancha's ban on mixing white and red grapes, the fog behind sweet Orvieto, Abruzzo's altitude limit, the soils of Würzburg and Bolzano, Riverina's botrytis Semillon, Gisborne's Golden Slope, Washington's own-rooted vines and its 2024 harvest, Oregon's Pinot Noir, Montsant's main grapes, Frascati's two DOCGs and the colours of Pic Saint-Loup.
 
 ### 10 December
