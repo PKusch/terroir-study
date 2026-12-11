@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 11 December
+- **Thirteen quiz explanations now explain their own answer** instead of giving a side fact: La Mancha's ban on mixing white and red grapes, the fog behind sweet Orvieto, Abruzzo's altitude limit, the soils of Würzburg and Bolzano, Riverina's botrytis Semillon, Gisborne's Golden Slope, Washington's own-rooted vines and its 2024 harvest, Oregon's Pinot Noir, Montsant's main grapes, Frascati's two DOCGs and the colours of Pic Saint-Loup.
+
 ### 10 December
 - **Fourteen more explanations state their own answer** as well as the neighbouring figure: grape shares in Valdepeñas, Côte-Rôtie, Amarone and Egri Bikavér; Penedès yields, ageing and alcohol; Jumilla and Calatayud yields; Niagara's 85%; Alsace Vendange Tardive must weights; Castelli di Jesi Superiore; and Bikavér Superior's skin contact.
 - **Six explanations now state their own answer:** Franken's 4 g/L *fränkisch trocken*, La Mancha's bush-vine yield, and the yield limits of Bucelas, Soave Superiore, Frascati and Cartizze. Before, they gave only the neighbouring figure.
