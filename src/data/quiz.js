@@ -5655,7 +5655,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "chile",
-    explanation: "Vineyards climb to roughly 2,000 m."
+    explanation: "Syrah is the main red of the arid Elqui Valley, where vineyards climb to roughly 2,000 m."
   },
   {
     id: "nw-56",
