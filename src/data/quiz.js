@@ -5155,7 +5155,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "umbria",
-    explanation: "Autumn fog from Lake Corbara brings the botrytis that sweet Orvieto needs. The sweetest style, Muffa Nobile, needs grapes of at least 16% natural alcohol."
+    explanation: "Autumn fog from Lake Corbara brings the botrytis that sweet Orvieto needs. Grapes for Muffa Nobile need at least 16% natural alcohol."
   },
   {
     id: "it-47",
