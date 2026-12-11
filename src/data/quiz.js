@@ -4618,7 +4618,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "valdepenas",
-    explanation: "It has over 2,500 hours of sun and 200 to 400 mm of rain."
+    explanation: "Valdepeñas sits at about 705 m on average, with over 2,500 hours of sun and 200 to 400 mm of rain."
   },
   {
     id: "es-111",
