@@ -4157,7 +4157,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "baden",
-    explanation: "Gutedel (Chasselas) belongs to the Markgräflerland."
+    explanation: "In the Ortenau, Riesling is called Klingelberger. Gutedel (Chasselas) is the speciality of the Markgräflerland."
   },
   {
     id: "de-36",
