@@ -5261,7 +5261,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "friuli",
-    explanation: "Over 85% of Collio's production is white."
+    explanation: "Collio's soils are calcareous marl and flysch sandstone, and over 85% of its production is white."
   },
   {
     id: "it-55",
