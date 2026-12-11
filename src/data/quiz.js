@@ -5987,7 +5987,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "britishColumbia",
-    explanation: "Osoyoos gets about 318 mm and Kelowna about 415 mm."
+    explanation: "The Okanagan lies in the Coast Mountains' rain shadow: Osoyoos gets about 318 mm of rain and Kelowna about 415 mm, so irrigation is essential."
   },
   {
     id: "nw-80",
