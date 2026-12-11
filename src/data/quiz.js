@@ -5745,7 +5745,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "southAfrica",
-    explanation: "Its soils are lime-rich, and Chardonnay is the signature."
+    explanation: "Robertson gets under 400 mm of rain, so its vines rely on irrigation from the Breede River. Its soils are lime-rich, and Chardonnay is the signature."
   },
   {
     id: "nw-62",
