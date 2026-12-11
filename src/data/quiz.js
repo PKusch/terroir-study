@@ -6100,7 +6100,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "lisboa",
-    explanation: "Strong, humid sea winds blow in from the Atlantic."
+    explanation: "Cane palisades shield Colares vines from the strong, humid sea winds that blow in from the Atlantic."
   },
   {
     id: "pt-32",
