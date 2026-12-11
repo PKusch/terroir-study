@@ -4867,7 +4867,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "abruzzo",
-    explanation: "More than 65% of Abruzzo is mountainous."
+    explanation: "Vineyards must lie below 600 m, or 700 m on slopes that face south. The limit matters in Abruzzo, where more than 65% of the land is mountainous."
   },
   {
     id: "it-36",
