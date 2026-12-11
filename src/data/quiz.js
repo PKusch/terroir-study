@@ -5193,7 +5193,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "lazio",
-    explanation: "The Frascati DOC itself dates from 1966."
+    explanation: "Frascati Superiore and Cannellino di Frascati became DOCGs in 2011, while the Frascati DOC itself dates from 1966."
   },
   {
     id: "it-50",
