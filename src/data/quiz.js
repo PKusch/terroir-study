@@ -5474,7 +5474,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "australia",
-    explanation: "The region runs from maritime coast to continental inland."
+    explanation: "Great Southern Riesling needs about ten years to reach its peak. The region runs from a maritime coast to a continental inland."
   },
   {
     id: "nw-44",
