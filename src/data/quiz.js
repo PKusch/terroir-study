@@ -5414,7 +5414,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "australia",
-    explanation: "No vineyard is more than 7 km from the sea."
+    explanation: "Pinot Noir is the most planted grape on the Mornington Peninsula, where no vineyard is more than 7 km from the sea."
   },
   {
     id: "nw-40",
