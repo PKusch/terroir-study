@@ -4686,7 +4686,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "montsant",
-    explanation: "About 95% of the vineyard is black grapes."
+    explanation: "Garnatxa negra and Carinyena together are about two-thirds of Montsant's vineyard, and black grapes in all are about 95% of it."
   },
   {
     id: "es-116",
