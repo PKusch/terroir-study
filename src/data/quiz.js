@@ -5640,7 +5640,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "chile",
-    explanation: "It cools the maritime-influenced Limarí Valley."
+    explanation: "Camanchaca is Chile's morning coastal fog, which cools the maritime-influenced Limarí Valley."
   },
   {
     id: "nw-55",
