@@ -5580,7 +5580,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "california",
-    explanation: "It was published in 1981, and its soils are varied and low in fertility."
+    explanation: "The Santa Cruz Mountains AVA boundary is set by elevation, above the fog. It was published in 1981, and its soils are varied and low in fertility."
   },
   {
     id: "nw-51",
