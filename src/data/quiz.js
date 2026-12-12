@@ -4890,7 +4890,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "dao",
-    explanation: "They are sandy and well drained, which keeps yields low."
+    explanation: "The Dão's soils are very poor granite, sandy and well drained, which keeps yields low."
   },
   {
     id: "pt-19",
