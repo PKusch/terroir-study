@@ -5828,7 +5828,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "washington",
-    explanation: "Windblown loess lies on top."
+    explanation: "The Missoula floods left slackwater deposits across the Columbia Valley, with windblown loess on top."
   },
   {
     id: "nw-68",
