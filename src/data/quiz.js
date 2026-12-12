@@ -4837,7 +4837,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "abruzzo",
-    explanation: "New plantings mostly use row systems."
+    explanation: "More than 80% of Abruzzo's vineyard is on the pergola abruzzese, though new plantings mostly use row systems."
   },
   {
     id: "it-34",
