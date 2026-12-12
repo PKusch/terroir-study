@@ -5140,7 +5140,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "umbria",
-    explanation: "Vineyards must lie between 100 and 500 m."
+    explanation: "Procanico and Grechetto must make up at least 60% of Orvieto, from vineyards between 100 and 500 m."
   },
   {
     id: "it-46",
