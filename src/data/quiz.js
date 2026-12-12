@@ -4550,7 +4550,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "laMancha",
-    explanation: "Oak is limited to 330 litres, and cork is mandatory."
+    explanation: "A La Mancha red Gran Reserva needs 60 months in all, at least 18 of them in oak casks of no more than 330 litres, and a cork."
   },
   {
     id: "es-106",
