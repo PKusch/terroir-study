@@ -7,6 +7,7 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 12 December
+- **Thirteen more explanations name their own answer:** the Bocksbeutel rules; Valencia's sub-zones and Petit Valencia; Jumilla's rain and Monastrell; La Mancha Gran Reserva ageing; DO Catalunya; Montefalco Sagrantino; Orvieto's and Frascati's grapes; Trento DOC; the Santa Cruz Mountains boundary; and Chile's Camanchaca fog.
 - **Thirteen more explanations name their own answer:** the Dão's granite, mountains and Encruzado; Bairrada's Baga, its best soil and Anadia; Abruzzo's pergola; Alto Adige's altitudes; Oregon's Jory and Laurelwood soils; the Columbia Valley's rainfall and Missoula floods; and Bobal.
 
 ### 11 December
