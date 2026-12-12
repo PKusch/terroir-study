@@ -4739,7 +4739,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "catalunya",
-    explanation: "Its area overlaps other DOs, so many vineyards could go to either."
+    explanation: "DO Catalunya is an umbrella DO across Catalonia. It overlaps other DOs, so many vineyards could go to either."
   },
   {
     id: "es-120",
