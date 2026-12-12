@@ -4210,7 +4210,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "franken",
-    explanation: "The flat, round bottle is a protected emblem of Franconian wine."
+    explanation: "A wine in a Bocksbeutel needs at least 72 °Oechsle and an official test. The flat, round bottle is a protected emblem of Franconian wine."
   },
   {
     id: "de-40",
