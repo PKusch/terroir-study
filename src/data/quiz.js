@@ -5178,7 +5178,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "lazio",
-    explanation: "The rest can include Trebbiano, Greco, Bellone and Bombino Bianco."
+    explanation: "Frascati needs at least 70% Malvasia; the rest can include Trebbiano, Greco, Bellone and Bombino Bianco."
   },
   {
     id: "it-49",
