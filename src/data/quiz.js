@@ -4989,7 +4989,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "bairrada",
-    explanation: "Bairrada makes roughly half to two-thirds of Portugal's sparkling wine."
+    explanation: "Anadia is called the 'Capital do Espumante' because Bairrada makes roughly half to two-thirds of Portugal's sparkling wine."
   },
   {
     id: "pt-26",
