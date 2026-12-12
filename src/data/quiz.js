@@ -4316,7 +4316,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "valencia",
-    explanation: "The sub-zone names can be used only for grapes grown in that sub-zone."
+    explanation: "DO Valencia's four sub-zones are Alto Turia, Valentino, Moscatel and Clariano. Each name can be used only for grapes grown in that sub-zone."
   },
   {
     id: "es-89",
