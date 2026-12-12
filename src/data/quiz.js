@@ -4384,7 +4384,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "jumilla",
-    explanation: "Rain is uneven, with a peak in autumn, and the climate is dry continental."
+    explanation: "Jumilla gets about 300 mm of rain a year, unevenly, with a peak in autumn, in a dry continental climate."
   },
   {
     id: "es-94",
