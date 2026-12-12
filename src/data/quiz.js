@@ -6138,7 +6138,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "oregon",
-    explanation: "It is fine and silty, with no rocks, and up to 100 feet deep."
+    explanation: "Laurelwood soil is basalt and loess: fine and silty, with no rocks, and up to 100 feet deep."
   },
   {
     id: "nw-85",
