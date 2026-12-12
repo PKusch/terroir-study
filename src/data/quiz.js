@@ -5316,7 +5316,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "trentinoAltoAdige",
-    explanation: "Trento DOC dates from 1993 and is a traditional-method wine."
+    explanation: "Trento DOC is a traditional-method wine made from Chardonnay and the Pinots, and dates from 1993."
   },
   {
     id: "it-59",
