@@ -5760,7 +5760,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "oregon",
-    explanation: "It covers about 80% of the Dundee Hills AVA."
+    explanation: "Jory is a volcanic soil from Columbia River basalt, and it covers about 80% of the Dundee Hills AVA."
   },
   {
     id: "nw-63",
