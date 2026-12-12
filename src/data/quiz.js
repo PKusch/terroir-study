@@ -4905,7 +4905,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "dao",
-    explanation: "They shield the vines from both continental and maritime influences."
+    explanation: "The Estrela, Caramulo and Nave mountains shelter the Dão from both continental and maritime influences."
   },
   {
     id: "pt-20",
