@@ -4920,7 +4920,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "dao",
-    explanation: "It gives citrus and mineral tension."
+    explanation: "Encruzado is the Dão's leading white grape, giving citrus and mineral tension."
   },
   {
     id: "pt-21",
