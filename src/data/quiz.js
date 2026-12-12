@@ -4429,7 +4429,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "jumilla",
-    explanation: "Jumilla has the world's largest area of Monastrell, according to WSET."
+    explanation: "Monastrell is more than 70% of Jumilla's vineyard, and Jumilla has the world's largest area of it, according to WSET."
   },
   {
     id: "es-97",
