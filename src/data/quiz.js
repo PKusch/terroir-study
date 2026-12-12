@@ -5346,7 +5346,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "trentinoAltoAdige",
-    explanation: "The climate is described as Alpine-Mediterranean."
+    explanation: "Alto Adige's vineyards run from 200 to 1,000 m, in a climate described as Alpine-Mediterranean."
   },
   {
     id: "it-61",
