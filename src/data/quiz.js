@@ -6273,7 +6273,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "valencia",
-    explanation: "It is vigorous, drought-resistant and best on high, cool-night sites."
+    explanation: "Bobal is the native red of Utiel-Requena and the Valencia hills: vigorous, drought-resistant and best on high, cool-night sites."
   },
   {
     id: "de-42",
