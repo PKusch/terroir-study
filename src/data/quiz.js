@@ -5813,7 +5813,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "washington",
-    explanation: "It sits in the rain shadow of the Cascades."
+    explanation: "The Columbia Valley gets only 6 to 8 inches of rain a year, as it sits in the rain shadow of the Cascades."
   },
   {
     id: "nw-67",
