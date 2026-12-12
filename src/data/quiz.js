@@ -5095,7 +5095,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "umbria",
-    explanation: "The maximum yield is 8 t/ha."
+    explanation: "Montefalco Sagrantino DOCG must be 100% Sagrantino, with a maximum yield of 8 t/ha."
   },
   {
     id: "it-43",
