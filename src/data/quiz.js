@@ -5004,7 +5004,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "bairrada",
-    explanation: "Sandy strips give lighter wines."
+    explanation: "Baga does best on Bairrada's clay-limestone; sandy strips give lighter wines."
   },
   {
     id: "pt-27",
