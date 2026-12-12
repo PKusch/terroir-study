@@ -4958,7 +4958,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "bairrada",
-    explanation: "It is thick-skinned and late ripening, with firm tannin and high acidity."
+    explanation: "Baga is Bairrada's main red: thick-skinned and late ripening, with firm tannin and high acidity."
   },
   {
     id: "pt-24",
