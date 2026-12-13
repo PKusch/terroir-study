@@ -6408,7 +6408,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "lisboa",
-    explanation: "Bucelas must also have at least 4.0 g/L of fixed acidity."
+    explanation: "Bucelas must be aged for 8 months before sale, 2 of them in bottle. It must also have at least 4.0 g/L of fixed acidity."
   },
   {
     id: "de-43",
