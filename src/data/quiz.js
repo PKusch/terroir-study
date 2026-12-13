@@ -4361,7 +4361,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "valencia",
-    explanation: "Petit Valencia is a light wine of 4.5 to 9%. Its fermentation is stopped early, so it may keep some sugar."
+    explanation: "Petit Valencia is a light wine of 4.5 to 9%. It is made by incomplete fermentation and may keep some sugar."
   },
   {
     id: "es-92",
