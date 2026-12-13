@@ -6468,7 +6468,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "rheinhessen",
-    explanation: "They are commonly named Bingen, Nierstein and Wonnegau."
+    explanation: "Rheinhessen has three districts, commonly named Bingen, Nierstein and Wonnegau."
   },
   {
     id: "es-128",
