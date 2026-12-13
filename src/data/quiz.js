@@ -6348,7 +6348,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "lisboa",
-    explanation: "The best old-vine wines age well, though it rarely loses a rustic edge."
+    explanation: "Castelão likes hot climates and dry, sandy soils. The best old-vine wines age well, though it rarely loses a rustic edge."
   },
   {
     id: "pt-35",
