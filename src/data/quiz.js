@@ -6363,7 +6363,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "lisboa",
-    explanation: "The vines must be low-trained, as bush vines or on low cordons."
+    explanation: "New Bucelas plantings need at least 3,300 vines per hectare, low-trained as bush vines or on low cordons."
   },
   {
     id: "pt-36",
