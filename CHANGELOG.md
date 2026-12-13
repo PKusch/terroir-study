@@ -6,6 +6,10 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 13 December
+- **Corrections to this week's rewrites:** four explanations had gained wording the sources do not support, and now keep to them: why trellising spread in La Mancha, why Anadia has its nickname, how Petit Valencia's fermentation ends, and why Abruzzo's altitude limit matters. Alsace's 306 g/L for Sélection de Grains Nobles now says which grapes it is for.
+- **Eight more explanations name their own answer:** Cannellino, Vernatsch, Refosco, Castelão, Bucelas' vine density and ageing, Franken's white share and Rheinhessen's districts.
+
 ### 12 December
 - **Thirteen more explanations name their own answer:** the Bocksbeutel rules; Valencia's sub-zones and Petit Valencia; Jumilla's rain and Monastrell; La Mancha Gran Reserva ageing; DO Catalunya; Montefalco Sagrantino; Orvieto's and Frascati's grapes; Trento DOC; the Santa Cruz Mountains boundary; and Chile's Camanchaca fog.
 - **Thirteen more explanations name their own answer:** the Dão's granite, mountains and Encruzado; Bairrada's Baga, its best soil and Anadia; Abruzzo's pergola; Alto Adige's altitudes; Oregon's Jory and Laurelwood soils; the Columbia Valley's rainfall and Missoula floods; and Bobal.
