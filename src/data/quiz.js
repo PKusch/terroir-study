@@ -7240,7 +7240,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "alsace",
-    explanation: "For Vendange Tardive, Gewurztraminer and Pinot Gris need 270 g/L, more than the 244 g/L for Riesling and Muscat. Sélection de Grains Nobles needs 306 g/L."
+    explanation: "For Vendange Tardive, Gewurztraminer and Pinot Gris need 270 g/L, more than the 244 g/L for Riesling and Muscat. For Sélection de Grains Nobles, the same two grapes need 306 g/L."
   },
   {
     id: "fr-92",
