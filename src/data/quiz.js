@@ -4535,7 +4535,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "laMancha",
-    explanation: "Bush vines in La Mancha may crop up to 10,000 kg/ha, and trellised vines up to 13,000 kg/ha, one reason trellising has spread across the plateau."
+    explanation: "Bush vines in La Mancha may crop up to 10,000 kg/ha, and trellised vines up to 13,000 kg/ha."
   },
   {
     id: "es-105",
