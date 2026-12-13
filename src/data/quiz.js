@@ -6055,7 +6055,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "lisboa",
-    explanation: "Rabo-de-Ovelha and Esgana-Cão can make up to 25% together."
+    explanation: "Bucelas DOC must be white, with at least 75% Arinto. Rabo-de-Ovelha and Esgana-Cão can make up to 25% together."
   },
   {
     id: "pt-29",
