@@ -4754,7 +4754,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "catalunya",
-    explanation: "19 are white and 19 or 20 are black."
+    explanation: "DO Catalunya authorises about 38 grapes, 19 white and 19 or 20 black, with no minimum share."
   },
   {
     id: "es-121",
