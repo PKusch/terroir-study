@@ -4716,7 +4716,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "montsant",
-    explanation: "White grapes may reach 12,000 kg/ha."
+    explanation: "Black grapes in Montsant may crop up to 10,000 kg/ha, and white grapes up to 12,000 kg/ha."
   },
   {
     id: "es-118",
