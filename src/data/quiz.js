@@ -6303,7 +6303,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "trentinoAltoAdige",
-    explanation: "In Württemberg the same grape is called Trollinger."
+    explanation: "Schiava is called Vernatsch in Alto Adige; in Württemberg the same grape is called Trollinger."
   },
   {
     id: "it-65",
