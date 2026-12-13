@@ -6002,7 +6002,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "britishColumbia",
-    explanation: "The tank average must be at least 35, with 100 g/L of sugar at bottling."
+    explanation: "Each pressing of BC Icewine must reach at least 32 degrees Brix. The tank average must be at least 35, with 100 g/L of sugar at bottling."
   },
   {
     id: "nw-81",
