@@ -6528,7 +6528,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "penedes",
-    explanation: "Xarel·lo, Macabeo and Parellada make up the core of DO Penedès, as they do in Cava. Chardonnay, Sauvignon Blanc and others are also authorised."
+    explanation: "Xarel·lo, Macabeo and Parellada are the core local white grapes of DO Penedès, as they are in Cava. Chardonnay, Sauvignon Blanc and others are also authorised."
   },
   {
     id: "es-132",
