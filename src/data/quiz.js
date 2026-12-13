@@ -5700,7 +5700,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "argentina",
-    explanation: "Cafayate in Salta stands at about 1,683 m."
+    explanation: "More than 70% of Argentina's vineyard area is in Mendoza province. Cafayate in Salta stands at about 1,683 m."
   },
   {
     id: "nw-59",
