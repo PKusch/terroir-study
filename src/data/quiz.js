@@ -6438,7 +6438,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "baden",
-    explanation: "Baden is the third-largest German region."
+    explanation: "Baden has nine districts. It is the third-largest German region."
   },
   {
     id: "de-45",
