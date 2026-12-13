@@ -6393,7 +6393,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "lisboa",
-    explanation: "The wine institute may raise it by up to a quarter in a given year."
+    explanation: "Vinho Regional Lisboa may crop up to 200 hl/ha. The wine institute may raise it by up to a quarter in a given year."
   },
   {
     id: "pt-38",
