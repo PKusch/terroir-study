@@ -6318,7 +6318,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "friuli",
-    explanation: "It is deep in colour, full-bodied and high in acidity."
+    explanation: "Refosco is a slow ripener that needs plenty of warmth and sun. It is deep in colour, full-bodied and high in acidity."
   },
   {
     id: "at-18",
