@@ -5027,7 +5027,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "marche",
-    explanation: "Other white grapes suitable for the Marche can make up the rest."
+    explanation: "The Verdicchio DOCs need at least 85% Verdicchio. Other white grapes suitable for the Marche can make up the rest."
   },
   {
     id: "it-38",
