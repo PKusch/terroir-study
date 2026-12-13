@@ -6258,7 +6258,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "lazio",
-    explanation: "It became a DOCG in 2011, along with Frascati Superiore."
+    explanation: "Cannellino di Frascati is a sweet wine. It became a DOCG in 2011, along with Frascati Superiore."
   },
   {
     id: "es-127",
