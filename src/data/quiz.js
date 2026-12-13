@@ -6453,7 +6453,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "franken",
-    explanation: "Silvaner covered 1,536 ha in 2025."
+    explanation: "About 83% of Franken's vineyard is white. Silvaner covered 1,536 ha in 2025."
   },
   {
     id: "de-46",
