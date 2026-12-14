@@ -6940,7 +6940,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "rhoneSouth",
-    explanation: "Syrah and Mourvèdre together must reach at least 20%."
+    explanation: "Côtes du Rhône reds and rosés need at least 30% Grenache, except north of Montélimar. Syrah and Mourvèdre together must reach at least 20%."
   },
   {
     id: "fr-72",
