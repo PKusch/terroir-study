@@ -7438,7 +7438,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "languedocRoussillon",
-    explanation: "It is added during fermentation, which stops it and keeps the grape sugar."
+    explanation: "The spirit added to Banyuls and Rivesaltes is 5 to 10% of the must's volume, counted as pure alcohol. It is added during fermentation, which stops it and keeps the grape sugar."
   },
   {
     id: "fr-105",
