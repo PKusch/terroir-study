@@ -6970,7 +6970,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "rhoneSouth",
-    explanation: "Côtes du Rhône-Villages is held lower, at 44 hl/ha."
+    explanation: "Basic Côtes du Rhône may crop up to 51 hl/ha; Côtes du Rhône-Villages is held lower, at 44 hl/ha."
   },
   {
     id: "fr-74",
