@@ -8156,7 +8156,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "southWest",
-    explanation: "The base yield is 50 hl/ha. Destemming is compulsory."
+    explanation: "Cahors has a hard yield ceiling of 60 hl/ha. The base yield is 50 hl/ha. Destemming is compulsory."
   },
   {
     id: "fr-120",
