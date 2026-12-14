@@ -7391,7 +7391,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rhoneNorth",
-    explanation: "Côte-Rôtie is hand-picked from terraces, at least 6,000 vines per hectare."
+    explanation: "Côte-Rôtie may crop up to 40 hl/ha. It is hand-picked from terraces, with at least 6,000 vines per hectare."
   },
   {
     id: "fr-102",
