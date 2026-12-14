@@ -7286,7 +7286,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "beaujolais",
-    explanation: "Plain Beaujolais red may go to 60 hl/ha."
+    explanation: "Each of the ten Beaujolais crus may crop up to 56 hl/ha. Plain Beaujolais red may go to 60 hl/ha."
   },
   {
     id: "fr-95",
