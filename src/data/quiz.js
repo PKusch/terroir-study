@@ -7135,7 +7135,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rhoneSouth",
-    explanation: "Syrah and Mourvèdre together must reach at least 20%."
+    explanation: "A red Vacqueyras needs at least 50% Grenache. Syrah and Mourvèdre together must reach at least 20%."
   },
   {
     id: "fr-85",
