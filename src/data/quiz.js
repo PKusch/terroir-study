@@ -7301,7 +7301,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "beaujolais",
-    explanation: "Plain Beaujolais needs at least 5,000."
+    explanation: "The Beaujolais crus need at least 6,000 vines per hectare. Plain Beaujolais needs at least 5,000."
   },
   {
     id: "fr-96",
