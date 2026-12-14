@@ -8202,7 +8202,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "southWest",
-    explanation: "The hard ceiling is 30 hl/ha."
+    explanation: "Saussignac may crop up to 25 hl/ha. The hard ceiling is 30 hl/ha."
   },
   {
     id: "fr-123",
