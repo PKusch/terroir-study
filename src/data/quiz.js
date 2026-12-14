@@ -7225,7 +7225,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "alsace",
-    explanation: "Every other Grand Cru is white."
+    explanation: "Pinot Noir is the red grape allowed in a few Alsace Grand Cru sites such as Hengst, Vorbourg and Kirchberg de Barr. Every other Grand Cru is white."
   },
   {
     id: "fr-91",
