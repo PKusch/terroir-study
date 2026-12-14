@@ -7484,7 +7484,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "languedocRoussillon",
-    explanation: "Fitou is red only, and the main grapes together must reach 60%."
+    explanation: "Fitou needs at least 20% each of Carignan and Grenache. It is red only, and the main grapes together must reach 60%."
   },
   {
     id: "fr-108",
