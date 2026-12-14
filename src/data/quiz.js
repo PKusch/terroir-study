@@ -8140,7 +8140,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "southWest",
-    explanation: "The rest can only be Merlot and Tannat.",
+    explanation: "A Cahors wine needs at least 70% Cot (Malbec). The rest can only be Merlot and Tannat.",
     sourceNote: "The cahier read is the 2011 version; later amendments are unchecked."
   },
   {
