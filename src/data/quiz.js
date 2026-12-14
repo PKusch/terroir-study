@@ -7544,7 +7544,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "bordeaux",
-    explanation: "The classification covers Grand Cru Classé and Premier Grand Cru Classé."
+    explanation: "A Saint-Émilion Grand Cru Classé classification is valid for ten years. It covers Grand Cru Classé and Premier Grand Cru Classé."
   },
   {
     id: "fr-112",
