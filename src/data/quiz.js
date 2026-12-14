@@ -7195,7 +7195,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "alsace",
-    explanation: "The Grand Cru rules name each site as its own appellation."
+    explanation: "The Alsace Grand Cru rule book lists 51 sites, and names each one as its own appellation."
   },
   {
     id: "fr-89",
