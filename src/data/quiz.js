@@ -7090,7 +7090,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "provence",
-    explanation: "Côtes de Provence is lower, at 55 hl/ha for the plain appellation."
+    explanation: "Coteaux d'Aix-en-Provence may crop up to 60 hl/ha. Côtes de Provence is lower, at 55 hl/ha for the plain appellation."
   },
   {
     id: "fr-82",
