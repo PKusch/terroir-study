@@ -7619,7 +7619,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "veneto",
-    explanation: "The fresh grapes must have at least 11% natural alcohol before drying."
+    explanation: "Amarone della Valpolicella may crop up to 12 tonnes per hectare. The fresh grapes must have at least 11% natural alcohol before drying."
   },
   {
     id: "it-70",
