@@ -6985,7 +6985,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "provence",
-    explanation: "The maximum is 95%. A Bandol rosé needs only 20%."
+    explanation: "A red Bandol needs at least 50% Mourvèdre, and the maximum is 95%. A Bandol rosé needs only 20%."
   },
   {
     id: "fr-75",
