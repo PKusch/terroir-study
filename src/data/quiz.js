@@ -7665,7 +7665,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "southWest",
-    explanation: "The hard ceiling is 60 hl/ha."
+    explanation: "Madiran may crop up to 55 hl/ha. The hard ceiling is 60 hl/ha."
   },
   {
     id: "fr-115",
