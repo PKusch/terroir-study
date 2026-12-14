@@ -6880,7 +6880,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rhoneSouth",
-    explanation: "Sorting the grapes is also compulsory, in the vineyard or the cellar."
+    explanation: "Châteauneuf-du-Pape grapes must be harvested by hand; machines are banned. Sorting the grapes is also compulsory, in the vineyard or the cellar."
   },
   {
     id: "fr-68",
