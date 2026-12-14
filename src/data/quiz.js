@@ -7105,7 +7105,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "provence",
-    explanation: "The named zones such as Sainte-Victoire and Fréjus are held to 50 hl/ha."
+    explanation: "Plain Côtes de Provence may crop up to 55 hl/ha. The named zones such as Sainte-Victoire and Fréjus are held to 50 hl/ha."
   },
   {
     id: "fr-83",
