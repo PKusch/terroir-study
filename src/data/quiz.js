@@ -7695,7 +7695,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "southWest",
-    explanation: "The grapes are picked over-ripe, with or without noble rot."
+    explanation: "Monbazillac may crop up to 40 hl/ha. The grapes are picked over-ripe, with or without noble rot."
   },
   {
     id: "fr-117",
