@@ -7000,7 +7000,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "provence",
-    explanation: "Bandol grapes must also be picked by hand."
+    explanation: "Bandol may crop up to 40 hl/ha. Its grapes must also be picked by hand."
   },
   {
     id: "fr-76",
