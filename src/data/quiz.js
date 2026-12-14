@@ -8233,7 +8233,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "southWest",
-    explanation: "No single grape may be more than 65% of the blend.",
+    explanation: "Pécharmant is made only as a still red. No single grape may be more than 65% of the blend.",
     sourceNote: "The cahier read is the 2018 version."
   },
   {
