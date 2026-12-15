@@ -8479,7 +8479,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "priorat",
-    explanation: "The same minimum applies to Vi de Paratge."
+    explanation: "A Priorat Vi de Vila needs at least 60% Cariñena and/or Garnacha. The same minimum applies to Vi de Paratge."
   },
   {
     id: "es-169",
