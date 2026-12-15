@@ -8328,7 +8328,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "veneto",
-    explanation: "Rive are sparkling wines labelled with the village name and the vintage year."
+    explanation: "Grapes for a Conegliano Valdobbiadene Rive must be picked by hand. Rive are sparkling wines labelled with the village name and the vintage year."
   },
   {
     id: "de-50",
