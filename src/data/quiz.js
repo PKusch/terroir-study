@@ -7499,7 +7499,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "bordeaux",
-    explanation: "The grapes are picked by hand in several passes, from vines with noble rot."
+    explanation: "Sauternes may crop up to 25 hl/ha. The grapes are picked by hand in several passes, from vines with noble rot."
   },
   {
     id: "fr-109",
