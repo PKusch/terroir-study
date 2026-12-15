@@ -8418,7 +8418,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "riasBaixas",
-    explanation: "They are Val do Salnés, Condado do Tea, O Rosal, Ribeira do Ulla and Soutomaior."
+    explanation: "Rías Baixas has five subzones: Val do Salnés, Condado do Tea, O Rosal, Ribeira do Ulla and Soutomaior."
   },
   {
     id: "es-165",
