@@ -7983,7 +7983,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "valdepenas",
-    explanation: "Its total ageing is 60 months, the rest in bottle."
+    explanation: "A Valdepeñas Gran Reserva needs at least 18 months in oak. Its total ageing is 60 months, the rest in bottle."
   },
   {
     id: "es-158",
