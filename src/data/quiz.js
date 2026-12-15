@@ -8448,7 +8448,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "priorat",
-    explanation: "Whites may crop 8,000 kg/ha.",
+    explanation: "Red grapes in Priorat have a base yield cap of 6,000 kg/ha; whites may crop 8,000 kg/ha.",
     sourceNote: "The pliego read is the November 2021 version."
   },
   {
