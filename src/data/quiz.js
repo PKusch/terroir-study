@@ -6788,7 +6788,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "penedes",
-    explanation: "Clàssic Penedès asks for more time, and also bans non-vintage wines."
+    explanation: "Cava de Guarda needs at least 9 months of ageing. Clàssic Penedès asks for more, at least 15, and also bans non-vintage wines."
   },
   {
     id: "es-149",
