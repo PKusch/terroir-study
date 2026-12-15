@@ -6850,7 +6850,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "rhoneSouth",
-    explanation: "The appellation is lost above 36 hl/ha, or above 42 hl/ha when the extra is sorted out."
+    explanation: "Châteauneuf-du-Pape may crop up to 35 hl/ha. The appellation is lost above 36 hl/ha, or above 42 hl/ha when the extra is sorted out."
   },
   {
     id: "fr-66",
