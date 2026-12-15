@@ -7998,7 +7998,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "carinena",
-    explanation: "Whites may crop 9,000 kg/ha.",
+    explanation: "Red grapes in Cariñena may crop up to 8,500 kg/ha; whites may crop 9,000 kg/ha.",
     sourceNote: "The rule book read is the 2025 order."
   },
   {
