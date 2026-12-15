@@ -8510,7 +8510,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rueda",
-    explanation: "It is a dry fortified wine of at least 15%.",
+    explanation: "A Rueda Dorado must age for four years, two of them in oak. It is a dry fortified wine of at least 15%.",
     sourceNote: "The text read is revision 4 of July 2024."
   },
   {
