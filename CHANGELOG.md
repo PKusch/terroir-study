@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 15 December
+- **Seventeen Spanish explanations name their own answer:** Penedès' 'No degollado', Ull de Llebre, Crianza ageing, Garraf sub-zones and Vilafranca; Cava de Guarda's minimum; yield limits in Bierzo, Cariñena, Catalunya, Rías Baixas, Priorat and Rueda; Priorat's Vi de Vila and Vi de Paratge rules; Valdepeñas Gran Reserva's oak; and Gran Vino de Rueda's old vines.
+
 ### 14 December
 - **Twelve French explanations name their own answer:** Châteauneuf-du-Pape's hand harvest; the Grenache shares for Gigondas, Côtes du Rhône and Vacqueyras; Bandol's Mourvèdre and yield; the yields of Côtes du Rhône, Coteaux d'Aix-en-Provence, Côtes de Provence and the Beaujolais crus; and Alsace's 51 Grand Cru sites and their Pinot Noir.
 - **Twelve more do too, half of them from the South West:** Madiran, Monbazillac, Cahors, Saussignac and Pécharmant; the Beaujolais crus' vine density; Côte-Rôtie's yield; the spirit in Banyuls and Rivesaltes; Fitou's grapes; how long a Saint-Émilion classification lasts; and Amarone's yield.
