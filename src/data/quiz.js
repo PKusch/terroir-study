@@ -8061,7 +8061,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "catalunya",
-    explanation: "Reds are capped at 10,000 kg/ha."
+    explanation: "White grapes in DO Catalunya may crop up to 12,000 kg/ha; reds are capped at 10,000 kg/ha."
   },
   {
     id: "it-73",
