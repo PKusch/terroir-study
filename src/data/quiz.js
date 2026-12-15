@@ -8526,7 +8526,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "rueda",
-    explanation: "Yields are held to 6,500 kg/ha, with extraction of no more than 65%."
+    explanation: "A 'Gran Vino de Rueda' needs vines over 30 years old. Yields are held to 6,500 kg/ha, with extraction of no more than 65%."
   },
   {
     id: "es-172",
