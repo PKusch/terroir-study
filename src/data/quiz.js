@@ -8433,7 +8433,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "riasBaixas",
-    explanation: "Caíño tinto is held to 10,000 kg/ha."
+    explanation: "Albariño in Rías Baixas may crop up to 12,000 kg/ha; Caíño tinto is held to 10,000 kg/ha."
   },
   {
     id: "es-166",
