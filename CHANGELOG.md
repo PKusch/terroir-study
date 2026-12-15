@@ -8,6 +8,7 @@ is summed up in the README's roadmap.
 
 ### 15 December
 - **Seventeen Spanish explanations name their own answer:** Penedès' 'No degollado', Ull de Llebre, Crianza ageing, Garraf sub-zones and Vilafranca; Cava de Guarda's minimum; yield limits in Bierzo, Cariñena, Catalunya, Rías Baixas, Priorat and Rueda; Priorat's Vi de Vila and Vi de Paratge rules; Valdepeñas Gran Reserva's oak; and Gran Vino de Rueda's old vines.
+- **Eighteen more do too:** yield limits for Châteauneuf-du-Pape, white Alsace Grand Cru, Sauternes, the Médoc and Naoussa; minimum shares for Madiran's Tannat, Verdicchio, Soave's Garganega and Frascati's Malvasia; Recioto di Soave's sugar; Conegliano Valdobbiadene's 15 municipalities and hand-picked Rive; the Ruwer; Mosel Riesling Spätlese; Rías Baixas' five subzones; Rueda Dorado's ageing; Finger Lakes Riesling; and McLaren Vale Shiraz.
 
 ### 14 December
 - **Twelve French explanations name their own answer:** Châteauneuf-du-Pape's hand harvest; the Grenache shares for Gigondas, Côtes du Rhône and Vacqueyras; Bandol's Mourvèdre and yield; the yields of Côtes du Rhône, Coteaux d'Aix-en-Provence, Côtes de Provence and the Beaujolais crus; and Alsace's 51 Grand Cru sites and their Pinot Noir.
