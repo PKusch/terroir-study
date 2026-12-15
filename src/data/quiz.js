@@ -8076,7 +8076,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "veneto",
-    explanation: "Trebbiano di Soave and Chardonnay make up most of the rest.",
+    explanation: "Soave DOC needs at least 70% Garganega. Trebbiano di Soave and Chardonnay make up most of the rest.",
     sourceNote: "The text read is the 2009 version."
   },
   {
