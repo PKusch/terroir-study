@@ -8464,7 +8464,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "priorat",
-    explanation: "They include Gratallops, Porrera, Poboleda and Torroja."
+    explanation: "Twelve vilas can name a Priorat 'Vi de Vila', among them Gratallops, Porrera, Poboleda and Torroja."
   },
   {
     id: "es-168",
