@@ -5384,7 +5384,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "australia",
-    explanation: "Grenache, from vines planted in the late 1800s and early 1900s, is the base of its GSM blends."
+    explanation: "Shiraz is almost half of McLaren Vale's crush each year. Grenache, from vines planted in the late 1800s and early 1900s, is the base of its GSM blends."
   },
   {
     id: "nw-38",
