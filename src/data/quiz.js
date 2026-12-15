@@ -8541,7 +8541,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rueda",
-    explanation: "Bush-trained Verdejo is held to 8,000 kg/ha."
+    explanation: "Trellised Verdejo in Rueda may crop up to 10,000 kg/ha; bush-trained Verdejo is held to 8,000 kg/ha."
   },
   {
     id: "gr-18",
