@@ -8494,7 +8494,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "priorat",
-    explanation: "A Vi de Vila red is held to 5,000 kg/ha."
+    explanation: "Red grapes for a Priorat Vi de Paratge are held to 4,000 kg/ha; a Vi de Vila red is held to 5,000 kg/ha."
   },
   {
     id: "es-170",
