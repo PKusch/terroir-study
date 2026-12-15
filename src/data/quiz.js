@@ -7210,7 +7210,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "alsace",
-    explanation: "Red Grand Cru is held lower, at 40 hl/ha, and plain AOC Alsace white is allowed 80 hl/ha."
+    explanation: "White Alsace Grand Cru may crop up to 50 hl/ha. Red Grand Cru is held lower, at 40 hl/ha, and plain AOC Alsace white is allowed 80 hl/ha."
   },
   {
     id: "fr-90",
