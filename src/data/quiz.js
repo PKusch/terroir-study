@@ -6622,7 +6622,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "penedes",
-    explanation: "The name means hare's eye in Catalan."
+    explanation: "Ull de Llebre is the Penedès name for Tempranillo; it means hare's eye in Catalan."
   },
   {
     id: "es-138",
