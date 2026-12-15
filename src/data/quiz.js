@@ -6637,7 +6637,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "penedes",
-    explanation: "The oak vessels may hold up to 330 litres."
+    explanation: "A Penedès red Crianza needs 24 months in all, 6 of them in oak vessels of up to 330 litres."
   },
   {
     id: "es-139",
