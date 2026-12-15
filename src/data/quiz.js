@@ -8249,7 +8249,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "lazio",
-    explanation: "Bellone, Bombino, Greco and Trebbiano can make up the rest.",
+    explanation: "Frascati DOC needs at least 70% Malvasia. Bellone, Bombino, Greco and Trebbiano can make up the rest.",
     sourceNote: "The text read is an AIS copy; later amendments are unchecked."
   },
   {
