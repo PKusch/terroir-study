@@ -7907,7 +7907,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "bierzo",
-    explanation: "The rule book gives the same figure for Godello. It is about 81 hl/ha."
+    explanation: "Mencía in Bierzo may crop up to 11,000 kg/ha, about 81 hl/ha. The rule book gives the same figure for Godello."
   },
   {
     id: "es-153",
