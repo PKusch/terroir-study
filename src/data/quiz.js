@@ -7725,7 +7725,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "mosel",
-    explanation: "The Saar runs from Serrig to Konz."
+    explanation: "The Ruwer runs from Riveris to Ruwer near Trier and is the smallest part of the Mosel. The Saar runs from Serrig to Konz."
   },
   {
     id: "de-48",
