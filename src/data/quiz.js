@@ -7559,7 +7559,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "bordeaux",
-    explanation: "The ceiling is 65 hl/ha, and Saint-Émilion Grand Cru is held lower, at 46 hl/ha."
+    explanation: "Haut-Médoc and Médoc may crop up to 55 hl/ha, with a ceiling of 65 hl/ha. Saint-Émilion Grand Cru is held lower, at 46 hl/ha."
   },
   {
     id: "it-66",
