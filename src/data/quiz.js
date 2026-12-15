@@ -8556,7 +8556,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "naoussa",
-    explanation: "It is 100% Xinomavro.",
+    explanation: "PDO Naoussa may crop up to 10,000 kg/ha. It is 100% Xinomavro.",
     sourceNote: "The specification read is the 2011 text, and no later amendment was found."
   },
   {
