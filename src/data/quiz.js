@@ -6772,7 +6772,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "penedes",
-    explanation: "Sant Sadurní d'Anoia, to the north, is the centre of Cava."
+    explanation: "Vilafranca del Penedès is the centre of the Penedès DO; Sant Sadurní d'Anoia, to the north, is the centre of Cava."
   },
   {
     id: "es-148",
