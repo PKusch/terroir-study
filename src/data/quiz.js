@@ -8373,7 +8373,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "mosel",
-    explanation: "Other white grapes need 85. Riesling Auslese needs 88."
+    explanation: "A Mosel Riesling Spätlese needs at least 80 °Oechsle; other white grapes need 85. Riesling Auslese needs 88."
   },
   {
     id: "de-53",
