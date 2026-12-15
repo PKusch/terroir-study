@@ -8108,7 +8108,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "veneto",
-    explanation: "The grapes are dried and must reach 14% natural alcohol.",
+    explanation: "Recioto di Soave needs at least 70 g/L of residual sugar. The grapes are dried and must reach 14% natural alcohol.",
     sourceNote: "The text read is the 2019 version."
   },
   {
