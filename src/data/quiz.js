@@ -8311,7 +8311,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "veneto",
-    explanation: "Cartizze is a small sub-zone in Valdobbiadene.",
+    explanation: "The Conegliano Valdobbiadene zone is made up of 15 municipalities. Cartizze is a small sub-zone in Valdobbiadene.",
     sourceNote: "The text read is a 2018 translation."
   },
   {
