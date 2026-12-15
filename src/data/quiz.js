@@ -7860,7 +7860,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "marche",
-    explanation: "Up to 15% of other white grapes is allowed.",
+    explanation: "Verdicchio dei Castelli di Jesi DOC needs at least 85% Verdicchio; up to 15% of other white grapes is allowed.",
     sourceNote: "The text read is an older copy, amended to 2011."
   },
   {
