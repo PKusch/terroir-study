@@ -7650,7 +7650,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "southWest",
-    explanation: "The accessory grapes are Cabernet Franc, Cabernet Sauvignon, Fer and Manseng Noir."
+    explanation: "Madiran needs at least 60% Tannat. The accessory grapes are Cabernet Franc, Cabernet Sauvignon, Fer and Manseng Noir."
   },
   {
     id: "fr-114",
