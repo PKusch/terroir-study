@@ -6727,7 +6727,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "penedes",
-    explanation: "One is the coastal part and the other the limestone massif behind it."
+    explanation: "Marina del Garraf and Massís del Garraf cover the Garraf area: one is the coastal part and the other the limestone massif behind it."
   },
   {
     id: "es-145",
