@@ -6591,7 +6591,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "penedes",
-    explanation: "It means the wine is sold with its lees still in the bottle."
+    explanation: "An undisgorged ancestral Penedès sparkling wine must say 'No degollado' on the label: it is sold with its lees still in the bottle."
   },
   {
     id: "es-136",
