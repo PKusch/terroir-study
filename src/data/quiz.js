@@ -6820,7 +6820,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "penedes",
-    explanation: "It is not a DO, and the Penedès DO's own sparkling rules are separate from it."
+    explanation: "Corpinnat is a private mark of growers who left Cava. It is not a DO, and the Penedès DO's own sparkling rules are separate from it."
   },
   {
     id: "fr-64",
