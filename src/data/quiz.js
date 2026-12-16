@@ -7815,7 +7815,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "britishColumbia",
-    explanation: "Chaptalisation is not allowed, and the grapes must be grown and pressed in the same geographical indication."
+    explanation: "BC Icewine needs at least 100 g/L of residual sugar. Chaptalisation is not allowed, and the grapes must be grown and pressed in the same geographical indication."
   },
   {
     id: "nw-91",
