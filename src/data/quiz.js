@@ -6895,7 +6895,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "rhoneSouth",
-    explanation: "It dates from 1937, and the appellation's rule book does not make it compulsory."
+    explanation: "No: the embossed bottle with the tiara and crossed keys is the growers' own trademark. It dates from 1937, and the appellation's rule book does not make it compulsory."
   },
   {
     id: "fr-69",
