@@ -5216,7 +5216,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "friuli",
-    explanation: "It was renamed after an EU ruling (2005) over the name Tokaji; the old name ended on EU labels in March 2007."
+    explanation: "Friulano used to be called Tocai Friulano. It was renamed after an EU ruling (2005) over the name Tokaji; the old name ended on EU labels in March 2007."
   },
   {
     id: "it-52",
