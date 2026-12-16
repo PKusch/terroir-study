@@ -7922,7 +7922,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "jumilla",
-    explanation: "The rule book calls the climate continental, with about 300 mm of rain and summer highs above 40°C."
+    explanation: "Jumilla's vineyards lie between 320 and 900 m. The rule book calls the climate continental, with about 300 mm of rain and summer highs above 40°C."
   },
   {
     id: "es-154",
