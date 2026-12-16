@@ -1,0 +1,61 @@
+import { Figure, ink } from "../Figure.jsx";
+import { HARD, SOFT, small } from "./foodLook.js";
+
+// Dish by dish: each card is a dish, the wine that suits it, why, and what to
+// avoid. Every pairing restates a rule on the Food cards or a Food question
+// (sv-28 to sv-40); none brings in a fact of its own.
+const WHITE = "#E9D27A";
+const RED = "#8E2C3A";
+
+export const PAIRS = [
+  { dish: "Oysters with lemon", icon: "🦪", wine: "A high-acid white", glass: WHITE,
+    why: "The lemon makes the wine seem less acidic, fuller and fruitier.", avoid: "A low-acid white: it tastes flat." },
+  { dish: "A salty, fatty steak", icon: "🥩", wine: "A tannic red", glass: RED,
+    why: "Salt and fat smooth the wine's tannin.", avoid: null },
+  { dish: "A fiery chilli curry", icon: "🌶️", wine: "An off-dry, fruity white, not too high in alcohol", glass: WHITE,
+    why: "Chilli makes tannin and alcohol taste harsher; fruit and a little sweetness calm it.", avoid: "A strong, tannic red: the alcohol burns and the tannin turns bitter." },
+  { dish: "Charred, bitter greens", icon: "🥬", wine: "A white or a low-tannin red", glass: WHITE,
+    why: "Bitterness in the food adds to the bitterness of tannin and oak.", avoid: "A tannic or oaky wine." },
+  { dish: "A sweet dessert", icon: "🍰", wine: "A wine at least as sweet as the dessert", glass: WHITE,
+    why: "Sugar in the food makes a wine seem less sweet and fruitier wines thinner.", avoid: "A dry wine: it tastes thin and sour." },
+  { dish: "A sharp vinaigrette salad", icon: "🥗", wine: "A wine at least as acidic as the dressing", glass: WHITE,
+    why: "Acid in the food softens an acidic wine.", avoid: "A low-acid white: it tastes flat." },
+  { dish: "Rich, oily food", icon: "🍤", wine: "A high-acid wine", glass: WHITE,
+    why: "Acidity cuts the oily, heavy feel and refreshes the palate.", avoid: null },
+  { dish: "A dish rich in umami", icon: "🍄", wine: "A fruity, low-tannin wine", glass: RED,
+    why: "Umami makes wine seem harder, like sweetness does; a little salt or acid in the dish helps.", avoid: "A tannic, oaky wine." },
+  { dish: "A dish you can't predict", icon: "🍽️", wine: "A simple, unoaked, off-dry wine", glass: WHITE,
+    why: "Low-risk wines are rarely bad, if less exciting.", avoid: null }
+];
+
+const Glass = ({ colour }) => (
+  <svg viewBox="0 0 20 28" width="16" height="22" aria-hidden="true" style={{ flex: "none" }}>
+    <path d="M3 2 H17 Q17 13 10 15 Q3 13 3 2 Z" fill={colour} stroke="#E8E4D9" strokeWidth="1" />
+    <path d="M10 15 V25 M5 26 H15" stroke="#E8E4D9" strokeWidth="1.4" strokeLinecap="round" />
+  </svg>
+);
+
+export const FoodPairs = () => (
+  <Figure
+    title="Dish by dish: which wine?"
+    idea="Each card is a dish, the wine that suits it, and why. The why is always one of the food rules below."
+    remember="Oysters with lemon: high-acid white. Salty, fatty steak: tannic red. Chilli: off-dry, fruity, low-alcohol white. Dessert: a wine at least as sweet. Unsure: simple, unoaked, off-dry.">
+    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: "10px" }}>
+      {PAIRS.map((p) => (
+        <div key={p.dish} style={{ background: "#1a1714", borderRadius: "8px", padding: "10px 12px", minWidth: 0 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+            <span aria-hidden="true" style={{ fontSize: "24px", lineHeight: 1 }}>{p.icon}</span>
+            <span style={{ fontSize: "13px", color: ink.head, fontWeight: 600 }}>{p.dish}</span>
+          </div>
+          <div aria-hidden="true" style={{ color: ink.label, fontSize: "14px", margin: "2px 0 2px 8px" }}>↓</div>
+          <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+            <Glass colour={p.glass} />
+            <span style={{ fontSize: "13px", color: SOFT }}><span className="visually-hidden">Pair with </span>{p.wine}</span>
+          </div>
+          <p style={small}>{p.why}</p>
+          {p.avoid && <p style={{ ...small, color: HARD }}>✗ Avoid {p.avoid.charAt(0).toLowerCase() + p.avoid.slice(1)}</p>}
+        </div>
+      ))}
+    </div>
+  </Figure>
+);

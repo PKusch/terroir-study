@@ -7604,7 +7604,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "veneto",
-    explanation: "The rules set no minimum number of drying days, only the alcohol the dried grapes must reach."
+    explanation: "An Amarone Riserva must age at least 4 years, counted from 1 November of the harvest. The rules set no minimum number of drying days, only the alcohol the dried grapes must reach."
   },
   {
     id: "it-69",
