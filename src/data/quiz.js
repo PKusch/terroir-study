@@ -7800,7 +7800,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "britishColumbia",
-    explanation: "The grapes must freeze naturally and be pressed frozen. Freezing them with refrigeration is not allowed."
+    explanation: "Grapes for BC Icewine must be frozen on the vine at -8°C or colder. They must freeze naturally and be pressed frozen; freezing them with refrigeration is not allowed."
   },
   {
     id: "nw-90",
