@@ -309,8 +309,20 @@ export const REMEMBER = [
   "part": "food",
   "lines": [
    [
+    "Harder or softer: two kinds of food",
+    "Harder: sweetness, umami, bitterness and chilli heat. Softer: salt and acidity. Fat softens tannin."
+   ],
+   [
     "What food does to wine",
     "High-risk foods (sweetness, umami, bitterness, chilli heat) make wine seem harder: more bitter, more acidic, more alcohol burn. Low-risk foods (salt, acidity) make it seem softer, fuller and fruitier."
+   ],
+   [
+    "Match the level: sweetness and acidity",
+    "Pick a wine at least as sweet as the food, and at least as acidic. A drier wine beside sugar tastes thin and sour; a low-acid wine beside a sharp dish tastes flat."
+   ],
+   [
+    "Risk runs both ways: foods and wines",
+    "A simple, unoaked wine with a little sugar is the safe choice. A wine high in tannin, oak, acidity or alcohol can clash, or be the most exciting match."
    ]
   ]
  }

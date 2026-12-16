@@ -38,7 +38,7 @@ export const QUESTION_DIAGRAMS = {
     R(29, 35, "What 14 units a week looks like"), R(36, 40, "Guidelines and harms at a glance")
   ]),
   // Service and food questions, picked by hand.
-  ...ids("sv", [R(1, 6, "Serving temperature"), R(7, 9, "Which glass?"), R(28, 32, "What food does to wine"), R(34, 40, "What food does to wine")]),
+  ...ids("sv", [R(1, 6, "Serving temperature"), R(7, 9, "Which glass?"), R(28, 31, "What food does to wine"), R(32, 33, "Match the level: sweetness and acidity"), R(34, 38, "What food does to wine"), R(39, 39, "Risk runs both ways: foods and wines"), R(40, 40, "Harder or softer: two kinds of food")]),
   // Sparkling and fortified questions sit in their regions; these are the
   // ones a Styles diagram answers better than the region does.
   "it-16": "Six ways to make bubbles", "es-134": "Six ways to make bubbles", "es-135": "Six ways to make bubbles",
