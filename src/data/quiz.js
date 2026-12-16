@@ -6288,7 +6288,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "pfalz",
-    explanation: "It is robust and frost-hardy, with lively acidity and a slight muscat note."
+    explanation: "Kerner is a cross of Trollinger and Riesling. It is robust and frost-hardy, with lively acidity and a slight muscat note."
   },
   {
     id: "it-64",
