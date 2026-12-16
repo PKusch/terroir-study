@@ -7406,7 +7406,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "rhoneNorth",
-    explanation: "Saint-Joseph asks for at least 90%, and the rest may be Marsanne or Roussanne."
+    explanation: "Hermitage and Crozes-Hermitage reds need at least 85% Syrah in the holding. Saint-Joseph asks for at least 90%, and the rest may be Marsanne or Roussanne."
   },
   {
     id: "fr-103",
