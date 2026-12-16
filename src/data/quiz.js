@@ -8280,7 +8280,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "lazio",
-    explanation: "The grapes are picked late and may be partly dried. Its ageing minimum could not be confirmed."
+    explanation: "Cannellino di Frascati needs at least 35 g/L of residual sugar. The grapes are picked late and may be partly dried. Its ageing minimum could not be confirmed."
   },
   {
     id: "it-80",
