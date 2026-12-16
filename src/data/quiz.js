@@ -5934,7 +5934,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "ontario",
-    explanation: "The juice must be at least 35 degrees Brix, and Vidal is the one hybrid exception."
+    explanation: "Ontario Icewine is picked below -8 °C. The juice must be at least 35 degrees Brix, and Vidal is the one hybrid exception."
   },
   {
     id: "nw-76",
