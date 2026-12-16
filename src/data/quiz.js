@@ -8712,7 +8712,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "ontario",
-    explanation: "It must come from the grapes' own sugar. Freeze concentration is not allowed."
+    explanation: "Ontario VQA Icewine needs at least 100 g/L of residual sugar. It must come from the grapes' own sugar. Freeze concentration is not allowed."
   },
   {
     id: "pt-42",
