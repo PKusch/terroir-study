@@ -6,6 +6,9 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 16 December
+- **Map drill: the lit-up region is easy to spot.** In *Name it* and *Recall*, a red ring circles the region and an arrow points at it, both gently pulsing (still for anyone who has asked their device for less motion). Small regions were easy to miss before.
+
 ### 15 December
 - **Seventeen Spanish explanations name their own answer:** Penedès' 'No degollado', Ull de Llebre, Crianza ageing, Garraf sub-zones and Vilafranca; Cava de Guarda's minimum; yield limits in Bierzo, Cariñena, Catalunya, Rías Baixas, Priorat and Rueda; Priorat's Vi de Vila and Vi de Paratge rules; Valdepeñas Gran Reserva's oak; and Gran Vino de Rueda's old vines.
 - **Eighteen more do too:** yield limits for Châteauneuf-du-Pape, white Alsace Grand Cru, Sauternes, the Médoc and Naoussa; minimum shares for Madiran's Tannat, Verdicchio, Soave's Garganega and Frascati's Malvasia; Recioto di Soave's sugar; Conegliano Valdobbiadene's 15 municipalities and hand-picked Rive; the Ruwer; Mosel Riesling Spätlese; Rías Baixas' five subzones; Rueda Dorado's ageing; Finger Lakes Riesling; and McLaren Vale Shiraz.

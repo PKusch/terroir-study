@@ -15,6 +15,7 @@ import {
   matchesRegion,
   placeView,
   targetPoint,
+  pointerFor,
   judgePlacement,
   summariseRound
 } from "./mapdrill.js";
@@ -44,6 +45,26 @@ const poolSize = (drill, country) => (drill === "place" ? placeTargets(country).
 const newRound = (drill, country) =>
   drill === "find" ? buildFindRound(country) : drill === "name" ? buildNameRound(country)
   : drill === "recall" ? buildRecallRound(country) : buildPlaceRound(country);
+
+// A dark ring with a light edge, and an arrow, around the region that is lit
+// up: it reads on the pale land and on the dark sea alike.
+const RegionPointer = ({ at }) => {
+  if (!at) return null;
+  const { cx, cy, r, tip, tail } = at;
+  const [tx, ty] = tip;
+  const ang = Math.atan2(ty - tail[1], tx - tail[0]);
+  const head = (s) => [tx - 14 * Math.cos(ang + s), ty - 14 * Math.sin(ang + s)];
+  const [h1, h2] = [head(0.5), head(-0.5)];
+  const arrow = `M${tail[0]},${tail[1]} L${tx},${ty} M${h1[0]},${h1[1]} L${tx},${ty} L${h2[0]},${h2[1]}`;
+  return (
+    <g className="drill-pointer" style={{ pointerEvents: "none" }} aria-hidden="true">
+      <circle cx={cx} cy={cy} r={r} fill="none" stroke="#fff" strokeWidth="9" opacity="0.9" />
+      <circle cx={cx} cy={cy} r={r} fill="none" stroke="#b3261e" strokeWidth="5" />
+      <path d={arrow} fill="none" stroke="#fff" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" opacity="0.9" />
+      <path d={arrow} fill="none" stroke="#b3261e" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+    </g>
+  );
+};
 
 export const MapDrill = ({ onStudyRegion }) => {
   const [phase, setPhase] = useState("setup"); // setup | running | done
@@ -271,10 +292,9 @@ export const MapDrill = ({ onStudyRegion }) => {
     if (answer && answer.clicked !== item && pathFor(answer.clicked)) {
       overlay = <path d={pathFor(answer.clicked).d} fill="none" stroke={red} strokeWidth="2.5" strokeLinejoin="round" style={{ pointerEvents: "none" }} />;
     }
-  } else if (drill === "name") {
-    activeRegion = item.key;
-  } else if (drill === "recall") {
-    activeRegion = item;
+  } else if (drill === "name" || drill === "recall") {
+    activeRegion = drill === "name" ? item.key : item;
+    overlay = <RegionPointer at={pointerFor(activeRegion)} />;
   } else {
     const { view } = placeView(item.region);
     viewBox = view.box;

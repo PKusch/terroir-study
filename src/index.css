@@ -169,6 +169,10 @@ g[role="button"]:focus-visible {
   outline-offset: 2px;
 }
 
+/* Map drill: the ring and arrow round the lit-up region pulse gently. */
+.drill-pointer { animation: drill-pulse 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes drill-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+
 /* ── Motion: for anyone who has asked their device for less of it ────────────── */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

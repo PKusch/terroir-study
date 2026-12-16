@@ -13,7 +13,7 @@
 import { REGIONS, COUNTRIES } from "./data/regions.js";
 import { PLACES } from "./data/places.js";
 import { countryOf, pathFor, projectionFor } from "./data/projections.js";
-import { zoomViewBox } from "./zoom.js";
+import { zoomViewBox, bboxOfPath, MAP_W, MAP_H } from "./zoom.js";
 import { shuffled } from "./random.js";
 
 export const ROUND_LENGTH = 10;
@@ -152,3 +152,25 @@ export function matchesRegion(typed, key) {
 }
 
 export const buildRecallRound = buildFindRound;
+
+// A ring around the lit-up region and an arrow pointing at it, so a small
+// region stands out on the "name it" and "recall" drills. The arrow comes in
+// from the side with more room, so it stays on the map.
+export function pointerFor(regionKey) {
+  const path = pathFor(regionKey);
+  if (!path) return null;
+  const b = bboxOfPath(path.d);
+  const cx = b.x + b.w / 2;
+  const cy = b.y + b.h / 2;
+  const r = Math.max(Math.max(b.w, b.h) / 2 + 12, 22);
+  const dx = cx < MAP_W / 2 ? 1 : -1;
+  const dy = cy < MAP_H / 2 ? 1 : -1;
+  const u = Math.SQRT1_2;
+  const tip = [cx + dx * u * (r + 4), cy + dy * u * (r + 4)];
+  const len = 70;
+  const tail = [
+    Math.min(MAP_W - 6, Math.max(6, tip[0] + dx * u * len)),
+    Math.min(MAP_H - 6, Math.max(6, tip[1] + dy * u * len)),
+  ];
+  return { cx, cy, r, tip, tail };
+}

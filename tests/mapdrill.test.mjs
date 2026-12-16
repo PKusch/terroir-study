@@ -138,3 +138,17 @@ test("recall: every region has at least one name to type, and none answers for a
     for (const other of keys) if (other !== k) assert.ok(!matchesRegion(names[0], other), `typing ${names[0]} also answers ${other}`);
   }
 });
+
+test("the pointer rings the lit-up region and its arrow stays on the map", async () => {
+  const { pointerFor, regionKeys } = await import("../src/mapdrill.js");
+  const { pathFor } = await import("../src/data/projections.js");
+  const { bboxOfPath, MAP_W, MAP_H } = await import("../src/zoom.js");
+  for (const key of regionKeys("All")) {
+    const p = pointerFor(key);
+    const b = bboxOfPath(pathFor(key).d);
+    assert.ok(p.r >= 22, `${key}: ring big enough to see`);
+    assert.ok(Math.abs(p.cx - (b.x + b.w / 2)) < 0.01 && Math.abs(p.cy - (b.y + b.h / 2)) < 0.01, `${key}: ring centred on the region`);
+    for (const [x, y] of [p.tip, p.tail]) assert.ok(x >= 0 && x <= MAP_W && y >= 0 && y <= MAP_H, `${key}: arrow on the map`);
+  }
+  assert.equal(pointerFor("not-a-region"), null);
+});
