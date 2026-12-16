@@ -5231,7 +5231,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "friuli",
-    explanation: "Friulano, Pinot Grigio, Ribolla Gialla and Pinot Bianco each follow this rule."
+    explanation: "A Collio single-grape wine needs at least 85% of the named grape. Friulano, Pinot Grigio, Ribolla Gialla and Pinot Bianco each follow this rule."
   },
   {
     id: "it-53",
