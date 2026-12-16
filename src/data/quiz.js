@@ -6697,7 +6697,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "penedes",
-    explanation: "Gran Vino de Mas also exists, and both have yields 15% below the general limit."
+    explanation: "Vino de Mas means wine from a named estate (masia). Gran Vino de Mas also exists, and both have yields 15% below the general limit."
   },
   {
     id: "es-143",
