@@ -6559,7 +6559,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "penedes",
-    explanation: "This is made by the traditional method, with the second fermentation in the bottle."
+    explanation: "Penedès quality sparkling wine must spend at least 15 months from bottling to disgorgement. It is made by the traditional method, with the second fermentation in the bottle."
   },
   {
     id: "es-134",
