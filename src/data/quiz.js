@@ -8171,7 +8171,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "southWest",
-    explanation: "Cot is the principal grape. 'Auxerrois' is a local name that does not appear in the cahier."
+    explanation: "Merlot and Tannat are the only accessory grapes allowed in Cahors. Cot is the principal grape. 'Auxerrois' is a local name that does not appear in the cahier."
   },
   {
     id: "fr-121",
