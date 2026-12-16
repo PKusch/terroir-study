@@ -7514,7 +7514,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "bordeaux",
-    explanation: "The finished wine must still reach at least 12% alcohol, with a minimum of 15% potential."
+    explanation: "Sauternes grapes must reach at least 221 g/L of sugar in the must. The finished wine must still reach at least 12% alcohol, with a minimum of 15% potential."
   },
   {
     id: "fr-110",
