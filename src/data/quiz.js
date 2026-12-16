@@ -8014,7 +8014,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "carinena",
-    explanation: "The rule book describes a semi-arid, tending-to-continental climate dried by the cierzo wind."
+    explanation: "Cariñena's vineyards sit at 400 to 800 m. The rule book describes a semi-arid, tending-to-continental climate dried by the cierzo wind."
   },
   {
     id: "es-160",
