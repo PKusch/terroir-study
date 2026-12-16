@@ -8186,7 +8186,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "southWest",
-    explanation: "Saussignac is sweet white only, hand-picked in several passes, with no chaptalisation.",
+    explanation: "Saussignac must reach at least 17% natural alcohol. It is sweet white only, hand-picked in several passes, with no chaptalisation.",
     sourceNote: "The cahier read is the 2017 version."
   },
   {
