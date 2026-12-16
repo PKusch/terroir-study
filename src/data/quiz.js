@@ -5399,7 +5399,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "australia",
-    explanation: "Many meso-climates exist, and Sauvignon Blanc, Chardonnay and Pinot Noir do well."
+    explanation: "Altitude keeps the Adelaide Hills cool for South Australia, with vineyards up to 714 m. Many meso-climates exist, and Sauvignon Blanc, Chardonnay and Pinot Noir do well."
   },
   {
     id: "nw-39",
