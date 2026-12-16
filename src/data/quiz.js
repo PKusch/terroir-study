@@ -5610,7 +5610,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "california",
-    explanation: "Winds from Monterey Bay blow down the Salinas Valley, and Chardonnay is the most planted grape."
+    explanation: "Monterey gets only about 10 to 16 inches of rain, so it needs irrigation. Winds from Monterey Bay blow down the Salinas Valley, and Chardonnay is the most planted grape."
   },
   {
     id: "nw-53",
