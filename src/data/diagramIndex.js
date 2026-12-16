@@ -11,7 +11,7 @@ export const DIAGRAM_INDEX = [
   { label: "Sparkling", tab: "styles", part: "sparkling", titles: ["Six ways to make bubbles", "The traditional method, step by step", "Sweetness on a sparkling label"] },
   { label: "Fortified", tab: "styles", part: "fortified", titles: ["When the spirit goes in", "Port's two families", "Sherry: the solera and its styles", "Heat and time: Madeira and Marsala"] },
   { label: "Service", tab: "styles", part: "service", titles: ["Serving temperature", "Which glass?"] },
-  { label: "Food", tab: "styles", part: "food", titles: ["Harder or softer: two kinds of food", "What food does to wine", "Match the level: sweetness and acidity", "Risk runs both ways: foods and wines"] }
+  { label: "Food", tab: "styles", part: "food", titles: ["Dish by dish: which wine?", "Harder or softer: two kinds of food", "What food does to wine", "Match the level: sweetness and acidity", "Risk runs both ways: foods and wines"] }
 ];
 
 // One diagram a day, the same for everyone on a given date, cycling through

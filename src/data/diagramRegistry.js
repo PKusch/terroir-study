@@ -7,6 +7,7 @@ export const DIAGRAMS = {
   "Canopy management": () => import("../viticulture/Canopy.jsx").then((m) => m.Canopy),
   "Carbonic maceration": () => import("../winemaking/Carbonic.jsx").then((m) => m.Carbonic),
   "Day and night: diurnal range": () => import("../climate/DayNight.jsx").then((m) => m.DayNight),
+  "Dish by dish: which wine?": () => import("../styles/FoodPairs.jsx").then((m) => m.FoodPairs),
   "Fermentation: sugar into alcohol": () => import("../winemaking/Fermentation.jsx").then((m) => m.Fermentation),
   "Grafting: the answer to phylloxera": () => import("../viticulture/Graft.jsx").then((m) => m.Graft),
   "Guidelines and harms at a glance": () => import("../topics/Guidelines.jsx").then((m) => m.Guidelines),

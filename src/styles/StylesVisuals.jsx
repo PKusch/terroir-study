@@ -9,6 +9,7 @@ import { ServeTemp } from "./ServeTemp.jsx";
 import { Glasses } from "./Glasses.jsx";
 import { FoodGrid } from "./FoodGrid.jsx";
 import { FoodTwoSides } from "./FoodSides.jsx";
+import { FoodPairs } from "./FoodPairs.jsx";
 import { FoodMatchLevel } from "./FoodMatch.jsx";
 import { FoodRiskScale } from "./FoodRisk.jsx";
 
@@ -18,7 +19,7 @@ const BY_FAMILY = {
   sparkling: [Methods, TraditionalSteps, Dosage],
   fortified: [SpiritTiming, PortTree, Solera, Ladders],
   service: [ServeTemp, Glasses],
-  food: [FoodTwoSides, FoodGrid, FoodMatchLevel, FoodRiskScale]
+  food: [FoodPairs, FoodTwoSides, FoodGrid, FoodMatchLevel, FoodRiskScale]
 };
 
 export const StylesVisuals = ({ family }) => {

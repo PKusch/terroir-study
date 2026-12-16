@@ -7,6 +7,7 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 16 December
+- **Food: dish by dish.** A new picture at the top of the Food section pairs nine dishes with a wine: oysters with lemon, steak, chilli curry, bitter greens, dessert, vinaigrette, oily food, umami and a dish you can't predict. Each card says why, and what to avoid. Every pairing restates a rule the Food cards already teach.
 - **Food and wine: three new diagrams.** *Harder or softer* sorts the parts of a dish into the two lists to learn; *Match the level* shows why the wine should be at least as sweet and as acidic as the food; *Risk runs both ways* lays out low- and high-risk foods and wines. All three use only what the Food cards already say, and the Food questions in Visual learning now point to them.
 - **Map drill: the lit-up region is easy to spot.** In *Name it* and *Recall*, a red ring circles the region and an arrow points at it, both gently pulsing (still for anyone who has asked their device for less motion). Small regions were easy to miss before.
 
