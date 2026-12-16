@@ -5625,7 +5625,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "chile",
-    explanation: "Limarí is semi-arid, with Camanchaca fog, and Chardonnay is its best-known grape."
+    explanation: "Calcareous soil is a feature of Limarí. It is semi-arid, with Camanchaca fog, and Chardonnay is its best-known grape."
   },
   {
     id: "nw-54",
