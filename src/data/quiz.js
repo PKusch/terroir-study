@@ -4822,7 +4822,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "abruzzo",
-    explanation: "It is darker and more intense than most rosés, with brief skin contact, and its own DOC since 2010."
+    explanation: "Cerasuolo means cherry-red: Cerasuolo d'Abruzzo is a rosato. It is darker and more intense than most rosés, with brief skin contact, and its own DOC since 2010."
   },
   {
     id: "it-33",
