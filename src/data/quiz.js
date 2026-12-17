@@ -8666,7 +8666,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "dao",
-    explanation: "Some schist outcrops occur. The Dão wine board says about 97% of the soils are granitic."
+    explanation: "Granite dominates the Dão's soils: the Dão wine board says about 97% are granitic. Some schist outcrops occur."
   },
   {
     id: "nw-93",
