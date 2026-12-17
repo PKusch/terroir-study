@@ -4346,7 +4346,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "valencia",
-    explanation: "Alcohol is added to the must, and it needs at least 15% acquired and 17.5% total alcohol."
+    explanation: "Moscatel de Valencia is a vino de licor of 100% Moscatel de Alejandría. Alcohol is added to the must, and it needs at least 15% acquired and 17.5% total alcohol."
   },
   {
     id: "es-91",
