@@ -3946,7 +3946,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "nahe",
-    explanation: "They rise to 500 to 800 m, and the region opens only east, towards Rheinhessen."
+    explanation: "The Soonwald, Hunsrück Hochwald and Nordpfälzer Bergland shelter the Nahe to the north, west and south. They rise to 500 to 800 m, and the region opens only east, towards Rheinhessen."
   },
   {
     id: "de-21",
