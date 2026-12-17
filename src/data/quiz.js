@@ -4278,7 +4278,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "bierzo",
-    explanation: "It is a basin ringed by mountains, with an average temperature of about 12.3 °C."
+    explanation: "Bierzo's rule book describes its climate as a transition between oceanic and continental. It is a basin ringed by mountains, with an average temperature of about 12.3 °C."
   },
   {
     id: "es-86",
