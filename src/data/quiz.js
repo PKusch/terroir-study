@@ -4097,7 +4097,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "baden",
-    explanation: "Zone B needs higher must weights, and the Kaiserstuhl is Germany's warmest area."
+    explanation: "Baden is the only German region in EU wine zone B. Zone B needs higher must weights, and the Kaiserstuhl is Germany's warmest area."
   },
   {
     id: "de-32",
