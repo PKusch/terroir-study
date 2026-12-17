@@ -8388,7 +8388,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "mosel",
-    explanation: "The Prädikat minimums are set in each region's own specification, not in one national table."
+    explanation: "The Mosel's maximum yield is 125 hl/ha. The Prädikat minimums are set in each region's own specification, not in one national table."
   },
   {
     id: "es-163",
