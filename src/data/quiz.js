@@ -6757,7 +6757,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "penedes",
-    explanation: "Cooler inland sites hold acidity, while the coastal plain is warm and dry."
+    explanation: "Penedès vines climb from the coast to 800 m: cooler inland sites hold acidity, while the coastal plain is warm and dry."
   },
   {
     id: "es-147",
