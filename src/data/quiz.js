@@ -6865,7 +6865,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rhoneSouth",
-    explanation: "The rule book sets this minimum for the wine. The grapes have their own sugar minimums, such as 216 g/L for Grenache."
+    explanation: "Châteauneuf-du-Pape needs at least 12.5% natural alcohol. The grapes have their own sugar minimums, such as 216 g/L for Grenache."
   },
   {
     id: "fr-67",
