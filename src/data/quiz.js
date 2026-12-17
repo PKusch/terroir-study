@@ -16710,6 +16710,151 @@ export const QUIZ_QUESTIONS = [
     explanation: "Salt and acidity make wine taste softer. Sweetness, umami, bitterness and chilli heat make it taste harder."
   },
   {
+    id: "sv-41",
+    type: "scenario",
+    topic: "service",
+    question: "Which wine is a classic match for oysters?",
+    options: [
+      "Barolo",
+      "Tawny Port",
+      "Muscadet",
+      "Amarone della Valpolicella"
+    ],
+    answer: 2,
+    explanation: "Muscadet and Chablis are classic oyster wines: dry, high-acid whites. The oysters' salt and a squeeze of lemon make a high-acid wine seem softer and fruitier.",
+    sourceNote: "Fiona Beckett, Matching Food & Wine, names Muscadet and Chablis for oysters."
+  },
+  {
+    id: "sv-42",
+    type: "scenario",
+    topic: "service",
+    question: "A guest orders a salty, fatty ribeye steak. Which wine is the classic match?",
+    options: [
+      "Muscadet",
+      "Cabernet Sauvignon",
+      "A sweet Moscato d'Asti",
+      "A light, off-dry Riesling"
+    ],
+    answer: 1,
+    explanation: "A tannic red such as Cabernet Sauvignon or Malbec suits steak: the salt and fat smooth the wine's tannin.",
+    sourceNote: "Decanter's steak advice names Cabernet Sauvignon and Malbec."
+  },
+  {
+    id: "sv-43",
+    type: "scenario",
+    topic: "service",
+    question: "Which wine is a safe choice for a hot chilli curry?",
+    options: [
+      "A young, very tannic Barolo",
+      "A high-alcohol, heavily oaked red",
+      "A bone-dry, heavily oaked white",
+      "An off-dry Riesling"
+    ],
+    answer: 3,
+    explanation: "Chilli makes tannin and alcohol taste harsher. Fruit, some sweetness and moderate alcohol are safer, which is why off-dry Riesling and Gewürztraminer are often named for spicy food.",
+    sourceNote: "Decanter's guide to wine for spicy food names off-dry Riesling and Gewürztraminer."
+  },
+  {
+    id: "sv-44",
+    type: "scenario",
+    topic: "service",
+    question: "Crème brûlée is on the table. Which wine suits it?",
+    options: [
+      "Sauternes",
+      "A Brut Champagne",
+      "Muscadet",
+      "Chianti Classico"
+    ],
+    answer: 0,
+    explanation: "The wine should be at least as sweet as the dessert, and Sauternes is a classic match. A dry wine would taste thin and sour beside it.",
+    sourceNote: "Falstaff's dessert pairing guide gives Sauternes with crème brûlée."
+  },
+  {
+    id: "sv-45",
+    type: "scenario",
+    topic: "service",
+    question: "Why does Chianti Classico suit a tomato pasta sauce?",
+    options: [
+      "Sugar in the tomatoes softens the wine's tannin",
+      "Its sweetness balances the sharpness of the tomatoes",
+      "Its high acidity stands up to the acid in the sauce",
+      "Its oak flavours hide the acidity of the dish"
+    ],
+    answer: 2,
+    explanation: "Acid in the food makes a wine seem less acidic. A red at least as acidic as the tomato sauce stays fresh; a low-acid red would taste flat.",
+    sourceNote: "Halliday Wine Companion gives Chianti Classico with tomato sauce as an acid-with-acid match."
+  },
+  {
+    id: "sv-46",
+    type: "scenario",
+    topic: "service",
+    question: "A dry Muscadet is served with a sweet apple tart. What will the guest notice?",
+    options: [
+      "The wine seems sweeter and fruitier",
+      "The wine tastes thin and sour",
+      "The tart makes the wine seem fuller in body",
+      "Nothing: the two do not affect each other"
+    ],
+    answer: 1,
+    explanation: "Sweet food makes a wine seem less sweet and fruity, and more acidic. The wine should be at least as sweet as the food."
+  },
+  {
+    id: "sv-47",
+    type: "scenario",
+    topic: "service",
+    question: "A guest wants a red with charred, bitter radicchio. Which is safer?",
+    options: [
+      "A young, very tannic Cabernet Sauvignon",
+      "A heavily oaked, full-bodied red",
+      "A tannic red with high alcohol",
+      "A light, low-tannin red"
+    ],
+    answer: 3,
+    explanation: "Bitterness in the food adds to the bitterness of tannin and oak, so a light, low-tannin red is the safer choice."
+  },
+  {
+    id: "sv-48",
+    type: "scenario",
+    topic: "service",
+    question: "Which of these pairings goes against WSET's guidance on chilli heat?",
+    options: [
+      "A tannic, high-alcohol red with a fiery curry",
+      "An off-dry Riesling with a spicy noodle dish",
+      "A fruity, off-dry white with chilli prawns",
+      "A low-alcohol, fruity white with a spicy salad"
+    ],
+    answer: 0,
+    explanation: "Chilli makes alcohol burn more and tannin taste more bitter, so a tannic, high-alcohol red is the risky choice."
+  },
+  {
+    id: "sv-49",
+    type: "scenario",
+    topic: "service",
+    question: "Fried calamari is rich and oily. What kind of wine cuts through it?",
+    options: [
+      "A low-acid, full-bodied white",
+      "A sweet, low-acid fortified wine",
+      "A high-acid wine",
+      "A soft red with very low acidity"
+    ],
+    answer: 2,
+    explanation: "Acidity cuts the oily, heavy feel of rich food and refreshes the palate."
+  },
+  {
+    id: "sv-50",
+    type: "scenario",
+    topic: "service",
+    question: "A Cabernet Sauvignon tastes harsh and burning with a steak. What in the dish is most likely to blame?",
+    options: [
+      "A generous amount of salt on the meat",
+      "A chilli rub on the meat",
+      "The fat marbled through the meat",
+      "A squeeze of lemon over the slices"
+    ],
+    answer: 1,
+    explanation: "Chilli heat makes tannin more bitter and alcohol burn more. Salt, fat and acid in food all make a red seem softer."
+  },
+  {
     id: "it-162",
     type: "scenario",
     country: "Italy",
