@@ -4671,7 +4671,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "montsant",
-    explanation: "The Serra de Montsant lies to the north, and the DO opens towards the Ebre."
+    explanation: "Montsant's mountains form a semicircle around Priorat, open to the south. The Serra de Montsant lies to the north, and the DO opens towards the Ebre."
   },
   {
     id: "es-115",
