@@ -2859,7 +2859,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "villany",
-    explanation: "Villány, by the Croatian border, has long, hot summers and a warm autumn, which ripen late red grapes fully."
+    explanation: "Villány is the warmest, sunniest part of Hungary, in the far south by the Croatian border. Long, hot summers and a warm autumn ripen late red grapes fully."
   },
   {
     id: "gr-09",
