@@ -8343,7 +8343,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "mosel",
-    explanation: "Elbling needs 70. The figures are from the Mosel product specification, which is a very recent consolidated text."
+    explanation: "Most varieties need at least 73 °Oechsle for a Mosel Kabinett; Elbling needs 70. The figures are from the Mosel product specification, which is a very recent consolidated text."
   },
   {
     id: "de-51",
