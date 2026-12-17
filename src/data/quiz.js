@@ -6607,7 +6607,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "penedes",
-    explanation: "The producer must also disgorge on site and show the disgorgement date. Corpinnat is a separate private mark."
+    explanation: "Clàssic Penedès must come from the producer's own organic vineyards and be vintage-dated. The producer must also disgorge on site and show the disgorgement date. Corpinnat is a separate private mark."
   },
   {
     id: "es-137",
