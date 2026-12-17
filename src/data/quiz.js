@@ -9824,7 +9824,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "franciacorta",
-    explanation: "Franciacorta is a morainic bowl left by the Valcamonica glacier. Its soils drain well and still hold a good water reserve."
+    explanation: "Most Franciacorta soils are glacial moraine: the area is a morainic bowl left by the Valcamonica glacier. Its soils drain well and still hold a good water reserve."
   },
   {
     id: "it-97",
