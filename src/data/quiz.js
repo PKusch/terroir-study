@@ -19500,7 +19500,7 @@ export const QUIZ_QUESTIONS = [
       "Jerez"
     ],
     answer: 1,
-    explanation: "DOCa is the step above DO, for regions with a long record of quality. Priorat (DOQ in Catalan) is the only other region with it."
+    explanation: "Rioja became Spain's first DOCa in 1991. DOCa is the step above DO, for regions with a long record of quality. Priorat (DOQ in Catalan) is the only other region with it."
   },
   {
     id: "lw-39",
