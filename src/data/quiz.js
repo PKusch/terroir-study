@@ -16399,7 +16399,7 @@ export const QUIZ_QUESTIONS = [
       "Re-cork it and chill it upright"
     ],
     answer: 3,
-    explanation: "WSET says a re-corked still wine kept in the fridge lasts up to about five days, longer with a vacuum pump or inert gas."
+    explanation: "Re-cork it and chill it upright: WSET says a re-corked still wine kept in the fridge lasts up to about five days, longer with a vacuum pump or inert gas."
   },
   {
     id: "sv-19",
