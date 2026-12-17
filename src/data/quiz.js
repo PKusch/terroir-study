@@ -6804,7 +6804,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "penedes",
-    explanation: "The wine must also be vintage-dated, with the disgorgement date on the label."
+    explanation: "No: for Clàssic Penedès, every step is done on the producer's own premises. The wine must also be vintage-dated, with the disgorgement date on the label."
   },
   {
     id: "es-150",
