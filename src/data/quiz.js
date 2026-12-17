@@ -4701,7 +4701,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "montsant",
-    explanation: "The rules also name calcareous soils with red clays, and granitic sands mainly around Falset."
+    explanation: "Llicorella is a stony soil from siliceous slate. The rules also name calcareous soils with red clays, and granitic sands mainly around Falset."
   },
   {
     id: "es-117",
