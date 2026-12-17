@@ -6835,7 +6835,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "rhoneSouth",
-    explanation: "The traditional figure is thirteen, which groups colour variants of Grenache, Clairette and Piquepoul together."
+    explanation: "The Châteauneuf-du-Pape rule book lists eighteen grape names when colour variants count separately. The traditional figure is thirteen, which groups colour variants of Grenache, Clairette and Piquepoul together."
   },
   {
     id: "fr-65",
