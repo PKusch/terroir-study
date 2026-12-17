@@ -7710,7 +7710,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "southWest",
-    explanation: "The wines may be dry (sec), sweet (moelleux) or late-harvest (vendanges tardives)."
+    explanation: "Gros and Petit Manseng are the principal grapes of Jurançon. The wines may be dry (sec), sweet (moelleux) or late-harvest (vendanges tardives)."
   },
   {
     id: "de-47",
