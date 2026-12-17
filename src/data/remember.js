@@ -310,7 +310,7 @@ export const REMEMBER = [
   "lines": [
    [
     "Dish by dish: which wine?",
-    "Oysters with lemon: high-acid white. Salty, fatty steak: tannic red. Chilli: off-dry, fruity white, not too high in alcohol. Dessert: a wine at least as sweet. Unsure: simple, unoaked, off-dry."
+    "Oysters with lemon: high-acid white, such as Muscadet. Salty, fatty steak: tannic red, such as Cabernet Sauvignon. Chilli: off-dry, fruity white, not too high in alcohol, such as off-dry Riesling. Dessert: a wine at least as sweet, such as Sauternes. Unsure: simple, unoaked, off-dry."
    ],
    [
     "Harder or softer: two kinds of food",
