@@ -8681,7 +8681,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "ontario",
-    explanation: "The other 15% must come from the Niagara Peninsula. A single sub-appellation such as Four Mile Creek needs 100%."
+    explanation: "A wine labelled Niagara Escarpment needs at least 85% of its grapes from there; the other 15% must come from the Niagara Peninsula. A single sub-appellation such as Four Mile Creek needs 100%."
   },
   {
     id: "nw-94",
