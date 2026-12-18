@@ -45,15 +45,25 @@ export function sameSmell(x, y) {
 export const sharedAromas = (a, b) => GRAPES[a].aromas.filter((x) => GRAPES[b].aromas.some((y) => sameSmell(x, y)));
 export const ownAromas = (a, b) => GRAPES[a].aromas.filter((x) => !GRAPES[b].aromas.some((y) => sameSmell(x, y)));
 
-const regionCount = (slug) => {
+// The grape and region data never change while the app runs, so each of these
+// is worked out once per grape and remembered.
+const once = (fn) => {
+  const seen = new Map();
+  return (slug) => {
+    if (!seen.has(slug)) seen.set(slug, fn(slug));
+    return seen.get(slug);
+  };
+};
+
+const regionCount = once((slug) => {
   const r = regionsGrowing(slug, REGIONS);
   return r.red.length + r.white.length;
-};
+});
 
 // The closest look-alike for a grape, or null: same colour, at most one step
 // apart in structure, at least one shared aroma, and at least two aromas of
 // its own on each side so the two can be told apart.
-export function lookAlike(slug) {
+export const lookAlike = once((slug) => {
   if (!usable(slug)) return null;
   let best = null;
   for (const other of Object.keys(GRAPES)) {
@@ -65,7 +75,7 @@ export function lookAlike(slug) {
     if (!best || score > best.score) best = { slug: other, score };
   }
   return best?.slug ?? null;
-}
+});
 
 // Grapes grown in at least three of the app's regions that have a look-alike.
 export function drillGrapes() {
