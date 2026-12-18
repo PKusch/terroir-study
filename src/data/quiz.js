@@ -5595,7 +5595,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "california",
-    explanation: "The Delta is the main sea-level gap in the Coast Ranges."
+    explanation: "The Delta breeze cools Lodi's hot summer days. The Delta is the main sea-level gap in the Coast Ranges."
   },
   {
     id: "nw-52",
