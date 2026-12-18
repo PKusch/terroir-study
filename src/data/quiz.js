@@ -4633,7 +4633,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "valdepenas",
-    explanation: "A Roble white needs more than 45 days."
+    explanation: "A Valdepeñas Roble red needs more than 90 days in oak; a Roble white needs more than 45 days."
   },
   {
     id: "es-112",
