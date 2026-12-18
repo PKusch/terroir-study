@@ -5300,7 +5300,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "trentinoAltoAdige",
-    explanation: "A Millesimato needs 24 months and a Riserva 36 months."
+    explanation: "A non-vintage Trento DOC needs 15 months on the lees, a Millesimato 24 months and a Riserva 36 months."
   },
   {
     id: "it-58",
