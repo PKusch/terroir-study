@@ -5535,7 +5535,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "newZealand",
-    explanation: "Sauvignon Blanc is the leading grape in Nelson."
+    explanation: "Sauvignon Blanc is the leading grape in Nelson, with more than half of the vineyard."
   },
   {
     id: "nw-48",
