@@ -4414,7 +4414,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "jumilla",
-    explanation: "The age must be provable from vineyard registers."
+    explanation: "'Viña vieja' on a Jumilla label means at least 85% of the grapes come from vines at least 30 years old. The age must be provable from vineyard registers."
   },
   {
     id: "es-96",
