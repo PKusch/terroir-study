@@ -6,6 +6,10 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 18 December
+- **Tell them apart is quicker:** the app now works out each grape's look-alike once, not again for every question. The pairs are the same as before. The full test run drops from about 10 seconds to under one.
+- **Thirteen more explanations name their own answer:** what Viña vieja means in Jumilla; ageing for Valdepeñas Roble and Crianza, Penedès and Catalunya Gran Reserva, Trento DOC and sparkling Bairrada; Castelli di Jesi's rain; Friuli Grave Pinot Grigio; and Nelson, Lodi, Peumo and the Niagara Peninsula.
+
 ### 17 December
 - **Food: real wines and practice.** The *Dish by dish* cards now name a classic example where a wine writer gives one, linked to the source: Muscadet or Chablis with oysters, Cabernet Sauvignon or Malbec with steak, off-dry Riesling or Gewürztraminer with chilli, Sauternes with crème brûlée, and Chianti Classico with a new tomato-sauce card. Ten new quiz questions (sv-41 to sv-50) practise the same pairings, and Visual learning links them to the pictures.
 - **Nine more explanations name their own answer:** the vineyard altitudes of Jumilla and Cariñena, Kerner's parents, Ontario Icewine's picking temperature, Collio's 85% rule, Friulano's old name, Monterey's rainfall, Limarí's calcareous soil and the Adelaide Hills' altitude.
