@@ -7952,7 +7952,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "valdepenas",
-    explanation: "At least 6 months must be in oak of 330 L or less.",
+    explanation: "A Valdepeñas red Crianza must age 24 months in total. At least 6 months must be in oak of 330 L or less.",
     sourceNote: "The 2019 rule book was read; a renewal may be under way."
   },
   {
