@@ -8045,7 +8045,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "catalunya",
-    explanation: "It needs at least 24 months in oak of 330 L or less.",
+    explanation: "A DO Catalunya red Gran Reserva must age at least five years in total. It needs at least 24 months in oak of 330 L or less.",
     sourceNote: "The text read is the April 2026 version, and a further change is proposed."
   },
   {
