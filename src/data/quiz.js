@@ -5670,7 +5670,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 3,
     region: "chile",
-    explanation: "Cabernet Sauvignon, Carmenère and Merlot lead the valley."
+    explanation: "Peumo, in the Cachapoal valley, is known for Carmenère. Cabernet Sauvignon, Carmenère and Merlot lead the valley."
   },
   {
     id: "nw-57",
