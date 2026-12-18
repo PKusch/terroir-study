@@ -8651,7 +8651,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "bairrada",
-    explanation: "The finished wine needs at least 11% alcohol."
+    explanation: "Sparkling Bairrada must age at least nine months before sale. The finished wine needs at least 11% alcohol."
   },
   {
     id: "pt-41",
