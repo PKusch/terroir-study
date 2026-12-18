@@ -6667,7 +6667,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 1,
     region: "penedes",
-    explanation: "The total ageing is 60 months."
+    explanation: "A Penedès red Gran Reserva needs 24 months of oak ageing. The total ageing is 60 months."
   },
   {
     id: "es-141",
