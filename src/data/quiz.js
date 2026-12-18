@@ -5072,7 +5072,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "marche",
-    explanation: "The zone is about 20 km from the sea."
+    explanation: "The Castelli di Jesi zone gets about 800 mm of rain a year. It is about 20 km from the sea."
   },
   {
     id: "it-41",
