@@ -5246,7 +5246,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 0,
     region: "friuli",
-    explanation: "Refosco dal Peduncolo Rosso also needs at least 95%."
+    explanation: "Friuli Grave Pinot Grigio needs at least 95% Pinot Grigio. Refosco dal Peduncolo Rosso also needs at least 95%."
   },
   {
     id: "it-54",
