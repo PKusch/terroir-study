@@ -5964,7 +5964,7 @@ export const QUIZ_QUESTIONS = [
     ],
     answer: 2,
     region: "ontario",
-    explanation: "In autumn, lake breezes extend the season."
+    explanation: "The winter-cooled lake delays bud-break on the Niagara Peninsula in spring. In autumn, lake breezes extend the season."
   },
   {
     id: "nw-78",
