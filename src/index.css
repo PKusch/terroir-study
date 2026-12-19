@@ -201,3 +201,15 @@ g[role="button"]:focus-visible {
     display: none !important;
   }
 }
+
+/* On a touch screen, buttons, menus, sliders and the small link pills are tall
+   enough for a fingertip. A mouse keeps the compact sizes. */
+@media (pointer: coarse) {
+  main button,
+  main select {
+    min-height: 36px;
+  }
+  main input[type="range"] {
+    min-height: 32px;
+  }
+}
