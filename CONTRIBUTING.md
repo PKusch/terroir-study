@@ -88,6 +88,9 @@ point to, not from memory.
 - After a batch of new questions, have them checked again by someone who did
   not write them, against the same notes and sources: the writer tends to read
   back what they meant, not what they wrote.
+- Words are never smaller than 11px. When text takes a region's or a chart's
+  colour, pass it through `readable()` in `src/readable.js`, which lightens it
+  until it can be read on the dark page.
 - Which version of a rule book a question rests on goes in `sourceNote`, not in
   the explanation: it shows as a small *Source* line under the explanation.
 - An explanation should teach something the question did not already say: why
