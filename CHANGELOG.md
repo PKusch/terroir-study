@@ -6,6 +6,10 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 19 December
+- **Easier to read:** region names were drawn in their map colour, and 49 of the 77 were too dark on the dark page, Bordeaux and Burgundy among them. Each is now lightened until it can be read. The Ruby Port heading, the grape percentages and the tan labels are clearer too, and no text on the page is smaller than 11px.
+- **Easier to tap:** on a touch screen, buttons, menus, sliders and link pills are now tall enough for a finger. With a mouse they keep their compact size.
+
 ### 18 December
 - **Tell them apart is quicker:** the app now works out each grape's look-alike once, not again for every question. The pairs are the same as before. The full test run drops from about 10 seconds to under one.
 - **Thirteen more explanations name their own answer:** what Viña vieja means in Jumilla; ageing for Valdepeñas Roble and Crianza, Penedès and Catalunya Gran Reserva, Trento DOC and sparkling Bairrada; Castelli di Jesi's rain; Friuli Grave Pinot Grigio; and Nelson, Lodi, Peumo and the Niagara Peninsula.
