@@ -1,4 +1,5 @@
 import { Figure, ink } from "../Figure.jsx";
+import { readable } from "../readable.js";
 
 // Port's two families: kept from air (ruby) or aged in oak with air (tawny).
 const RUBY = [["Ruby", "young and fruity"], ["Reserve", "a step up in quality"], ["LBV (Late Bottled Vintage)", "one year, bottled after 4–6 years in wood"], ["Vintage", "the best years only, declared; bottled 2–3 years after the harvest, then ages for decades in bottle"]];
@@ -6,7 +7,7 @@ const TAWNY = [["Tawny", "aged in oak, turning nutty"], ["Reserve Tawny", "a ste
 
 const Column = ({ title, sub, items, colour }) => (
   <div style={{ background: "#151310", border: `1px solid ${colour}`, borderRadius: "8px", padding: "10px 12px" }}>
-    <div style={{ fontSize: "17px", fontWeight: 700, color: colour }}>{title}</div>
+    <div style={{ fontSize: "17px", fontWeight: 700, color: readable(colour) }}>{title}</div>
     <div style={{ fontSize: "12px", color: ink.soft, marginBottom: "8px" }}>{sub}</div>
     <ol style={{ listStyle: "none", margin: 0, padding: 0 }}>
       {items.map(([n, d], k) => (
