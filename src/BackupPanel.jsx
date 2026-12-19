@@ -81,7 +81,7 @@ export const BackupPanel = ({ onRestored }) => {
 
   return (
     <footer style={{ maxWidth: "900px", margin: "0 auto", padding: "16px 20px 32px", borderTop: "1px solid #2a2520" }}>
-      <div style={{ fontSize: "10px", color: "#9c815f", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "6px" }}>
+      <div style={{ fontSize: "10px", color: "#a98d69", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "6px" }}>
         Your progress
       </div>
       <div style={{ fontSize: "12px", color: "#B8B0A0", lineHeight: "1.6", marginBottom: "10px" }}>

@@ -33,7 +33,7 @@ export const NewWorldMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "
     </defs>
 
     {NEW_WORLD_TILES.map((t) => {
-      const region = REGIONS[t.key] ?? { name: t.key, color: "#9c815f" };
+      const region = REGIONS[t.key] ?? { name: t.key, color: "#a98d69" };
       const isActive = activeRegion === t.key;
         // With the weak-spot view on, each region takes its accuracy colour.
         const tone = heat ? heat[t.key] ?? "#4A4540" : region.color;

@@ -29,7 +29,7 @@ const Diagram = ({ title }) => {
     DIAGRAMS[title]?.().then((C) => { if (live) setComp(() => C); });
     return () => { live = false; };
   }, [title]);
-  return Comp ? <Comp /> : <p style={{ color: "#9c815f", fontSize: "13px" }}>Loading the diagram…</p>;
+  return Comp ? <Comp /> : <p style={{ color: "#a98d69", fontSize: "13px" }}>Loading the diagram…</p>;
 };
 
 export const VisualLearning = () => {
@@ -73,13 +73,13 @@ export const VisualLearning = () => {
         the diagram below it. Untimed; your answers count in your quiz record.
       </p>
       <div style={{ display: "flex", gap: "10px", alignItems: "center", flexWrap: "wrap", marginBottom: "12px" }}>
-        <label htmlFor="visual-page" style={{ fontSize: "12px", color: "#9c815f" }}>Diagrams from </label>
+        <label htmlFor="visual-page" style={{ fontSize: "12px", color: "#a98d69" }}>Diagrams from </label>
         <select id="visual-page" value={part ?? ""} onChange={(e) => start(e.target.value || null)}
           style={{ background: "#1f1c18", color: "#D5D0C4", border: "1px solid #3a3530", borderRadius: "4px", padding: "3px 8px", fontSize: "12px" }}>
           <option value="">every page</option>
           {pages.map((p) => <option key={p.part} value={p.part}>{p.label}</option>)}
         </select>
-        <span aria-live="polite" style={{ fontSize: "12px", color: "#9c815f", marginLeft: "auto" }}>
+        <span aria-live="polite" style={{ fontSize: "12px", color: "#a98d69", marginLeft: "auto" }}>
           {score.done > 0 ? `${score.right} of ${score.done} right · ` : ""}diagram {Math.min(r + 1, rounds.length)} of {rounds.length}
         </span>
       </div>
@@ -91,9 +91,9 @@ export const VisualLearning = () => {
         </div>
       ) : (
         <>
-          <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f", marginBottom: "8px" }}>{round.page}</div>
+          <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69", marginBottom: "8px" }}>{round.page}</div>
           <section aria-label="Question" style={{ background: "#1E1E1E", border: "1px solid #3a3530", borderRadius: "10px", padding: "16px" }}>
-            <div style={{ fontSize: "11px", color: "#9c815f", marginBottom: "6px" }}>Question {i + 1} of {round.questions.length} on this diagram</div>
+            <div style={{ fontSize: "11px", color: "#a98d69", marginBottom: "6px" }}>Question {i + 1} of {round.questions.length} on this diagram</div>
             <div style={{ fontFamily: serif, fontSize: "19px", color: "#E8E4D9", lineHeight: 1.4, marginBottom: "12px" }}>{q.question}</div>
             <div role="group" aria-label="Options" style={{ display: "grid", gap: "8px" }}>
               {q.options.map((o, k) => {

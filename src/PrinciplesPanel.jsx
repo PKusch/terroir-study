@@ -8,7 +8,7 @@ const ViticultureVisuals = lazy(() => import("./viticulture/ViticultureVisuals.j
 const LawVisuals = lazy(() => import("./law/LawVisuals.jsx").then((m) => ({ default: m.LawVisuals })));
 const TopicVisuals = lazy(() => import("./topics/TopicVisuals.jsx").then((m) => ({ default: m.TopicVisuals })));
 const RevisionSheet = lazy(() => import("./RevisionSheet.jsx").then((m) => ({ default: m.RevisionSheet })));
-const loading = <p style={{ color: "#9c815f", fontSize: "13px" }}>Loading the diagrams…</p>;
+const loading = <p style={{ color: "#a98d69", fontSize: "13px" }}>Loading the diagrams…</p>;
 import { subFromHash, scrollToFigure } from "./tabs.js";
 import { PRINCIPLES } from "./data/principles.js";
 import { UnitsCalculator } from "./UnitsCalculator.jsx";
@@ -25,7 +25,7 @@ const gold = "#C4A962";
 const card = { background: "#1f1c18", border: "1px solid #2a2520", borderRadius: "8px", padding: "14px 16px" };
 const pill = (on) => ({
   padding: "6px 14px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer",
-  background: on ? gold : "transparent", color: on ? "#1a1a1a" : "#9c815f",
+  background: on ? gold : "transparent", color: on ? "#1a1a1a" : "#a98d69",
   border: on ? "none" : "1px solid #2a2520", fontWeight: on ? 600 : 400
 });
 const link = { background: "none", border: "1px solid #3a3530", color: gold, padding: "3px 10px", borderRadius: "4px", fontSize: "12px", cursor: "pointer" };
@@ -84,7 +84,7 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
 
       {topic.practise?.length > 0 && (
         <div style={{ display: "flex", gap: "6px", flexWrap: "wrap", alignItems: "center", margin: "14px 0 0" }}>
-          <span style={{ fontSize: "11px", color: "#9c815f", letterSpacing: "0.1em", textTransform: "uppercase" }}>Practise</span>
+          <span style={{ fontSize: "11px", color: "#a98d69", letterSpacing: "0.1em", textTransform: "uppercase" }}>Practise</span>
           {topic.practise.map(([label, tab, filter]) => (
             <button key={label} onClick={() => (filter && onQuizTopic ? onQuizTopic(filter) : onMode(tab))} style={link}>{label} →</button>
           ))}
@@ -92,7 +92,7 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
       )}
 
       <div style={{ ...card, marginTop: "14px" }}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#9c815f", marginBottom: "6px" }}>Sources</div>
+        <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69", marginBottom: "6px" }}>Sources</div>
         <ul style={{ margin: 0, paddingLeft: "18px", fontSize: "12px", lineHeight: 1.7 }}>
           {topic.sources.map((src) => (
             <li key={src.url}><a href={src.url} target="_blank" rel="noreferrer" style={{ color: gold }}>{src.title}</a></li>

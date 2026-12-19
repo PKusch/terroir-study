@@ -10,7 +10,7 @@ const lum = (hex) => {
   return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
 };
 const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
-const TEXT = ["#8e8479", "#9c815f", "#B8B0A0", "#D5D0C4", "#E8E4D9", "#C4A962"];
+const TEXT = ["#8e8479", "#a98d69", "#B8B0A0", "#D5D0C4", "#E8E4D9", "#C4A962"];
 const BACKGROUNDS = ["#141212", "#151310", "#101418", "#1f1c18"];
 
 test("every text colour reads at 4.5:1 or better on every dark background", () => {
@@ -22,5 +22,12 @@ test("the two old, too-faint greys are gone from the screens", () => {
   const walk = (dir) => { for (const f of readdirSync(new URL(dir, import.meta.url), { withFileTypes: true })) f.isDirectory() ? walk(`${dir}${f.name}/`) : files.push(`${dir}${f.name}`); };
   walk("../src/");
   const left = files.filter((f) => /#7a7268|#8B7355/i.test(readFileSync(new URL(f, import.meta.url), "utf8")));
+  assert.deepEqual(left, []);
+});
+
+test("the tan label colour also reads on a selected card, and the older, darker tan is not used for text", () => {
+  for (const b of ["#26221c", "#2a2520"]) assert.ok(ratio("#a98d69", b) >= 4.5, b);
+  const walk = (dir) => readdirSync(new URL(dir, import.meta.url), { withFileTypes: true }).flatMap((f) => (f.isDirectory() ? walk(`${dir}${f.name}/`) : [`${dir}${f.name}`]));
+  const left = walk("../src/").filter((f) => f.endsWith(".jsx") && /(?<![\w-])color:[^,}]*#9c815f/i.test(readFileSync(new URL(f, import.meta.url), "utf8")));
   assert.deepEqual(left, []);
 });

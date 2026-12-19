@@ -196,7 +196,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
 
       {/* Country filter: everything, or one country at a time. On a phone the
           buttons took five rows, so a dropdown stands in for them there. */}
-      <label className="quiz-filter-select" style={{ display: "none", alignItems: "center", gap: "8px", marginBottom: "10px", fontSize: "12px", color: "#9c815f" }}>
+      <label className="quiz-filter-select" style={{ display: "none", alignItems: "center", gap: "8px", marginBottom: "10px", fontSize: "12px", color: "#a98d69" }}>
         Questions from
         <select name="quiz-filter" aria-label="Questions from" value={filterValue} onChange={pickFilter}
           style={{ flex: 1, background: "#1E1E1E", color: "#E8E4D9", border: "1px solid #3a3530", borderRadius: "6px", padding: "8px", fontSize: "14px" }}>
@@ -204,7 +204,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
           {FILTERS.map((c) => <option key={c} value={c}>{c}</option>)}
         </select>
         <button onClick={toggleDue} aria-pressed={dueOnly} style={{ padding: "8px 10px", borderRadius: "6px", fontSize: "11px", cursor: "pointer",
-          background: dueOnly ? "#7BC47B" : "transparent", color: dueOnly ? "#1a1a1a" : "#9c815f", border: dueOnly ? "none" : "1px solid #2a2520" }}>
+          background: dueOnly ? "#7BC47B" : "transparent", color: dueOnly ? "#1a1a1a" : "#a98d69", border: dueOnly ? "none" : "1px solid #2a2520" }}>
           {dueOnly ? "✓ Due only" : "Due only"}
         </button>
       </label>
@@ -218,7 +218,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
               padding: "4px 10px", borderRadius: "4px", fontSize: "10px", letterSpacing: "0.08em",
               textTransform: "uppercase", cursor: "pointer", transition: "all 0.15s",
               background: filter === c ? "#C4A962" : "transparent",
-              color: filter === c ? "#1a1a1a" : "#9c815f",
+              color: filter === c ? "#1a1a1a" : "#a98d69",
               border: filter === c ? "none" : "1px solid #2a2520",
               fontWeight: filter === c ? "600" : "400"
             }}
@@ -234,7 +234,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
             marginLeft: "auto", padding: "4px 10px", borderRadius: "4px", fontSize: "10px", letterSpacing: "0.08em",
             textTransform: "uppercase", cursor: "pointer", transition: "all 0.15s",
             background: dueOnly ? "#7BC47B" : "transparent",
-            color: dueOnly ? "#1a1a1a" : "#9c815f",
+            color: dueOnly ? "#1a1a1a" : "#a98d69",
             border: dueOnly ? "none" : "1px solid #2a2520",
             fontWeight: dueOnly ? "600" : "400"
           }}
@@ -243,7 +243,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
         </button>
       </div>
       {dueOnly && fellBack && (
-        <div style={{ fontSize: "11px", color: "#9c815f", marginBottom: "8px" }}>
+        <div style={{ fontSize: "11px", color: "#a98d69", marginBottom: "8px" }}>
           Nothing is due for review in this set yet, so every question is in play.
         </div>
       )}
@@ -433,7 +433,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
                   color: "#D5D0C4", textAlign: "left", fontFamily: "inherit"
                 }}
               >
-                <span>{w.name} <span style={{ color: "#9c815f", fontSize: "10px" }}>· study →</span></span>
+                <span>{w.name} <span style={{ color: "#a98d69", fontSize: "10px" }}>· study →</span></span>
                 <span style={{ color: w.accuracy < 0.5 ? "#C47B7B" : "#B8B0A0" }}>
                   {w.correct} of {w.attempts} correct
                 </span>

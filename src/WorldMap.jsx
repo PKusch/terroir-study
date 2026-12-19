@@ -39,7 +39,7 @@ export const WorldMap = ({ onCountry, onRegion }) => {
         {Object.entries(VIEWS).map(([id, v]) => (
           <button key={id} aria-pressed={view === id} onClick={() => setView(id)} style={{
             padding: "5px 14px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", cursor: "pointer",
-            background: view === id ? gold : "transparent", color: view === id ? "#1a1a1a" : "#9c815f",
+            background: view === id ? gold : "transparent", color: view === id ? "#1a1a1a" : "#a98d69",
             border: view === id ? "none" : "1px solid #2a2520", fontWeight: view === id ? 600 : 400
           }}>{v.label}</button>
         ))}

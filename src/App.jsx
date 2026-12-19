@@ -194,7 +194,7 @@ export default function WsetStudyApp() {
           }}>
             Terroir <span style={{ color: "#C4A962" }}>Study</span>
           </h1>
-          <div style={{ fontSize: "10px", color: "#9c815f", letterSpacing: "0.15em", textTransform: "uppercase", marginTop: "2px" }}>
+          <div style={{ fontSize: "10px", color: "#a98d69", letterSpacing: "0.15em", textTransform: "uppercase", marginTop: "2px" }}>
             WSET Level 3 · {mode === "home" ? "Study guide" : mode === "principles" ? "Principles" : mode === "exam" ? "Mock exam" : mode === "drill" ? "Map drill" : mode === "styles" ? "Styles side by side" : mode === "written" ? "Written answers" : mapCountry}
           </div>
         </div>
@@ -208,7 +208,7 @@ export default function WsetStudyApp() {
                 style={{
                   padding: "6px 12px",
                   background: country === c ? "#C4A962" : "transparent",
-                  color: country === c ? "#1a1a1a" : "#9c815f",
+                  color: country === c ? "#1a1a1a" : "#a98d69",
                   border: country === c ? "none" : "1px solid #2a2520",
                   borderRadius: "6px",
                   fontSize: "10px",
@@ -250,7 +250,7 @@ export default function WsetStudyApp() {
               gap: "6px",
               padding: "10px",
               background: mode === m.id ? "#C4A962" : "transparent",
-              color: mode === m.id ? "#1a1a1a" : "#9c815f",
+              color: mode === m.id ? "#1a1a1a" : "#a98d69",
               border: mode === m.id ? "none" : "1px solid #2a2520",
               borderRadius: "8px",
               fontSize: "12px",
@@ -334,7 +334,7 @@ export default function WsetStudyApp() {
             <span style={{
               display: "block",
               fontSize: "11px",
-              color: "#9c815f",
+              color: "#a98d69",
               fontFamily: "'Source Sans 3', sans-serif",
               fontWeight: "400",
               letterSpacing: "0.1em",
@@ -348,7 +348,7 @@ export default function WsetStudyApp() {
 
         {/* Content Panel */}
         <div key={restored} className="content-panel" style={{ padding: "16px 20px 40px" }}>
-          <Suspense fallback={<p style={{ color: "#9c815f", fontSize: "13px" }}>Loading…</p>}>
+          <Suspense fallback={<p style={{ color: "#a98d69", fontSize: "13px" }}>Loading…</p>}>
           {mode === "home" && <HomePage onCountry={(c) => { setCountry(c); setActiveRegion(COUNTRIES[c][0]); setZoomed(false); setMode("explore"); }} onRegion={studyRegion} onMode={openTab} />}
           {mode === "principles" && <PrinciplesPanel onMode={setMode} onQuizTopic={quizTopic} />}
           {mode === "explore" && <ExplorePanel region={activeRegion} />}

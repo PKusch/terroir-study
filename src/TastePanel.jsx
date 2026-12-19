@@ -351,7 +351,7 @@ export const TastePanel = ({ region, onRegion }) => {
             padding: "6px 14px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em",
             textTransform: "uppercase", cursor: "pointer",
             background: m.id === mode ? "#C4A962" : "transparent",
-            color: m.id === mode ? "#1a1a1a" : "#9c815f",
+            color: m.id === mode ? "#1a1a1a" : "#a98d69",
             border: m.id === mode ? "none" : "1px solid #2a2520",
             fontWeight: m.id === mode ? "600" : "400"
           }}>{m.label}</button>
