@@ -22,6 +22,7 @@ import { HomePage } from "./HomePage.jsx";
 import { OfflineNote } from "./OfflineNote.jsx";
 import { buildHeat, bandFor } from "./heat.js";
 import { loadProgress } from "./progress.js";
+import { readable } from "./readable.js";
 
 // ─── Main App ────────────────────────────────────────────────────────────────
 export default function WsetStudyApp() {
@@ -327,7 +328,7 @@ export default function WsetStudyApp() {
             fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontSize: "24px",
             fontWeight: "600",
-            color: REGIONS[activeRegion]?.color || "#E8E4D9"
+            color: REGIONS[activeRegion] ? readable(REGIONS[activeRegion].color) : "#E8E4D9"
           }}>
             {REGIONS[activeRegion]?.name}
             <span style={{
