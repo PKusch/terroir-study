@@ -194,7 +194,7 @@ export default function WsetStudyApp() {
           }}>
             Terroir <span style={{ color: "#C4A962" }}>Study</span>
           </h1>
-          <div style={{ fontSize: "10px", color: "#a98d69", letterSpacing: "0.15em", textTransform: "uppercase", marginTop: "2px" }}>
+          <div style={{ fontSize: "11px", color: "#a98d69", letterSpacing: "0.15em", textTransform: "uppercase", marginTop: "2px" }}>
             WSET Level 3 · {mode === "home" ? "Study guide" : mode === "principles" ? "Principles" : mode === "exam" ? "Mock exam" : mode === "drill" ? "Map drill" : mode === "styles" ? "Styles side by side" : mode === "written" ? "Written answers" : mapCountry}
           </div>
         </div>
@@ -211,7 +211,7 @@ export default function WsetStudyApp() {
                   color: country === c ? "#1a1a1a" : "#a98d69",
                   border: country === c ? "none" : "1px solid #2a2520",
                   borderRadius: "6px",
-                  fontSize: "10px",
+                  fontSize: "11px",
                   fontWeight: country === c ? "600" : "400",
                   letterSpacing: "0.1em",
                   textTransform: "uppercase",

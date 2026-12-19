@@ -58,7 +58,7 @@ export const ExplorePanel = ({ region }) => {
           <InfoCard label="Typical Style" value={r.typicalStyle} />
           {REGION_DIAGRAMS[region]?.length > 0 && (
             <div style={{ background: "#1f1c18", border: "1px solid #C4A96255", borderRadius: "8px", padding: "10px 12px" }}>
-              <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69", marginBottom: "6px" }}>See it in a diagram</div>
+              <div style={{ fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69", marginBottom: "6px" }}>See it in a diagram</div>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
                 {REGION_DIAGRAMS[region].map(([label, tab, part, title]) => (
                   <a key={label} href={`#${tab}/${part}/${figureId(title)}`} title={rememberFor(title) ?? undefined} style={{ border: "1px solid #3a3530", color: "#C4A962", padding: "4px 10px", borderRadius: "12px", fontSize: "12px", textDecoration: "none" }}>{label} →</a>
@@ -79,7 +79,7 @@ export const ExplorePanel = ({ region }) => {
           )}
           {selectedGrape && <GrapeProfile nameAsWritten={selectedGrape} region={region} />}
           <div style={{ background: "#1E1E1E", borderRadius: "10px", padding: "16px" }}>
-            <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "8px" }}>
+            <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "8px" }}>
               {r.subRegionsLabel ?? "Sub-regions"}
             </div>
             <div style={{ fontSize: "13px", color: "#B8B0A0", lineHeight: "1.7" }}>
@@ -91,7 +91,7 @@ export const ExplorePanel = ({ region }) => {
 
       {activeTab === "quality" && (
         <div style={{ background: "#1E1E1E", borderRadius: "10px", padding: "16px" }}>
-          <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "12px" }}>
+          <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "12px" }}>
             Quality Hierarchy
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
@@ -114,7 +114,7 @@ export const ExplorePanel = ({ region }) => {
                   {level}
                 </span>
                 {i === r.qualityLevels.length - 1 && (
-                  <span style={{ fontSize: "10px", color: "#C4A962", marginLeft: "auto" }}>TOP</span>
+                  <span style={{ fontSize: "11px", color: "#C4A962", marginLeft: "auto" }}>TOP</span>
                 )}
               </div>
             ))}
@@ -135,7 +135,7 @@ const GrapeList = ({ label, grapes, colour, selected, onPick }) => {
   const c = PILL[colour];
   return (
     <div style={{ background: "#1E1E1E", borderRadius: "10px", padding: "16px" }}>
-      <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: c.label, marginBottom: "10px", fontWeight: "600" }}>
+      <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: c.label, marginBottom: "10px", fontWeight: "600" }}>
         {label}
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
@@ -166,7 +166,7 @@ const GrapeList = ({ label, grapes, colour, selected, onPick }) => {
           );
         })}
       </div>
-      <div style={{ fontSize: "10px", color: "#666", marginTop: "8px" }}>Click a grape to see its profile.</div>
+      <div style={{ fontSize: "11px", color: "#666", marginTop: "8px" }}>Click a grape to see its profile.</div>
     </div>
   );
 };
@@ -174,7 +174,7 @@ const GrapeList = ({ label, grapes, colour, selected, onPick }) => {
 // One small pill: a gold label over a one-word level (low / medium / high).
 const LevelPill = ({ label, level }) => (
   <div style={{ background: "#2A2724", border: "1px solid #3a3530", borderRadius: "8px", padding: "6px 12px", minWidth: "64px", textAlign: "center" }}>
-    <div style={{ fontSize: "9px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "2px" }}>{label}</div>
+    <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "2px" }}>{label}</div>
     <div style={{ fontSize: "12px", color: "#E8D5B7", fontWeight: "600", textTransform: "capitalize" }}>{level}</div>
   </div>
 );
@@ -199,7 +199,7 @@ const GrapeProfile = ({ nameAsWritten, region }) => {
 
   return (
     <div style={{ background: "#1E1E1E", borderRadius: "10px", padding: "16px", borderTop: `3px solid ${c.label}` }}>
-      <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
+      <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
         Grape profile
       </div>
       <div style={{ display: "flex", alignItems: "baseline", gap: "10px", flexWrap: "wrap", marginBottom: "4px" }}>
@@ -214,7 +214,7 @@ const GrapeProfile = ({ nameAsWritten, region }) => {
         {g.colour === "red" && <LevelPill label="Tannin" level={g.tannin} />}
       </div>
 
-      <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
+      <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
         Smells and tastes of
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: "6px", marginBottom: "14px" }}>
@@ -225,12 +225,12 @@ const GrapeProfile = ({ nameAsWritten, region }) => {
         ))}
       </div>
 
-      <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
+      <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
         Site, oak and age
       </div>
       <div style={{ fontSize: "13px", color: "#D5D0C4", lineHeight: "1.6", marginBottom: "14px" }}>{g.notes}</div>
 
-      <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
+      <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
         Also grown in
       </div>
       <div style={{ fontSize: "13px", color: "#B8B0A0", lineHeight: "1.7" }}>
@@ -242,7 +242,7 @@ const GrapeProfile = ({ nameAsWritten, region }) => {
 
 const InfoCard = ({ label, value }) => (
   <div style={{ background: "#1E1E1E", borderRadius: "10px", padding: "14px 16px" }}>
-    <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
+    <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
       {label}
     </div>
     <div style={{ fontSize: "13px", color: "#D5D0C4", lineHeight: "1.6" }}>{value}</div>

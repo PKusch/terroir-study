@@ -56,7 +56,7 @@ export const ConnectionChain = ({ region }) => {
             >
               <span style={{ fontSize: "18px", width: "28px", textAlign: "center" }}>{step.icon}</span>
               <div style={{ flex: 1 }}>
-                <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "2px" }}>
+                <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "2px" }}>
                   {step.label}
                 </div>
                 <div style={{ fontSize: "13px", color: "#E8E4D9" }}>{step.value}</div>
