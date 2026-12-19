@@ -91,7 +91,7 @@ export const VisualLearning = () => {
         </div>
       ) : (
         <>
-          <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69", marginBottom: "8px" }}>{round.page}</div>
+          <div style={{ fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69", marginBottom: "8px" }}>{round.page}</div>
           <section aria-label="Question" style={{ background: "#1E1E1E", border: "1px solid #3a3530", borderRadius: "10px", padding: "16px" }}>
             <div style={{ fontSize: "11px", color: "#a98d69", marginBottom: "6px" }}>Question {i + 1} of {round.questions.length} on this diagram</div>
             <div style={{ fontFamily: serif, fontSize: "19px", color: "#E8E4D9", lineHeight: 1.4, marginBottom: "12px" }}>{q.question}</div>

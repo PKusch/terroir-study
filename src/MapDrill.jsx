@@ -27,7 +27,7 @@ const green = "#7BC47B";
 const red = "#C47B7B";
 
 const card = { background: "#1E1E1E", border: "1px solid #3a3530", borderRadius: "10px", padding: "14px 16px" };
-const label = { fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: gold, marginBottom: "8px" };
+const label = { fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: gold, marginBottom: "8px" };
 const primaryButton = {
   padding: "12px", background: gold, color: "#1a1a1a", border: "none", borderRadius: "8px",
   fontSize: "13px", fontWeight: "600", cursor: "pointer", letterSpacing: "0.05em"
@@ -208,7 +208,7 @@ export const MapDrill = ({ onStudyRegion }) => {
         <div style={{ display: "flex", gap: "6px", marginBottom: "12px", flexWrap: "wrap" }}>
           {["All", ...Object.keys(COUNTRIES)].map((c) => (
             <button key={c} aria-pressed={country === c} onClick={() => setCountry(c)} style={{
-              padding: "6px 12px", borderRadius: "6px", fontSize: "10px", letterSpacing: "0.1em",
+              padding: "6px 12px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em",
               textTransform: "uppercase", cursor: "pointer",
               background: country === c ? gold : "transparent",
               color: country === c ? "#1a1a1a" : "#a98d69",
@@ -261,7 +261,7 @@ export const MapDrill = ({ onStudyRegion }) => {
                   color: "#D5D0C4", textAlign: "left", fontFamily: "inherit"
                 }}>
                   <span>{m.label}</span>
-                  <span style={{ color: "#a98d69", fontSize: "10px" }}>study →</span>
+                  <span style={{ color: "#a98d69", fontSize: "11px" }}>study →</span>
                 </button>
               ))}
             </div>
@@ -333,7 +333,7 @@ export const MapDrill = ({ onStudyRegion }) => {
       <div style={{ fontFamily: serif, fontSize: "17px", fontWeight: "600", color: "#E8E4D9", lineHeight: "1.5", marginBottom: "4px" }}>
         {prompt}
       </div>
-      <div style={{ fontSize: "10px", color: "#a98d69", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "10px" }}>
+      <div style={{ fontSize: "11px", color: "#a98d69", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "10px" }}>
         {drill === "place" ? "Zoomed map" : countryOf(regionKey)}
       </div>
 

@@ -215,7 +215,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
             onClick={() => chooseFilter(c)}
             aria-pressed={filter === c}
             style={{
-              padding: "4px 10px", borderRadius: "4px", fontSize: "10px", letterSpacing: "0.08em",
+              padding: "4px 10px", borderRadius: "4px", fontSize: "11px", letterSpacing: "0.08em",
               textTransform: "uppercase", cursor: "pointer", transition: "all 0.15s",
               background: filter === c ? "#C4A962" : "transparent",
               color: filter === c ? "#1a1a1a" : "#a98d69",
@@ -231,7 +231,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
           aria-pressed={dueOnly}
           title="Only the questions you got wrong recently or that are due to come round again"
           style={{
-            marginLeft: "auto", padding: "4px 10px", borderRadius: "4px", fontSize: "10px", letterSpacing: "0.08em",
+            marginLeft: "auto", padding: "4px 10px", borderRadius: "4px", fontSize: "11px", letterSpacing: "0.08em",
             textTransform: "uppercase", cursor: "pointer", transition: "all 0.15s",
             background: dueOnly ? "#7BC47B" : "transparent",
             color: dueOnly ? "#1a1a1a" : "#a98d69",
@@ -281,7 +281,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
         alignSelf: "flex-start",
         padding: "3px 10px",
         borderRadius: "4px",
-        fontSize: "10px",
+        fontSize: "11px",
         textTransform: "uppercase",
         letterSpacing: "0.1em",
         marginBottom: "10px",
@@ -376,7 +376,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
           <div role="status" style={{ fontSize: "13px", fontWeight: "600", marginBottom: "8px", color: selected === q.answer ? "#7BC47B" : "#C47B7B" }}>
             {selected === q.answer ? "Correct." : `Not quite. The answer is: ${q.options[q.answer]}`}
           </div>
-          <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
+          <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
             Why
           </div>
           <div style={{ fontSize: "13px", color: "#D5D0C4", lineHeight: "1.6" }}>
@@ -418,7 +418,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
           marginTop: "16px",
           border: "1px solid #3a3530"
         }}>
-          <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "8px" }}>
+          <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "8px" }}>
             Weak areas
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "5px" }}>
@@ -433,7 +433,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
                   color: "#D5D0C4", textAlign: "left", fontFamily: "inherit"
                 }}
               >
-                <span>{w.name} <span style={{ color: "#a98d69", fontSize: "10px" }}>· study →</span></span>
+                <span>{w.name} <span style={{ color: "#a98d69", fontSize: "11px" }}>· study →</span></span>
                 <span style={{ color: w.accuracy < 0.5 ? "#C47B7B" : "#B8B0A0" }}>
                   {w.correct} of {w.attempts} correct
                 </span>
@@ -444,7 +444,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
       )}
       {weakPics.length > 0 && (
         <div style={{ background: "#1E1E1E", borderRadius: "10px", padding: "12px 16px", marginTop: "12px", border: "1px solid #3a3530" }}>
-          <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "8px" }}>
+          <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "8px" }}>
             Diagrams to look at again
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "5px" }}>

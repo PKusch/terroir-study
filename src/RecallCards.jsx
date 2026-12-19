@@ -86,7 +86,7 @@ export const RecallCards = () => {
         </div>
       ) : (
         <div style={{ background: "#1f1c18", border: "1px solid #2a2520", borderRadius: "10px", padding: "18px 20px" }}>
-          <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69" }}>{card.page}</div>
+          <div style={{ fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69" }}>{card.page}</div>
           <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "26px", color: "#E8E4D9", margin: "4px 0 10px" }}>{card.title}</div>
           {!shown ? (
             <>

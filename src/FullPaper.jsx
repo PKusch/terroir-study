@@ -203,7 +203,7 @@ export const FullPaper = () => {
       </div>
 
       <div style={card}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69", marginBottom: "8px" }}>Multiple choice by part of the syllabus</div>
+        <div style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69", marginBottom: "8px" }}>Multiple choice by part of the syllabus</div>
         <ScoreRows rows={mcqResult.byOutcome.map((o) => ({ key: o.id, name: o.label, correct: o.correct, total: o.total }))} />
       </div>
 
@@ -217,7 +217,7 @@ export const FullPaper = () => {
               <div style={{ fontSize: "13px", color: "#B8B0A0", lineHeight: 1.5, whiteSpace: "pre-wrap", borderLeft: "2px solid #3a3530", paddingLeft: "10px", margin: "0 0 8px" }}>
                 {writtenAnswers[`${n}-${p.letter}`]?.trim() || <em style={{ color: "#8e8479" }}>No answer written.</em>}
               </div>
-              <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69", marginBottom: "6px" }}>Model answer: any {p.marks} of these points</div>
+              <div style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69", marginBottom: "6px" }}>Model answer: any {p.marks} of these points</div>
               <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                 {p.points.map((pt, i) => (
                   <li key={i} style={{ marginBottom: "6px" }}>

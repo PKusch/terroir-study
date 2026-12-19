@@ -39,7 +39,7 @@ const SIZE_NAMES = { 10: "Quick", 25: "Half paper", 50: "Full paper" };
 const minutesFor = (n) => Math.round((n * SECONDS_PER_QUESTION) / 60);
 
 const card = { background: "#1E1E1E", border: "1px solid #3a3530", borderRadius: "10px", padding: "14px 16px" };
-const label = { fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: gold, marginBottom: "8px" };
+const label = { fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: gold, marginBottom: "8px" };
 const primaryButton = {
   padding: "12px", background: gold, color: "#1a1a1a", border: "none", borderRadius: "8px",
   fontSize: "13px", fontWeight: "600", cursor: "pointer", letterSpacing: "0.05em"
@@ -210,7 +210,7 @@ const ChoiceExam = ({ active = true }) => {
         {!fixed && <div style={{ display: "flex", gap: "6px", marginBottom: "12px", flexWrap: "wrap" }}>
           {["All", ...Object.keys(COUNTRIES), ...TOPICS].map((c) => (
             <button key={c} aria-pressed={country === c} onClick={() => setCountry(c)} style={{
-              padding: "6px 12px", borderRadius: "6px", fontSize: "10px", letterSpacing: "0.1em",
+              padding: "6px 12px", borderRadius: "6px", fontSize: "11px", letterSpacing: "0.1em",
               textTransform: "uppercase", cursor: "pointer",
               background: country === c ? gold : "transparent",
               color: country === c ? "#1a1a1a" : "#a98d69",

@@ -29,7 +29,7 @@ export const StudyPlan = ({ days, unseen, now = Date.now() }) => {
 
   return (
     <div style={{ background: "#1E1E1E", borderRadius: "10px", padding: "12px 16px", marginTop: "16px", border: "1px solid #3a3530" }}>
-      <div style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: gold, marginBottom: "8px" }}>Study plan</div>
+      <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: gold, marginBottom: "8px" }}>Study plan</div>
       <div style={{ fontSize: "13px", color: "#D5D0C4", lineHeight: 1.6 }}>
         {s.days > 0
           ? <>{s.days} day{s.days === 1 ? "" : "s"} in a row{s.today ? "" : " (answer a question today to keep it going)"}.</>

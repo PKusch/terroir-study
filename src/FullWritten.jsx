@@ -7,7 +7,7 @@ const serif = "'Cormorant Garamond', Georgia, serif";
 const gold = "#C4A962";
 const card = { background: "#1f1c18", border: "1px solid #2a2520", borderRadius: "8px", padding: "14px 16px", marginBottom: "12px" };
 const pill = (on) => ({
-  padding: "4px 10px", borderRadius: "4px", fontSize: "10px", letterSpacing: "0.08em",
+  padding: "4px 10px", borderRadius: "4px", fontSize: "11px", letterSpacing: "0.08em",
   textTransform: "uppercase", cursor: "pointer",
   background: on ? gold : "transparent", color: on ? "#1a1a1a" : "#a98d69",
   border: on ? "none" : "1px solid #2a2520", fontWeight: on ? "600" : "400"
@@ -66,7 +66,7 @@ export const FullWritten = ({ onStudyRegion }) => {
       </div>
 
       <div style={card}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69" }}>
+        <div style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69" }}>
           {countryOf(q.regionKey)} · Question ({TOTAL} marks)
         </div>
         <h3 style={{ fontFamily: serif, fontSize: "22px", color: "#E8E4D9", margin: "6px 0 4px", fontWeight: 600 }}>{q.name}</h3>
@@ -100,7 +100,7 @@ export const FullWritten = ({ onStudyRegion }) => {
 
           {shown && (
             <div style={{ marginTop: "10px", borderTop: "1px solid #2a2520", paddingTop: "10px" }}>
-              <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69", marginBottom: "8px" }}>
+              <div style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69", marginBottom: "8px" }}>
                 Model answer: any {p.marks} of these points
               </div>
               <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
