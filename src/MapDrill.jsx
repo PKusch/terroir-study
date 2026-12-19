@@ -3,6 +3,7 @@ import { REGIONS, COUNTRIES } from "./data/regions.js";
 import { MAPS } from "./maps.jsx";
 import { countryOf, pathFor } from "./data/projections.js";
 import { quizShortcut } from "./shortcuts.js";
+import { readable } from "./readable.js";
 import {
   DRILLS,
   ROUND_LENGTH,
@@ -318,9 +319,9 @@ export const MapDrill = ({ onStudyRegion }) => {
   }
 
   const prompt =
-    drill === "find" ? (<>Click <strong style={{ color: region.color }}>{region.name}</strong> on the map</>)
+    drill === "find" ? (<>Click <strong style={{ color: readable(region.color) }}>{region.name}</strong> on the map</>)
     : drill === "name" || drill === "recall" ? "Which region is lit up?"
-    : (<>Click where <strong style={{ color: region.color }}>{item.name}</strong> is, in {region.name}</>);
+    : (<>Click where <strong style={{ color: readable(region.color) }}>{item.name}</strong> is, in {region.name}</>);
 
   return (
     <div>
