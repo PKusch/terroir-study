@@ -37,11 +37,11 @@ export const Clarify = () => (
     </svg>
     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "8px", marginTop: "8px", fontSize: "13px" }}>
       <div style={{ background: "#151310", borderRadius: "6px", padding: "8px 10px", color: ink.text }}>
-        <span style={{ color: ink.label, fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>Tartrate crystals</span>
+        <span style={{ color: ink.label, fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>Tartrate crystals</span>
         Chill the wine to near freezing before bottling and the crystals form in the tank, not later in the bottle. They are harmless, but customers may mistake them for glass.
       </div>
       <div style={{ background: "#151310", borderRadius: "6px", padding: "8px 10px", color: ink.text }}>
-        <span style={{ color: ink.label, fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>Protein haze</span>
+        <span style={{ color: ink.label, fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>Protein haze</span>
         Some whites go hazy if they get warm. Fining with bentonite, a clay, removes the proteins that cause it.
       </div>
     </div>

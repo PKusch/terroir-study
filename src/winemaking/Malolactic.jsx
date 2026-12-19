@@ -43,7 +43,7 @@ export const Malolactic = () => {
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "8px", marginTop: "8px", fontSize: "13px" }}>
         {[["Acidity", after ? "lower" : "higher"], ["Feel", after ? "softer, rounder" : "sharper, crisper"], ["Flavour", after ? "can add butter (diacetyl)" : "fresh fruit"]].map(([k, v]) => (
           <div key={k} style={{ background: "#151310", borderRadius: "6px", padding: "8px 10px", color: ink.text }}>
-            <span style={{ color: ink.label, fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>{k}</span>{v}
+            <span style={{ color: ink.label, fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>{k}</span>{v}
           </div>
         ))}
       </div>

@@ -92,7 +92,7 @@ export const PrinciplesPanel = ({ onMode, onQuizTopic }) => {
       )}
 
       <div style={{ ...card, marginTop: "14px" }}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69", marginBottom: "6px" }}>Sources</div>
+        <div style={{ fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a98d69", marginBottom: "6px" }}>Sources</div>
         <ul style={{ margin: 0, paddingLeft: "18px", fontSize: "12px", lineHeight: 1.7 }}>
           {topic.sources.map((src) => (
             <li key={src.url}><a href={src.url} target="_blank" rel="noreferrer" style={{ color: gold }}>{src.title}</a></li>

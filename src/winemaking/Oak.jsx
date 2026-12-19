@@ -52,7 +52,7 @@ export const Oak = () => {
           ["Where the oak is from", "American oak is sweeter, with more vanilla and coconut; French oak gives silkier tannins, spice and toasted almond."]
         ].map(([k, v]) => (
           <div key={k} style={{ background: "#151310", borderRadius: "6px", padding: "8px 10px", color: ink.text }}>
-            <span style={{ color: ink.label, fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>{k}</span>{v}
+            <span style={{ color: ink.label, fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>{k}</span>{v}
           </div>
         ))}
       </div>

@@ -38,7 +38,7 @@ export const Label = () => {
         </svg>
         <div aria-live="polite">
           <div style={{ display: "flex", gap: "8px", alignItems: "center", marginBottom: "6px" }}>
-            <span style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", padding: "2px 8px", borderRadius: "10px",
+            <span style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", padding: "2px 8px", borderRadius: "10px",
               background: item.kind === "must" ? "#7E2F4E" : "#3a3530", color: "#fff" }}>{item.kind === "must" ? "Compulsory" : "Optional"}</span>
             <strong style={{ color: gold, fontSize: "16px" }}>{item.name}</strong>
           </div>

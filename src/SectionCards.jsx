@@ -40,7 +40,7 @@ export const SectionCards = ({ topic }) => {
               </ul>
               {v.see?.length > 0 && (
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "5px", marginTop: "8px", alignItems: "center" }}>
-                  <span style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69" }}>See it</span>
+                  <span style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69" }}>See it</span>
                   {v.see.map((t) => (
                     <button key={t} onClick={() => jump(t)} style={{ background: "none", border: "1px solid #3a3530", color: gold, padding: "2px 8px", borderRadius: "10px", fontSize: "11px", cursor: "pointer" }}>{t} ↑</button>
                   ))}

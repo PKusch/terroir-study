@@ -42,7 +42,7 @@ export const TellApart = () => {
       </p>
 
       <div style={card}>
-        <div style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69", marginBottom: "6px" }}>A {cl.colour} wine</div>
+        <div style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69", marginBottom: "6px" }}>A {cl.colour} wine</div>
         <div style={{ fontSize: "14px", color: "#E8E4D9", lineHeight: 1.7 }}>
           Body {bodyWord(cl.body)} · acidity {level(cl.acidity)}{cl.tannin ? ` · tannin ${level(cl.tannin)}` : ""}
         </div>

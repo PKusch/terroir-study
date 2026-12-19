@@ -35,7 +35,7 @@ export const WeekOfUnits = () => {
           <div key={d} style={{ background: perDay[i] ? "#151310" : "#7BC47B18", border: `1px solid ${perDay[i] ? "#2a2520" : "#7BC47B66"}`, borderRadius: "6px", padding: "6px 2px", textAlign: "center", minHeight: "70px" }}>
             <div style={{ fontSize: "11px", color: ink.label }}>{d}</div>
             <div aria-hidden="true" style={{ fontSize: "18px", lineHeight: 1.3 }}>{perDay[i] ? "🍷".repeat(perDay[i]) : ""}</div>
-            {!perDay[i] && <div style={{ fontSize: "10px", color: "#9fd89f" }}>drink-free</div>}
+            {!perDay[i] && <div style={{ fontSize: "11px", color: "#9fd89f" }}>drink-free</div>}
           </div>
         ))}
       </div>

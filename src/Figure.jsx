@@ -19,13 +19,13 @@ export const Figure = ({ title, idea, remember, source, children }) => (
     {children}
     {remember && (
       <figcaption style={{ marginTop: "10px", fontSize: "13px", color: ink.text, lineHeight: 1.55, borderLeft: `2px solid ${gold}`, paddingLeft: "10px" }}>
-        <span style={{ fontSize: "10px", letterSpacing: "0.12em", textTransform: "uppercase", color: gold, display: "block" }}>Remember</span>
+        <span style={{ fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: gold, display: "block" }}>Remember</span>
         {remember}
       </figcaption>
     )}
     {regionsFor(title).length > 0 && (
       <div style={{ display: "flex", flexWrap: "wrap", gap: "5px", alignItems: "center", marginTop: "8px" }}>
-        <span style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: ink.label }}>See it in</span>
+        <span style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: ink.label }}>See it in</span>
         {regionsFor(title).map((k) => (
           <a key={k} href={`#explore/${k}`} style={{ border: "1px solid #3a3530", color: gold, padding: "2px 9px", borderRadius: "10px", fontSize: "11px", textDecoration: "none" }}>{REGIONS[k]?.name ?? k} →</a>
         ))}

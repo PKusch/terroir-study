@@ -57,7 +57,7 @@ export const Ripeness = () => {
         </div>
       </div>
       <div style={{ background: "#151310", borderRadius: "6px", padding: "8px 10px", color: ink.text, marginTop: "10px", fontSize: "13px" }}>
-        <span style={{ color: ink.label, fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>Flavour</span>{b.fruit}
+        <span style={{ color: ink.label, fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", display: "block" }}>Flavour</span>{b.fruit}
       </div>
       <p style={{ fontSize: "11px", color: ink.faint, margin: "6px 0 0" }}>The bars show the direction of change, not measurements. Grape variety, winemaking and the year all move the result.</p>
     </Figure>

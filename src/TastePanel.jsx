@@ -160,7 +160,7 @@ const TasteExercise = ({ region, onRegion }) => {
   };
 
   const sectionLabel = {
-    fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962"
+    fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962"
   };
 
   return (
@@ -195,7 +195,7 @@ const TasteExercise = ({ region, onRegion }) => {
         alignSelf: "flex-start",
         padding: "3px 10px",
         borderRadius: "4px",
-        fontSize: "10px",
+        fontSize: "11px",
         textTransform: "uppercase",
         letterSpacing: "0.1em",
         marginBottom: "10px",

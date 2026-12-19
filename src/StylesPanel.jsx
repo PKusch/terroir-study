@@ -52,7 +52,7 @@ export const StylesPanel = ({ onStudyRegion }) => {
             <dl style={{ margin: 0 }}>
               {Object.entries(item.rows).map(([k, v]) => (
                 <div key={k} style={{ marginBottom: "8px" }}>
-                  <dt style={{ fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69" }}>{k}</dt>
+                  <dt style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a98d69" }}>{k}</dt>
                   <dd style={{ margin: "2px 0 0", fontSize: "13px", lineHeight: 1.5, color: "#D5D0C4" }}>{v}</dd>
                 </div>
               ))}
