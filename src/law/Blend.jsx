@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { varietyLabels } from "./logic.js";
 import { Figure, Choice, gold, ink } from "../Figure.jsx";
+import { inkOn } from "../readable.js";
 
 // Build a three-grape blend and see what each market lets the label say.
 const GRAPES = ["Cabernet Sauvignon", "Merlot", "Cabernet Franc"];
@@ -39,7 +40,7 @@ export const Blend = () => {
         ))}
       </div>
       <div aria-hidden="true" style={{ display: "flex", height: "26px", borderRadius: "6px", overflow: "hidden", marginBottom: "8px" }}>
-        {mix.map((p, i) => p > 0 && <div key={i} style={{ width: `${p}%`, background: colours[i], color: "#fff", fontSize: "11px", display: "flex", alignItems: "center", justifyContent: "center", transition: "width 0.2s" }}>{p >= 8 ? `${p}%` : ""}</div>)}
+        {mix.map((p, i) => p > 0 && <div key={i} style={{ width: `${p}%`, background: colours[i], color: inkOn(colours[i]), fontSize: "11px", display: "flex", alignItems: "center", justifyContent: "center", transition: "width 0.2s" }}>{p >= 8 ? `${p}%` : ""}</div>)}
       </div>
       {GRAPES.map((g, i) => (
         <div key={g} style={{ display: "grid", gridTemplateColumns: "minmax(0, 150px) 1fr 44px", gap: "8px", alignItems: "center" }}>
