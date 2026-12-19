@@ -212,4 +212,10 @@ g[role="button"]:focus-visible {
   main input[type="range"] {
     min-height: 32px;
   }
+  main .pill-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    box-sizing: border-box;
+  }
 }
