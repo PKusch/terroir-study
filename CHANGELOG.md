@@ -6,6 +6,14 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 20 December
+- **Fixed: map questions in the quiz.** Since 19 September, answering any of the quiz's 101 map questions left the whole app blank until it was reloaded. They work again, and a test now answers every question in the bank, right and wrong.
+- **A broken screen no longer takes the app down:** it shows a message and a Try again button, and the other tabs keep working.
+- **Map questions:** once you answer, the right region lights up on the map. You can also choose the region by name from a list, so no mouse is needed.
+- **Right and wrong no longer rest on colour alone:** ticks and crosses mark the answers in the quiz, Map drill, Tell them apart, Visual learning and Describe a wine.
+- **Mock exam:** it says when five minutes and one minute are left, and handing in takes you to your result.
+- **Moving on:** in Tell them apart, Spot the errors and Visual learning, Enter goes to the next one after you answer.
+
 ### 19 December
 - **Easier to read:** region names were drawn in their map colour, and 49 of the 77 were too dark on the dark page, Bordeaux and Burgundy among them. Each is now lightened until it can be read. The Ruby Port heading, the grape percentages and the tan labels are clearer too, and no text on the page is smaller than 11px.
 - **Easier to tap:** on a touch screen, buttons, menus, sliders and link pills are now tall enough for a finger. With a mouse they keep their compact size.
