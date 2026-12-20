@@ -94,7 +94,7 @@ export const RecallCards = () => {
           <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "26px", color: "#E8E4D9", margin: "4px 0 10px" }}>{card.title}</div>
           {!shown ? (
             <>
-              <p style={{ fontSize: "13px", color: "#B8B0A0", margin: "0 0 14px" }}>What is the line to remember? Say it to yourself, then check. (Keys: Space to show, then 1 if you knew it, 2 if not.)</p>
+              <p style={{ fontSize: "13px", color: "#B8B0A0", margin: "0 0 14px" }}>What is the line to remember? Say it to yourself, then check.<span className="key-hint"> (Keys: Space to show, then 1 if you knew it, 2 if not.)</span></p>
               <button onClick={() => setShown(true)} style={btn(true)}>Show the line</button>
             </>
           ) : (
