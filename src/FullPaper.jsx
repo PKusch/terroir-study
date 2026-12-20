@@ -93,6 +93,10 @@ export const FullPaper = () => {
   const verdict = judgePaper({ mcqCorrect: mcqResult.correct, mcqTotal: mcqResult.total, writtenGot });
   const answered = mcqAnswers.filter((a) => Number.isInteger(a)).length;
 
+  // Multiple-choice questions and written parts with nothing in them.
+  const blank = paper.mcq.entries.length - answered
+    + paper.written.reduce((a, wq, n) => a + wq.parts.filter((p) => !writtenAnswers[`${n}-${p.letter}`]?.trim()).length, 0);
+
   const clock = (
     <div style={{ position: "sticky", top: 0, zIndex: 2, background: "#141210", borderBottom: "1px solid #2a2520", padding: "8px 0", marginBottom: "12px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
       <span style={{ fontSize: "12px", color: "#a98d69" }}>
@@ -171,7 +175,7 @@ export const FullPaper = () => {
         ))}
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           <button onClick={() => { setPhase("mcq"); window.scrollTo?.(0, 0); }} style={button}>← Back to the multiple choice</button>
-          <button onClick={clickHandIn} style={primary}>{handInArmed ? "Sure? Press again to hand in" : "Hand in the paper"}</button>
+          <button onClick={clickHandIn} style={primary}>{handInArmed ? `${blank ? `${blank} left blank. ` : ""}Press again to hand in` : "Hand in the paper"}</button>
         </div>
       </div>
     );
