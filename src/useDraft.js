@@ -9,10 +9,10 @@ export function useDraft(name, start) {
     if (!drafts.has(name)) drafts.set(name, typeof start === "function" ? start() : start);
     return drafts.get(name);
   });
-  const set = (next) => setValue((prev) => {
-    const now = typeof next === "function" ? next(prev) : next;
+  const set = (next) => {
+    const now = typeof next === "function" ? next(drafts.get(name)) : next;
     drafts.set(name, now);
-    return now;
-  });
+    setValue(() => now);
+  };
   return [value, set];
 }
