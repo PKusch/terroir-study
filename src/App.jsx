@@ -169,7 +169,7 @@ export default function WsetStudyApp() {
 
   return (
     <>
-    <Suspense fallback={null}><PrintSheet regionKey={activeRegion} /></Suspense>
+    <SafetyNet><Suspense fallback={null}><PrintSheet regionKey={activeRegion} /></Suspense></SafetyNet>
     <div className="screen" style={{
       minHeight: "100vh",
       background: "#141212",
@@ -290,6 +290,7 @@ export default function WsetStudyApp() {
           justifyContent: "center"
         }}>
           <div style={{ width: "100%", maxWidth: "400px" }}>
+            <SafetyNet key={`${mode}-${mapCountry}-${showDetail}`}>
             {showDetail ? (
               <Suspense fallback={null}><DetailMap regionKey={activeRegion} /></Suspense>
             ) : (
@@ -302,6 +303,7 @@ export default function WsetStudyApp() {
               />
               </Suspense>
             )}
+            </SafetyNet>
           </div>
         </div>
 
@@ -384,7 +386,7 @@ export default function WsetStudyApp() {
           </Suspense>
         </div>
       </main>
-      <Suspense fallback={null}><BackupPanel onRestored={() => setRestored((n) => n + 1)} /></Suspense>
+      <SafetyNet><Suspense fallback={null}><BackupPanel onRestored={() => setRestored((n) => n + 1)} /></Suspense></SafetyNet>
     </div>
   
     </>

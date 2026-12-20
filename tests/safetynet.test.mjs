@@ -15,3 +15,8 @@ test("a broken screen is caught, and the mock exam is kept out of the part that 
   assert.ok(!inside.includes("<MockExam"));
   assert.match(app, /<SafetyNet><MockExam/);
 });
+
+test("the map, the print sheet and the progress panel each have a net of their own", () => {
+  const before = (what) => app.lastIndexOf("<SafetyNet", app.indexOf(what)) > app.lastIndexOf("</SafetyNet>", app.indexOf(what));
+  for (const what of ["<CountryMap", "<DetailMap", "<PrintSheet", "<BackupPanel"]) assert.ok(before(what), what);
+});
