@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, useMemo } from "react";
 import { withShuffledOptions } from "./random.js";
 import { quizShortcut } from "./shortcuts.js";
 import { useTwoStep } from "./useTwoStep.js";
-import { REGIONS, COUNTRIES } from "./data/regions.js";
+import { REGIONS, COUNTRIES, countryOf } from "./data/regions.js";
 import { loadDays, markStudied } from "./studyplan.js";
 import { StudyPlan } from "./StudyPlan.jsx";
 import { QUIZ_QUESTIONS } from "./data/quiz.js";
@@ -106,11 +106,21 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
     setStudyDays(markStudied());
   };
 
+  // A map question is answered by a click on the map or, for anyone who cannot
+  // use the map, by name from a list of the same regions.
+  const mapChoices = isMapQ
+    ? [...COUNTRIES[countryOf(q.answer)]].sort((x, y) => REGIONS[x].name.localeCompare(REGIONS[y].name))
+    : [];
+  const answerOnMap = (key) => {
+    if (showAnswer || !key) return;
+    setMapAnswer(key);
+    recordResult(key === q.answer);
+  };
+
   // Handle map clicks from parent
   useEffect(() => {
     if (mapClick && isMapQ && !showAnswer) {
-      setMapAnswer(mapClick);
-      recordResult(mapClick === q.answer);
+      answerOnMap(mapClick);
       clearMapClick();
     } else if (mapClick) {
       clearMapClick();
@@ -336,6 +346,16 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
               : "👆 Click a region on the map above"
             }
           </div>
+          {!showAnswer && (
+            <label style={{ display: "flex", alignItems: "center", gap: "8px", marginTop: "8px", fontSize: "12px", color: "#a98d69" }}>
+              Or choose it by name
+              <select name="map-answer" aria-label="Choose the region by name" value="" onChange={(e) => answerOnMap(e.target.value)}
+                style={{ flex: 1, background: "#1E1E1E", color: "#E8E4D9", border: "1px solid #3a3530", borderRadius: "6px", padding: "8px", fontSize: "13px" }}>
+                <option value="">Pick a region…</option>
+                {mapChoices.map((k) => <option key={k} value={k}>{REGIONS[k].name}</option>)}
+              </select>
+            </label>
+          )}
         </div>
       ) : (
         <div style={{ display: "flex", flexDirection: "column", gap: "8px", marginBottom: "16px" }}>

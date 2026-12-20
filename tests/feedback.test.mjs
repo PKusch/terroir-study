@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { quizFeedback } from "../src/feedback.js";
 import { QUIZ_QUESTIONS } from "../src/data/quiz.js";
-import { REGIONS } from "../src/data/regions.js";
+import { REGIONS, COUNTRIES, countryOf } from "../src/data/regions.js";
 
 // Answering a map question once blanked the whole app: the line above the
 // explanation looked for the right option in a list map questions do not have.
@@ -23,4 +23,11 @@ test("the quiz screen takes its answer line from here, not from the options", ()
   const quiz = readFileSync(new URL("../src/QuizMode.jsx", import.meta.url), "utf8");
   assert.match(quiz, /quizFeedback\(q, \{ selected, mapAnswer \}, REGIONS\)/);
   assert.doesNotMatch(quiz, /q\.options\[q\.answer\]/);
+});
+
+test("a map question can be answered from a list: its region is always on it", () => {
+  for (const q of QUIZ_QUESTIONS.filter((x) => x.type === "map"))
+    assert.ok(COUNTRIES[countryOf(q.answer)]?.includes(q.answer), q.id);
+  const quiz = readFileSync(new URL("../src/QuizMode.jsx", import.meta.url), "utf8");
+  assert.match(quiz, /Or choose it by name/);
 });
