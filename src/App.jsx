@@ -352,7 +352,7 @@ export default function WsetStudyApp() {
         )}
 
         {/* Content Panel */}
-        <div key={restored} className="content-panel" style={{ padding: "16px 20px 40px" }}>
+        <div className="content-panel" style={{ padding: "16px 20px 40px" }}>
           <Suspense fallback={<p style={{ color: "#a98d69", fontSize: "13px" }}>Loading…</p>}>
           {/* Always mounted, so a paper in progress and its clock survive a trip to another tab */}
           {examSeen && (
@@ -360,7 +360,7 @@ export default function WsetStudyApp() {
               <SafetyNet><MockExam active={mode === "exam"} /></SafetyNet>
             </div>
           )}
-          <SafetyNet key={mode}>
+          <SafetyNet key={`${mode}-${restored}`}>
           {mode === "home" && <HomePage onCountry={(c) => { setCountry(c); setActiveRegion(COUNTRIES[c][0]); setZoomed(false); setMode("explore"); }} onRegion={studyRegion} onMode={openTab} />}
           {mode === "principles" && <PrinciplesPanel onMode={setMode} onQuizTopic={quizTopic} />}
           {mode === "explore" && <ExplorePanel region={activeRegion} />}
