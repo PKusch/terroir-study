@@ -7,6 +7,11 @@ is summed up in the README's roadmap.
 ## December 2026
 
 ### 20 December
+- **Written answers are kept:** what you typed is still there after a trip to another tab, and moving on from an unfinished answer takes a second press. Before, both wiped it without asking. Closing or reloading the page still clears it.
+- **Full theory paper:** it says when ten minutes and two minutes are left, and how much is blank when you hand in. Missed questions now link to their diagram.
+- **A paper in progress is safer:** the browser asks before closing the page, and restoring a progress file no longer throws the paper away.
+- **When a download fails,** the app says so and, on a screen or map, offers a reload. The map, print sheet and progress panel can now fail without blanking the app.
+- **Revision cards:** an empty set of weak diagrams says when one will appear, and the keyboard hint no longer shows on touch screens.
 - **Fixed: map questions in the quiz.** Since 19 September, answering any of the quiz's 101 map questions left the whole app blank until it was reloaded. They work again, and a test now answers every question in the bank, right and wrong.
 - **A broken screen no longer takes the app down:** it shows a message and a Try again button, and the other tabs keep working.
 - **Map questions:** once you answer, the right region lights up on the map. You can also choose the region by name from a list, so no mouse is needed.
