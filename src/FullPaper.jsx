@@ -6,6 +6,7 @@ import { scoreExam, shownOptions, formatClock } from "./mockexam.js";
 import { buildFullPaper, judgePaper, PAPER_SECONDS, WRITTEN_TOTAL } from "./fullpaper.js";
 import { useTwoStep } from "./useTwoStep.js";
 import { SourceNote } from "./SourceNote.jsx";
+import { DiagramLinks } from "./DiagramLinks.jsx";
 import { ScoreRows } from "./ScoreRows.jsx";
 
 const serif = "'Cormorant Garamond', Georgia, serif";
@@ -252,6 +253,7 @@ export const FullPaper = () => {
               <div style={{ fontSize: "13px", color: "#7BC47B", marginBottom: "6px" }}>Right answer: {m.correctAnswer}</div>
               <div style={{ fontSize: "13px", color: "#B8B0A0", lineHeight: 1.5 }}>{m.explanation}</div>
               <SourceNote note={m.sourceNote} />
+              <DiagramLinks question={m} region={m.region} />
             </div>
           ))}
         </>
