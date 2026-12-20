@@ -324,6 +324,11 @@ const ChoiceExam = ({ active = true }) => {
         </div>
       </div>
 
+      {/* Said once at five minutes and once at one, so the end never comes as a surprise. */}
+      <div role="status" style={{ fontSize: "12px", color: "#C47B7B", marginBottom: low ? "10px" : 0 }}>
+        {remaining <= 60 ? "Less than a minute left." : low ? "Less than five minutes left." : ""}
+      </div>
+
       <div style={{ fontFamily: serif, fontSize: "16px", fontWeight: "600", color: "#E8E4D9", lineHeight: "1.6", marginBottom: "14px" }}>
         {q.question}
       </div>
