@@ -11,3 +11,7 @@ test("a written answer outlives a trip to another tab", () => {
     assert.doesNotMatch(src(f), /useState/, f);
   }
 });
+
+test("moving on from an unfinished written answer takes a second press", () => {
+  for (const f of ["WrittenPractice.jsx", "FullWritten.jsx"]) assert.match(src(f), /onClick=\{writing \? clickNext/, f);
+});

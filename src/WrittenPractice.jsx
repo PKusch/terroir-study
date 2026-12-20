@@ -1,4 +1,5 @@
 import { useDraft } from "./useDraft.js";
+import { useTwoStep } from "./useTwoStep.js";
 import { COUNTRIES, REGIONS, countryOf } from "./data/regions.js";
 import { COMMAND_WORDS, KINDS, randomWritten, selfScore, wordCount } from "./written.js";
 import { FullWritten } from "./FullWritten.jsx";
@@ -34,8 +35,12 @@ const OneQuestion = ({ onStudyRegion }) => {
     setShown(false);
     setTicked(new Set());
   };
-  const choose = (c) => { setCountry(c); next(c); };
-  const chooseKind = (k) => { setKind(k); next(country, k); };
+  // With an answer on the page, a new choice waits for the next question, and
+  // moving on takes a second press, so nothing typed is lost by a stray tap.
+  const writing = answer.trim() !== "" && !shown;
+  const choose = (c) => { setCountry(c); if (!writing) next(c); };
+  const chooseKind = (k) => { setKind(k); if (!writing) next(country, k); };
+  const [nextArmed, clickNext] = useTwoStep(() => next());
   const KIND_LABELS = { all: "Any question", terroir: "Climate & soils", making: "Growing & making", style: "Styles", quality: "Quality levels" };
   const toggle = (i) => setTicked((t) => { const n = new Set(t); n.has(i) ? n.delete(i) : n.add(i); return n; });
 
@@ -88,7 +93,7 @@ const OneQuestion = ({ onStudyRegion }) => {
         <div style={{ fontSize: "11px", color: "#a98d69", marginTop: "4px" }}>{wordCount(answer)} words</div>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginTop: "10px" }}>
           {!shown && <button onClick={() => setShown(true)} style={{ ...button, borderColor: gold, color: gold }}>Show the points</button>}
-          <button onClick={() => next()} style={button}>Another question</button>
+          <button onClick={writing ? clickNext : () => next()} style={button}>{nextArmed && writing ? "Press again to drop this answer" : "Another question"}</button>
           <button onClick={() => onStudyRegion(q.regionKey)} style={button}>Study {REGIONS[q.regionKey].name} →</button>
         </div>
       </div>

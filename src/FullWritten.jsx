@@ -1,4 +1,5 @@
 import { useDraft } from "./useDraft.js";
+import { useTwoStep } from "./useTwoStep.js";
 import { COUNTRIES, REGIONS, countryOf } from "./data/regions.js";
 import { COMMAND_WORDS, wordCount } from "./written.js";
 import { TOTAL, fullRegions, randomFull, scoreFull } from "./fullwritten.js";
@@ -37,7 +38,11 @@ export const FullWritten = ({ onStudyRegion }) => {
     setShown(false);
     setTicked([]);
   };
-  const choose = (c) => { setCountry(c); next(c); };
+  // With something written, a new country waits for the next question, and
+  // moving on takes a second press, so nothing typed is lost by a stray tap.
+  const writing = !shown && Object.values(answers).some((a) => a.trim() !== "");
+  const choose = (c) => { setCountry(c); if (!writing) next(c); };
+  const [nextArmed, clickNext] = useTwoStep(() => next());
   const toggle = (part, i) => setTicked((t) => {
     const copy = q.parts.map((_, j) => new Set(t[j] ?? []));
     copy[part].has(i) ? copy[part].delete(i) : copy[part].add(i);
@@ -127,7 +132,7 @@ export const FullWritten = ({ onStudyRegion }) => {
 
       <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
         {!shown && <button onClick={() => setShown(true)} style={{ ...button, borderColor: gold, color: gold }}>Show the model answer</button>}
-        <button onClick={() => next()} style={button}>Another question</button>
+        <button onClick={writing ? clickNext : () => next()} style={button}>{nextArmed && writing ? "Press again to drop your answers" : "Another question"}</button>
         <button onClick={() => onStudyRegion(q.regionKey)} style={button}>Study {q.name} →</button>
       </div>
     </div>
