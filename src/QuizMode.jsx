@@ -23,6 +23,7 @@ import {
 import { DiagramLinks } from "./DiagramLinks.jsx";
 import { SourceNote } from "./SourceNote.jsx";
 import { quizFeedback } from "./feedback.js";
+import { AnswerMark } from "./AnswerMark.jsx";
 import { weakDiagrams, diagramsFor } from "./data/questionDiagrams.js";
 
 // Every country and topic the quiz can be limited to.
@@ -353,6 +354,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
                   transition: "all 0.2s"
                 }}
               >
+                <AnswerMark right={showAnswer && i === q.answer} wrong={showAnswer && i === selected && i !== q.answer} />
                 {opt}
               </button>
             );
