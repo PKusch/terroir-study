@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { GRAPES } from "./data/grapes.js";
 import { buildPairQuestion, compare } from "./lookalike.js";
 import { AnswerMark } from "./AnswerMark.jsx";
@@ -33,6 +33,13 @@ export const TellApart = () => {
     setQ((prev) => buildPairQuestion(Math.random, prev.first));
     setPicked(null);
   };
+
+  // After an answer, focus goes to the next button, so Enter or Space moves on
+  // and a screen reader is not left on a button that no longer works.
+  const nextButton = useRef(null);
+  useEffect(() => {
+    if (answered) nextButton.current?.focus({ preventScroll: true });
+  }, [answered]);
 
   const cl = q.clue;
   return (
@@ -111,7 +118,7 @@ export const TellApart = () => {
 
       <div style={{ display: "flex", gap: "10px", alignItems: "center", flexWrap: "wrap", marginTop: "8px" }}>
         {answered && (
-          <button onClick={next} style={{ padding: "10px 18px", background: gold, color: "#1a1a1a", border: "none", borderRadius: "8px", fontSize: "13px", fontWeight: 600, cursor: "pointer" }}>
+          <button ref={nextButton} onClick={next} style={{ padding: "10px 18px", background: gold, color: "#1a1a1a", border: "none", borderRadius: "8px", fontSize: "13px", fontWeight: 600, cursor: "pointer" }}>
             Next pair →
           </button>
         )}

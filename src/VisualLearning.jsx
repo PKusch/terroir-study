@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { QUIZ_QUESTIONS } from "./data/quiz.js";
 import { DIAGRAMS } from "./data/diagramRegistry.js";
 import { rememberFor } from "./data/rememberLookup.js";
@@ -46,6 +46,13 @@ export const VisualLearning = () => {
 
   const round = rounds[r];
   const q = useMemo(() => (round ? withShuffledOptions(round.questions[i]) : null), [round, i]);
+
+  // After an answer, focus goes to the next button, so Enter or Space moves on
+  // and a screen reader is not left on a button that no longer works.
+  const nextButton = useRef(null);
+  useEffect(() => {
+    if (picked !== null) nextButton.current?.focus({ preventScroll: true });
+  }, [picked]);
 
   const start = (p) => {
     setPart(p); setRounds(visualRounds(QUIZ_QUESTIONS, { part: p }));
@@ -120,7 +127,7 @@ export const VisualLearning = () => {
                     <span style={{ color: gold }}>Remember: </span>{rememberFor(round.title)}
                   </p>
                 )}
-                <button onClick={next} style={{ ...pill(true), marginTop: "12px", padding: "8px 16px", fontWeight: 600 }}>
+                <button ref={nextButton} onClick={next} style={{ ...pill(true), marginTop: "12px", padding: "8px 16px", fontWeight: 600 }}>
                   {i + 1 < round.questions.length ? "Next question →" : r + 1 < rounds.length ? "Next diagram →" : "Finish"}
                 </button>
               </div>

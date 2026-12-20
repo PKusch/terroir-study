@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { GRAPES } from "./data/grapes.js";
 import { RULES, buildNote, markNote } from "./notedrill.js";
 
@@ -22,8 +22,15 @@ export const NoteDrill = () => {
   const [result, setResult] = useState(null);
   const [tally, setTally] = useState({ notes: 0, clean: 0 });
 
-  if (!note) return null;
   const checked = result !== null;
+  // After an answer, focus goes to the next button, so Enter or Space moves on
+  // and a screen reader is not left on a button that no longer works.
+  const nextButton = useRef(null);
+  useEffect(() => {
+    if (checked) nextButton.current?.focus({ preventScroll: true });
+  }, [checked]);
+
+  if (!note) return null;
 
   const toggle = (id) => {
     if (checked) return;
@@ -106,7 +113,7 @@ export const NoteDrill = () => {
             borderRadius: "8px", fontSize: "13px", fontWeight: 600, cursor: flagged.length ? "pointer" : "default"
           }}>Check</button>
         ) : (
-          <button onClick={next} style={{
+          <button ref={nextButton} onClick={next} style={{
             padding: "10px 18px", background: gold, color: "#1a1a1a", border: "none",
             borderRadius: "8px", fontSize: "13px", fontWeight: 600, cursor: "pointer"
           }}>Next note →</button>
