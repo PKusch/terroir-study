@@ -157,6 +157,12 @@ const ChoiceExam = ({ active = true }) => {
     return () => window.removeEventListener("keydown", onKey);
   }, [phase, active, index]);
 
+  // Handing in is at the foot of a long page; the result starts at the top.
+  const resultBox = useRef(null);
+  useEffect(() => {
+    if (phase === "done") resultBox.current?.scrollIntoView?.({ block: "center" });
+  }, [phase]);
+
   const unanswered = answers.filter((a) => a === null).length;
   const [finishArmed, clickFinish] = useTwoStep(finish);
 
@@ -246,7 +252,7 @@ const ChoiceExam = ({ active = true }) => {
     const need = marksToPass(result.total);
     return (
       <div>
-        <div style={{
+        <div ref={resultBox} style={{
           ...card, marginBottom: "16px", textAlign: "center",
           background: result.passed ? "#1a3a2a" : "#2a1f1f",
           border: result.passed ? "1px solid #4a7a4a" : "1px solid #7a4a4a"
