@@ -31,7 +31,7 @@ const FILTERS = ["All", ...Object.keys(COUNTRIES), ...TOPICS];
 
 const byId = (id) => QUIZ_QUESTIONS.find((q) => q.id === id) ?? QUIZ_QUESTIONS[0];
 
-export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestionKind, onStudyRegion, startRegion = null, startFilter = null }) => {
+export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestionKind, onReveal, onStudyRegion, startRegion = null, startFilter = null }) => {
   // Progress across sessions lives in localStorage (see progress.js). The
   // question order comes from it: unseen first, then the ones you got wrong.
   const [progress, setProgress] = useState(() => loadProgress());
@@ -67,6 +67,12 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
     // can leave the map out and fit the question on one screen.
     onQuestionKind?.(isMapQ);
   }, [q.id]);
+
+  // Once a map question is answered, the map lights up the right region.
+  useEffect(() => {
+    onReveal?.(showAnswer && isMapQ ? q.answer : null);
+    return () => onReveal?.(null);
+  }, [showAnswer, q.id]);
 
   const pickFilter = (e) => chooseFilter(e.target.value);
   // A single region (from the weak-spot map) has no entry of its own in the list.
@@ -326,7 +332,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
             {showAnswer
               ? (mapAnswer === q.answer
                 ? `✓ Correct! ${REGIONS[q.answer].name}`
-                : `✗ You clicked ${REGIONS[mapAnswer]?.name || "unknown"}. The answer is ${REGIONS[q.answer].name}`)
+                : `✗ You chose ${REGIONS[mapAnswer]?.name || "unknown"}. The answer is ${REGIONS[q.answer].name}, lit up on the map`)
               : "👆 Click a region on the map above"
             }
           </div>

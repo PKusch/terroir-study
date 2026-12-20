@@ -69,6 +69,8 @@ export default function WsetStudyApp() {
   const [quizMapClick, setQuizMapClick] = useState(null);
   // Is the current quiz question answered by clicking the map?
   const [quizMapQ, setQuizMapQ] = useState(true);
+  // The right region, lit on the map once a map question has been answered.
+  const [quizReveal, setQuizReveal] = useState(null);
   const [quizCountry, setQuizCountry] = useState("France");
   const [zoomed, setZoomed] = useState(false);
   // The weak-spot view on the Explore map, and a region to start the quiz on.
@@ -293,7 +295,7 @@ export default function WsetStudyApp() {
             ) : (
               <Suspense fallback={<div style={{ aspectRatio: "500 / 420" }} />}>
               <CountryMap
-                activeRegion={mode === "quiz" ? null : activeRegion}
+                activeRegion={mode === "quiz" ? quizReveal : activeRegion}
                 onRegionClick={handleRegionClick}
                 quizMode={mode === "quiz"}
                 heat={heat?.colours}
@@ -371,6 +373,7 @@ export default function WsetStudyApp() {
               clearMapClick={() => setQuizMapClick(null)}
               onQuestionCountry={setQuizCountry}
               onQuestionKind={setQuizMapQ}
+              onReveal={setQuizReveal}
               onStudyRegion={studyRegion}
               startRegion={quizStart}
               startFilter={quizFilter}
