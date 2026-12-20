@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useDraft } from "./useDraft.js";
 import { COUNTRIES, REGIONS, countryOf } from "./data/regions.js";
 import { COMMAND_WORDS, KINDS, randomWritten, selfScore, wordCount } from "./written.js";
 import { FullWritten } from "./FullWritten.jsx";
@@ -20,13 +20,13 @@ const button = {
 // Practice for the written part of the theory paper: write an answer, then
 // tick the points from the region's notes that it covers. Nothing is saved.
 const OneQuestion = ({ onStudyRegion }) => {
-  const [country, setCountry] = useState("All");
-  const [kind, setKind] = useState("all");
+  const [country, setCountry] = useDraft("one-country", "All");
+  const [kind, setKind] = useDraft("one-kind", "all");
   const keysFor = (c) => (c === "All" ? Object.keys(REGIONS) : COUNTRIES[c] ?? []);
-  const [q, setQ] = useState(() => randomWritten(keysFor("All")));
-  const [answer, setAnswer] = useState("");
-  const [shown, setShown] = useState(false);
-  const [ticked, setTicked] = useState(new Set());
+  const [q, setQ] = useDraft("one-question", () => randomWritten(keysFor("All")));
+  const [answer, setAnswer] = useDraft("one-answer", "");
+  const [shown, setShown] = useDraft("one-shown", false);
+  const [ticked, setTicked] = useDraft("one-ticked", () => new Set());
 
   const next = (c = country, k = kind) => {
     setQ((prev) => randomWritten(keysFor(c), Math.random, prev, k === "all" ? null : [k]));
@@ -125,7 +125,7 @@ const MODES = [
 ];
 
 export const WrittenPractice = ({ onStudyRegion }) => {
-  const [mode, setMode] = useState("one");
+  const [mode, setMode] = useDraft("written-mode", "one");
   return (
     <div>
       <div role="group" aria-label="Kind of practice" style={{ display: "flex", gap: "6px", marginBottom: "12px", flexWrap: "wrap" }}>

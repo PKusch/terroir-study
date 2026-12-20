@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useDraft } from "./useDraft.js";
 import { COUNTRIES, REGIONS, countryOf } from "./data/regions.js";
 import { COMMAND_WORDS, wordCount } from "./written.js";
 import { TOTAL, fullRegions, randomFull, scoreFull } from "./fullwritten.js";
@@ -25,11 +25,11 @@ const keysFor = (c) => (c === "All" ? Object.keys(REGIONS) : COUNTRIES[c] ?? [])
 // tick the points your answer made; each part earns one mark per point, up to
 // its marks. Nothing is saved.
 export const FullWritten = ({ onStudyRegion }) => {
-  const [country, setCountry] = useState("All");
-  const [q, setQ] = useState(() => randomFull(keysFor("All")));
-  const [answers, setAnswers] = useState({});
-  const [shown, setShown] = useState(false);
-  const [ticked, setTicked] = useState([]);
+  const [country, setCountry] = useDraft("full-country", "All");
+  const [q, setQ] = useDraft("full-question", () => randomFull(keysFor("All")));
+  const [answers, setAnswers] = useDraft("full-answers", {});
+  const [shown, setShown] = useDraft("full-shown", false);
+  const [ticked, setTicked] = useDraft("full-ticked", []);
 
   const next = (c = country) => {
     setQ((prev) => randomFull(keysFor(c), Math.random, prev?.regionKey ?? null));
