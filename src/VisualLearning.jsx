@@ -6,6 +6,7 @@ import { visualRounds, visualPages } from "./visualLearning.js";
 import { withShuffledOptions } from "./random.js";
 import { loadProgress, saveProgress, recordAnswer } from "./progress.js";
 import { SourceNote } from "./SourceNote.jsx";
+import { AnswerMark } from "./AnswerMark.jsx";
 import { markStudied } from "./studyplan.js";
 
 // ─── Visual learning ─────────────────────────────────────────────────────────
@@ -105,7 +106,7 @@ export const VisualLearning = () => {
                     background: done && isRight ? "#1f3a24" : done && isPicked ? "#3a1f1f" : "#151310",
                     border: `1px solid ${done && isRight ? "#7BC47B" : done && isPicked ? "#C47B7B" : "#3a3530"}`,
                     color: done && isRight ? "#9fd89f" : done && isPicked ? "#E8A090" : "#D5D0C4"
-                  }}>{o}</button>
+                  }}><AnswerMark right={done && isRight} wrong={done && isPicked && !isRight} />{o}</button>
                 );
               })}
             </div>
