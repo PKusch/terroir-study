@@ -101,6 +101,10 @@ export const FullPaper = () => {
       <span role="timer" aria-label="Time left" style={{ fontSize: "16px", fontWeight: 600, fontVariantNumeric: "tabular-nums", color: remaining < 600 ? "#C47B7B" : gold }}>
         {formatClock(remaining)}
       </span>
+      {/* Its own line under the clock, said once at ten minutes and once at two. */}
+      <span role="status" style={{ flexBasis: remaining < 600 ? "100%" : "auto", fontSize: "12px", color: "#C47B7B" }}>
+        {remaining < 120 ? "Less than two minutes left." : remaining < 600 ? "Less than ten minutes left." : ""}
+      </span>
     </div>
   );
 
