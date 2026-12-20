@@ -5,6 +5,7 @@ import { scoreFull, TOTAL } from "./fullwritten.js";
 import { scoreExam, shownOptions, formatClock } from "./mockexam.js";
 import { buildFullPaper, judgePaper, PAPER_SECONDS, WRITTEN_TOTAL } from "./fullpaper.js";
 import { useTwoStep } from "./useTwoStep.js";
+import { useLeaveWarning } from "./useLeaveWarning.js";
 import { SourceNote } from "./SourceNote.jsx";
 import { DiagramLinks } from "./DiagramLinks.jsx";
 import { ScoreRows } from "./ScoreRows.jsx";
@@ -54,6 +55,8 @@ export const FullPaper = () => {
     window.scrollTo?.(0, 0);
   };
   const [handInArmed, clickHandIn] = useTwoStep(handIn);
+
+  useLeaveWarning(phase === "mcq" || phase === "written" || phase === "marking");
 
   // One clock for the whole paper; when it runs out the paper is handed in.
   useEffect(() => {

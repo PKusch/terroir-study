@@ -8,6 +8,7 @@ import { QUIZ_QUESTIONS } from "./data/quiz.js";
 import { useTwoStep } from "./useTwoStep.js";
 import { FullPaper } from "./FullPaper.jsx";
 import { loadProgress, TOPICS } from "./progress.js";
+import { useLeaveWarning } from "./useLeaveWarning.js";
 import { SourceNote } from "./SourceNote.jsx";
 import {
   PASS_MARK,
@@ -156,6 +157,8 @@ const ChoiceExam = ({ active = true }) => {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [phase, active, index]);
+
+  useLeaveWarning(phase === "running");
 
   // Handing in is at the foot of a long page; the result starts at the top.
   const resultBox = useRef(null);
