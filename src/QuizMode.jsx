@@ -22,6 +22,7 @@ import {
 } from "./progress.js";
 import { DiagramLinks } from "./DiagramLinks.jsx";
 import { SourceNote } from "./SourceNote.jsx";
+import { quizFeedback } from "./feedback.js";
 import { weakDiagrams, diagramsFor } from "./data/questionDiagrams.js";
 
 // Every country and topic the quiz can be limited to.
@@ -55,6 +56,7 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
   // the same place it is stored.
   const q = useMemo(() => withShuffledOptions(byId(currentId)), [currentId]);
   const isMapQ = q.type === "map";
+  const feedback = showAnswer ? quizFeedback(q, { selected, mapAnswer }, REGIONS) : null;
 
   // Tell the app which country's map to show for this question.
   useEffect(() => {
@@ -373,8 +375,8 @@ export const QuizMode = ({ mapClick, clearMapClick, onQuestionCountry, onQuestio
           marginBottom: "16px",
           border: "1px solid #3a2f2f"
         }}>
-          <div role="status" style={{ fontSize: "13px", fontWeight: "600", marginBottom: "8px", color: selected === q.answer ? "#7BC47B" : "#C47B7B" }}>
-            {selected === q.answer ? "Correct." : `Not quite. The answer is: ${q.options[q.answer]}`}
+          <div role="status" style={{ fontSize: "13px", fontWeight: "600", marginBottom: "8px", color: feedback.right ? "#7BC47B" : "#C47B7B" }}>
+            {feedback.line}
           </div>
           <div style={{ fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.12em", color: "#C4A962", marginBottom: "6px" }}>
             Why
