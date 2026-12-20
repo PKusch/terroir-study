@@ -358,9 +358,9 @@ export const MapDrill = ({ onStudyRegion }) => {
                 ...(answer && chosen && !right ? { background: "#3a1a1a", border: "1px solid #7a4a4a", color: red } : {}),
                 cursor: answer ? "default" : "pointer"
               }}>
-                <span style={{ color: "#a98d69", marginRight: "8px" }}>{i + 1}</span>
+                <span style={{ color: answer ? "#B8B0A0" : "#a98d69", marginRight: "8px" }}>{i + 1}</span>
                 <AnswerMark right={Boolean(answer && right)} wrong={Boolean(answer && chosen && !right)} />
-                {REGIONS[key].name} <span style={{ color: "#a98d69", fontSize: "11px" }}>· {countryOf(key)}</span>
+                {REGIONS[key].name} <span style={{ color: answer ? "#B8B0A0" : "#a98d69", fontSize: "11px" }}>· {countryOf(key)}</span>
               </button>
             );
           })}

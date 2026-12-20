@@ -81,8 +81,8 @@ export const NoteDrill = () => {
                     }}
                   >
                     <span>
-                      <span style={{ color: "#a98d69", fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.08em" }}>{l.label}: </span>
-                      {l.text ? l.text : <em style={{ color: "#8e8479" }}>(left blank)</em>}
+                      <span style={{ color: st ? "#B8B0A0" : "#a98d69", fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.08em" }}>{l.label}: </span>
+                      {l.text ? l.text : <em style={{ color: st ? "#B8B0A0" : "#8e8479" }}>(left blank)</em>}
                     </span>
                     {st?.tag ? <span style={{ color: st.tagColor, fontSize: "11px", whiteSpace: "nowrap" }}>{st.tag}</span> : on && !checked ? <span style={{ color: gold, fontSize: "11px" }}>✎ fix</span> : null}
                   </button>

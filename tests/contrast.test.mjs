@@ -31,3 +31,8 @@ test("the tan label colour also reads on a selected card, and the older, darker 
   const left = walk("../src/").filter((f) => f.endsWith(".jsx") && /(?<![\w-])color:[^,}]*#9c815f/i.test(readFileSync(new URL(f, import.meta.url), "utf8")));
   assert.deepEqual(left, []);
 });
+
+test("text on the green, red and gold answer boxes reads at 4.5:1 or better", () => {
+  for (const b of ["#1a3a2a", "#3a1a1a", "#3a2f1a"]) for (const t of ["#B8B0A0", "#D5D0C4"]) assert.ok(ratio(t, b) >= 4.5, `${t} on ${b}`);
+  for (const [t, b] of [["#7BC47B", "#1a3a2a"], ["#C47B7B", "#3a1a1a"], ["#C4A962", "#3a2f1a"]]) assert.ok(ratio(t, b) >= 4.5, `${t} on ${b}`);
+});
