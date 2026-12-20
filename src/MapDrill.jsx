@@ -4,6 +4,7 @@ import { MAPS } from "./maps.jsx";
 import { countryOf, pathFor } from "./data/projections.js";
 import { quizShortcut } from "./shortcuts.js";
 import { readable } from "./readable.js";
+import { AnswerMark } from "./AnswerMark.jsx";
 import {
   DRILLS,
   ROUND_LENGTH,
@@ -358,6 +359,7 @@ export const MapDrill = ({ onStudyRegion }) => {
                 cursor: answer ? "default" : "pointer"
               }}>
                 <span style={{ color: "#a98d69", marginRight: "8px" }}>{i + 1}</span>
+                <AnswerMark right={Boolean(answer && right)} wrong={Boolean(answer && chosen && !right)} />
                 {REGIONS[key].name} <span style={{ color: "#a98d69", fontSize: "11px" }}>· {countryOf(key)}</span>
               </button>
             );

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { GRAPES } from "./data/grapes.js";
 import { buildPairQuestion, compare } from "./lookalike.js";
+import { AnswerMark } from "./AnswerMark.jsx";
 
 // ─── Tell them apart ─────────────────────────────────────────────────────────
 // Two grapes that are easy to confuse. A description of one of them is shown;
@@ -60,7 +61,7 @@ export const TellApart = () => {
               background: right ? "#1a3a2a" : wrong ? "#3a1a1a" : "#1E1E1E",
               border: right ? "1px solid #4a7a4a" : wrong ? "1px solid #7a4a4a" : "1px solid #3a3530",
               color: right ? green : wrong ? red : "#E8E4D9"
-            }}>{GRAPES[slug].name}</button>
+            }}><AnswerMark right={right} wrong={wrong} />{GRAPES[slug].name}</button>
           );
         })}
       </div>
