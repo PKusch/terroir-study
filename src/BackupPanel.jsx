@@ -42,7 +42,14 @@ export const BackupPanel = ({ onRestored }) => {
       setMessage({ kind: "error", text: "That file could not be read." });
       return;
     }
-    const result = readBackup(text, await knownIds());
+    let ids;
+    try {
+      ids = await knownIds();
+    } catch {
+      setMessage({ kind: "error", text: "The question list could not be downloaded, so nothing was restored. Check your connection, then reload the app." });
+      return;
+    }
+    const result = readBackup(text, ids);
     if (result.ok) setPending(result);
     else setMessage({ kind: "error", text: result.reason });
   };

@@ -24,12 +24,15 @@ const pill = (on) => ({
 // Shows one diagram, loading its file the first time it is needed.
 const Diagram = ({ title }) => {
   const [Comp, setComp] = useState(null);
+  const [failed, setFailed] = useState(false);
   useEffect(() => {
     let live = true;
     setComp(null);
-    DIAGRAMS[title]?.().then((C) => { if (live) setComp(() => C); });
+    setFailed(false);
+    DIAGRAMS[title]?.().then((C) => { if (live) setComp(() => C); }, () => { if (live) setFailed(true); });
     return () => { live = false; };
   }, [title]);
+  if (failed) return <p role="alert" style={{ color: "#C47B7B", fontSize: "13px" }}>The diagram could not be downloaded. Check your connection, then reload the app.</p>;
   return Comp ? <Comp /> : <p style={{ color: "#a98d69", fontSize: "13px" }}>Loading the diagram…</p>;
 };
 
