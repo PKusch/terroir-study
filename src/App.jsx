@@ -23,6 +23,7 @@ import { OfflineNote } from "./OfflineNote.jsx";
 import { buildHeat, bandFor } from "./heat.js";
 import { loadProgress } from "./progress.js";
 import { readable } from "./readable.js";
+import { SafetyNet } from "./SafetyNet.jsx";
 
 // ─── Main App ────────────────────────────────────────────────────────────────
 export default function WsetStudyApp() {
@@ -349,17 +350,18 @@ export default function WsetStudyApp() {
         {/* Content Panel */}
         <div key={restored} className="content-panel" style={{ padding: "16px 20px 40px" }}>
           <Suspense fallback={<p style={{ color: "#a98d69", fontSize: "13px" }}>Loading…</p>}>
+          {/* Always mounted, so a paper in progress and its clock survive a trip to another tab */}
+          {examSeen && (
+            <div style={{ display: mode === "exam" ? "block" : "none" }}>
+              <SafetyNet><MockExam active={mode === "exam"} /></SafetyNet>
+            </div>
+          )}
+          <SafetyNet key={mode}>
           {mode === "home" && <HomePage onCountry={(c) => { setCountry(c); setActiveRegion(COUNTRIES[c][0]); setZoomed(false); setMode("explore"); }} onRegion={studyRegion} onMode={openTab} />}
           {mode === "principles" && <PrinciplesPanel onMode={setMode} onQuizTopic={quizTopic} />}
           {mode === "explore" && <ExplorePanel region={activeRegion} />}
           {mode === "connect" && <ConnectionChain region={activeRegion} />}
           {mode === "taste" && <TastePanel region={activeRegion} onRegion={(key) => { const c = countryOf(key); if (c) setCountry(c); setActiveRegion(key); setZoomed(false); }} />}
-          {/* Always mounted, so a paper in progress and its clock survive a trip to another tab */}
-          {examSeen && (
-            <div style={{ display: mode === "exam" ? "block" : "none" }}>
-              <MockExam active={mode === "exam"} />
-            </div>
-          )}
           {mode === "drill" && <MapDrill onStudyRegion={studyRegion} />}
           {mode === "styles" && <StylesPanel onStudyRegion={studyRegion} />}
           {mode === "written" && <WrittenPractice onStudyRegion={studyRegion} />}
@@ -375,6 +377,7 @@ export default function WsetStudyApp() {
               key={quizStart ?? quizFilter ?? "all"}
             />
           )}
+          </SafetyNet>
           </Suspense>
         </div>
       </main>
