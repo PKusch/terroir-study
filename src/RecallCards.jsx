@@ -84,7 +84,7 @@ export const RecallCards = () => {
           <div style={{ fontSize: "22px", color: gold, fontFamily: "'Cormorant Garamond', Georgia, serif" }}>{part === "weak" && deck.length === 0 ? "No weak diagrams yet." : part === "weak" ? "Done: all looked at again." : `All ${deck.length} known.`}</div>
           <p style={{ fontSize: "13px" }}>
             {part === "weak" && deck.length === 0
-              ? "Cards appear here once you have got a quiz question wrong that has a diagram behind it."
+              ? "A diagram appears here once you have answered at least two quiz questions on it and got more than a quarter wrong."
               : "Start again before a mock paper to check they have stuck."}
           </p>
         </div>
