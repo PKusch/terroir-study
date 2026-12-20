@@ -136,6 +136,17 @@ const TasteExercise = ({ region, onRegion }) => {
     };
   };
 
+  // ✓ picked and right, ✗ picked and wrong, + one you missed: the same three
+  // states as the colours, for anyone who cannot tell the colours apart.
+  const aromaMark = (word) => {
+    if (!checked) return null;
+    const picked = given.aromas.includes(word);
+    const right = correctAromas.has(word);
+    if (!picked && !right) return null;
+    const [mark, say] = picked ? (right ? ["✓", "Right: "] : ["✗", "Not this grape: "]) : ["+", "You missed: "];
+    return <><span aria-hidden="true">{mark} </span><span className="visually-hidden">{say}</span></>;
+  };
+
   const rowVerdict = (field) => {
     if (!checked) return null;
     const f = result.fields[field];
@@ -248,13 +259,13 @@ const TasteExercise = ({ region, onRegion }) => {
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))", gap: "8px" }}>
           {exercise.aromaChoices.map((word) => (
             <button key={word} onClick={() => toggleAroma(word)} aria-pressed={given.aromas.includes(word)} style={aromaStyle(word)}>
-              {word}
+              {aromaMark(word)}{word}
             </button>
           ))}
         </div>
         {checked && (
           <div style={{ fontSize: "11px", color: "#8e8479", marginTop: "8px", lineHeight: "1.5" }}>
-            Green: right. Red: not this grape. Gold outline: one you missed.
+            ✓ green: right. ✗ red: not this grape. + gold: one you missed.
           </div>
         )}
       </div>
@@ -283,7 +294,7 @@ const TasteExercise = ({ region, onRegion }) => {
       {/* Result and explanation */}
       {checked && (
         <>
-          <div style={{
+          <div role="status" style={{
             fontSize: "13px",
             padding: "12px 16px",
             borderRadius: "8px",
