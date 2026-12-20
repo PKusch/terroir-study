@@ -77,12 +77,16 @@ export const RecallCards = () => {
         <button onClick={restart} style={{ ...btn(false), padding: "2px 10px", fontSize: "11px" }}>Start again</button>
       </div>
       <div style={{ height: "6px", background: "#2a2520", borderRadius: "3px", marginBottom: "14px" }} aria-hidden="true">
-        <div style={{ width: `${(knownHere / deck.length) * 100}%`, height: "100%", background: gold, borderRadius: "3px", transition: "width 0.3s" }} />
+        <div style={{ width: `${deck.length ? (knownHere / deck.length) * 100 : 0}%`, height: "100%", background: gold, borderRadius: "3px", transition: "width 0.3s" }} />
       </div>
       {!card ? (
         <div style={{ background: "#1f1c18", border: `1px solid ${gold}`, borderRadius: "10px", padding: "24px", textAlign: "center", color: "#D5D0C4" }}>
           <div style={{ fontSize: "22px", color: gold, fontFamily: "'Cormorant Garamond', Georgia, serif" }}>{part === "weak" && deck.length === 0 ? "No weak diagrams yet." : part === "weak" ? "Done: all looked at again." : `All ${deck.length} known.`}</div>
-          <p style={{ fontSize: "13px" }}>Start again before a mock paper to check they have stuck.</p>
+          <p style={{ fontSize: "13px" }}>
+            {part === "weak" && deck.length === 0
+              ? "Cards appear here once you have got a quiz question wrong that has a diagram behind it."
+              : "Start again before a mock paper to check they have stuck."}
+          </p>
         </div>
       ) : (
         <div style={{ background: "#1f1c18", border: "1px solid #2a2520", borderRadius: "10px", padding: "18px 20px" }}>
