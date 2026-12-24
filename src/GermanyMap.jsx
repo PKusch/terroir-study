@@ -1,3 +1,4 @@
+import { MapLabel, CITY, NEIGHBOUR, RIVER } from "./MapLabel.jsx";
 import { GERMANY_REGIONS as REGIONS } from "./data/germany.js";
 import { regionProps, mapProps } from "./a11y.js";
 import { geoToSvgGermany as geoToSvg, ptGermany as pt } from "./geo.js";
@@ -69,9 +70,9 @@ export const GermanyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
 
   // Faint neighbours, sharing the border points above so the seams line up
   const neighbours = [
-    { name: "Danmark", label: [9.3, 55.1], points: [[8.65, 54.9], [8.6, 55.2], [10.5, 55.2], [10.0, 54.9], [9.4, 54.85]] },
+    { name: "Danmark", label: [9.3, 54.95], points: [[8.65, 54.9], [8.6, 55.2], [10.5, 55.2], [10.0, 54.9], [9.4, 54.85]] },
     { name: "Nederland", label: [5.7, 52.5], points: [[5.5, 53.5], [7.0, 53.65], [7.2, 53.25], [6.7, 52.65], [7.05, 52.25], [6.15, 51.9], [5.9, 51.05], [5.5, 51.3]] },
-    { name: "België", label: [5.6, 50.4], points: [[5.5, 51.3], [5.9, 51.05], [6.0, 50.75], [6.1, 50.1], [6.35, 49.5], [5.5, 49.5]] },
+    { name: "België", label: [5.55, 49.85], points: [[5.5, 51.3], [5.9, 51.05], [6.0, 50.75], [6.1, 50.1], [6.35, 49.5], [5.5, 49.5]] },
     { name: "France", label: [6.3, 48.3], points: [[5.5, 49.5], [6.35, 49.5], [7.0, 49.2], [8.2, 48.95], [7.6, 48.3], [7.6, 47.6], [5.5, 47.0]] },
     { name: "Schweiz", label: [8.3, 47.2], points: [[7.6, 47.6], [8.6, 47.6], [9.7, 47.55], [9.7, 47.0], [6.5, 47.0]] },
     { name: "Österreich", label: [12.5, 47.25], points: [[9.7, 47.55], [10.4, 47.3], [11.4, 47.4], [12.3, 47.7], [12.9, 47.7], [12.8, 48.2], [13.7, 48.5], [13.8, 48.8], [15.5, 48.8], [15.5, 47.0], [9.7, 47.0]] },
@@ -107,7 +108,7 @@ export const GermanyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
         return (
           <g key={name}>
             <path d={toPath(points)} fill="url(#germanyFill)" stroke="#B8B0A0" strokeWidth="1" strokeLinejoin="round" opacity="0.35" />
-            <text x={lx} y={ly} fontSize="7" fill="#B8B0A0" fontStyle="italic" fontFamily={serif}>{name}</text>
+            <text {...NEIGHBOUR} x={lx} y={ly} fontSize="11" fontStyle="italic" fontFamily={serif}>{name}</text>
           </g>
         );
       })}
@@ -123,8 +124,8 @@ export const GermanyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
       />
 
       {/* Berlin marker */}
-      <circle cx={berlin[0]} cy={berlin[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
-      <text x={berlin[0] + 7} y={berlin[1] + 2} fontSize="8" fill="#9c815f" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Berlin</text>
+      <circle className="map-note" cx={berlin[0]} cy={berlin[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
+      <text {...CITY} x={berlin[0] + 7} y={berlin[1] + 2} fontSize="11" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Berlin</text>
 
       {/* Region shapes */}
       {Object.entries(regionPaths).map(([key, { d, label }]) => {
@@ -164,18 +165,7 @@ export const GermanyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
               }}
             />
             {!quizMode && (
-              <text
-                x={label[0]}
-                y={label[1]}
-                textAnchor="middle"
-                fill={isActive ? "#fff" : "#4A4A4A"}
-                fontSize="8"
-                fontFamily={serif}
-                fontWeight={isActive ? "700" : "400"}
-                style={{ pointerEvents: "none", textShadow: isActive ? "0 1px 2px rgba(0,0,0,0.5)" : "none" }}
-              >
-                {region.name}
-              </text>
+              <MapLabel at={label} active={isActive}>{region.name}</MapLabel>
             )}
           </g>
         );
@@ -188,8 +178,8 @@ export const GermanyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
       <path d={`M${pt(6.4,49.5)} L${pt(6.65,49.75)} Q${pt(7.05,49.95)} ${pt(7.15,50.15)} L${pt(7.6,50.35)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text x={geoToSvg(8.55, 49.4)[0]} y={geoToSvg(8.55, 49.4)[1]} fontSize="7" fill="#7BA3B8" fontStyle="italic" fontFamily={serif}>Rhein</text>
-      <text x={geoToSvg(6.4, 50.0)[0]} y={geoToSvg(6.4, 50.0)[1]} fontSize="7" fill="#7BA3B8" fontStyle="italic" fontFamily={serif}>Mosel</text>
+      <text {...RIVER} x={geoToSvg(8.55, 49.4)[0]} y={geoToSvg(8.55, 49.4)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Rhein</text>
+      <text {...RIVER} x={geoToSvg(6.4, 50.55)[0]} y={geoToSvg(6.4, 50.55)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Mosel</text>
     {children}
     </svg>
   );
