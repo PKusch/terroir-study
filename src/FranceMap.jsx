@@ -1,3 +1,4 @@
+import { MapLabel, CITY, NEIGHBOUR, RIVER } from "./MapLabel.jsx";
 import { REGIONS } from "./data/france.js";
 import { regionProps, mapProps } from "./a11y.js";
 import { geoToSvg, pt } from "./geo.js";
@@ -129,11 +130,11 @@ export const FranceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
         strokeLinejoin="round"
         opacity="0.5"
       />
-      <text x={geoToSvg(9.8, 42.0)[0]} y={geoToSvg(9.8, 42.0)[1]} fontSize="7" fill="#B8B0A0" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Corse</text>
+      <text {...NEIGHBOUR} x={geoToSvg(7.6, 42.0)[0]} y={geoToSvg(7.6, 42.0)[1]} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Corse</text>
 
       {/* Paris marker */}
-      <circle cx={paris[0]} cy={paris[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
-      <text x={paris[0] + 7} y={paris[1] + 2} fontSize="8" fill="#9c815f" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Paris</text>
+      <circle className="map-note" cx={paris[0]} cy={paris[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
+      <text {...CITY} x={paris[0] + 7} y={paris[1] + 2} fontSize="11" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Paris</text>
 
       {/* Region shapes */}
       {Object.entries(regionPaths).map(([key, { d, label }]) => {
@@ -173,18 +174,7 @@ export const FranceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
               }}
             />
             {!quizMode && (
-              <text
-                x={label[0]}
-                y={label[1]}
-                textAnchor="middle"
-                fill={isActive ? "#fff" : "#4A4A4A"}
-                fontSize="8"
-                fontFamily="'Cormorant Garamond', Georgia, serif"
-                fontWeight={isActive ? "700" : "400"}
-                style={{ pointerEvents: "none", textShadow: isActive ? "0 1px 2px rgba(0,0,0,0.5)" : "none" }}
-              >
-                {region.name}
-              </text>
+              <MapLabel at={label} active={isActive}>{region.name}</MapLabel>
             )}
           </g>
         );
@@ -195,8 +185,8 @@ export const FranceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
       <path d={`M${pt(4.8,46.2)} Q${pt(4.7,45.5)} ${pt(4.7,44.8)} Q${pt(4.7,44)} ${pt(4.5,43.4)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text x={geoToSvg(0.8, 47.55)[0]} y={geoToSvg(0.8, 47.55)[1]} fontSize="7" fill="#7BA3B8" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Loire</text>
-      <text x={geoToSvg(5.1, 45.0)[0]} y={geoToSvg(5.1, 45.0)[1]} fontSize="7" fill="#7BA3B8" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Rhône</text>
+      <text {...RIVER} x={geoToSvg(0.8, 47.55)[0]} y={geoToSvg(0.8, 47.55)[1] - 12} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Loire</text>
+      <text {...RIVER} x={geoToSvg(5.1, 45.0)[0]} y={geoToSvg(5.1, 45.0)[1] + 14} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Rhône</text>
     {children}
     </svg>
   );
