@@ -41,12 +41,12 @@ export const PriceDial = () => {
           return (
             <g key={st.id} fontFamily="'Source Sans 3', sans-serif">
               <rect x={60 + i * 150} y={base - h} width="120" height={h} rx="4" fill={["#6fae5a", "#8a5a33", gold][i]} style={{ transition: "all 0.3s" }} />
-              <text x={120 + i * 150} y="254" textAnchor="middle" fontSize="12" fill={ink.soft}>{st.label}</text>
+              <text x={120 + i * 150} y="254" textAnchor="middle" fontSize="17" fill={ink.soft}>{st.label}</text>
               {i < 2 && <line x1={180 + i * 150} x2={210 + i * 150} y1={base - h} y2={base - h} stroke={ink.faint} strokeDasharray="3 3" />}
             </g>
           );
         })}
-        <text x="560" y={236 - running + 4} fontSize="13" fill={gold} fontFamily="'Source Sans 3', sans-serif">shelf price</text>
+        <text x="560" y={236 - running + 4} fontSize="18" fill={gold} fontFamily="'Source Sans 3', sans-serif">shelf price</text>
         <line x1="510" x2="555" y1={236 - running} y2={236 - running} stroke={gold} />
       </svg>
     </Figure>
