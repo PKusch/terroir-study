@@ -34,9 +34,9 @@ export const Frost = () => {
             <path d="M285 60 L355 60" stroke="#ccc" strokeWidth="6" strokeLinecap="round" />
             <path d="M320 30 C 260 40, 250 120, 220 160" stroke={gold} strokeWidth="3" fill="none" markerEnd="url(#frArrow)" />
             <path d="M320 30 C 380 40, 390 120, 420 160" stroke={gold} strokeWidth="3" fill="none" markerEnd="url(#frArrow)" />
-            <g fontFamily="'Source Sans 3', sans-serif" fontSize="12">
+            <g fontFamily="'Source Sans 3', sans-serif" fontSize="18">
               <text x="630" y="24" textAnchor="end" fill={WARM}>warmer air above</text>
-              <text x="630" y="190" textAnchor="end" fill={COLD}>coldest air at the ground</text>
+              <text x="630" y="190" textAnchor="end" fill={ink.head}>coldest air at the ground</text>
               <text x="320" y="216" textAnchor="middle" fill={ink.head}>wind machine mixes warmer air down</text>
             </g>
           </g>
@@ -44,7 +44,7 @@ export const Frost = () => {
           <g>
             {[40, 90, 140].map((y) => <path key={y} d={`M10 ${y} L 120 ${y}`} stroke={COLD} strokeWidth="3" markerEnd="url(#frArrow)" />)}
             {[80, 140, 200, 440, 500, 560].map((x) => <g key={x}><circle cx={x} cy="156" r="9" fill="none" stroke="#dfeaf2" strokeWidth="2.5" />{[-8, 0, 8].map((d) => <line key={d} x1={x + d} y1="120" x2={x + d} y2="144" stroke="#9fc8e8" strokeDasharray="2 4" />)}</g>)}
-            <g fontFamily="'Source Sans 3', sans-serif" fontSize="12">
+            <g fontFamily="'Source Sans 3', sans-serif" fontSize="18">
               <text x="130" y="94" fill={COLD}>cold air mass blows in; no warm layer</text>
               <text x="320" y="216" textAnchor="middle" fill={ink.head}>sprinklers coat the buds in ice</text>
             </g>
