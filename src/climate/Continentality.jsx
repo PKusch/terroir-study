@@ -53,7 +53,10 @@ export const Continentality = () => {
           <line x1={W - R} x2={W - R + 18} y1={y(lo)} y2={y(lo)} strokeDasharray="2 3" opacity="0.6" />
         </g>
         <text x={W - R + 36} y={(y(hi) + y(lo)) / 2 - 6} fill={gold} fontSize="20" fontWeight="700">{continentality(p.months)} °C</text>
-        <text x={W - R + 36} y={(y(hi) + y(lo)) / 2 + 12} fill={ink.soft} fontSize="12">{p.type}</text>
+        {/* A long name, such as "Continental, high and dry", takes a second line. */}
+        <text x={W - R + 36} y={(y(hi) + y(lo)) / 2 + 12} fill={ink.soft} fontSize="14">
+          {p.type.split(/(?<=,) /).map((line, i) => <tspan key={line} x={W - R + 36} dy={i ? 17 : 0}>{line}</tspan>)}
+        </text>
       </svg>
       <p style={{ fontSize: "11px", color: ink.faint, margin: "6px 0 0" }}>
         Mendoza is in the southern hemisphere, so its line runs July to June: that way its winter and summer line up with the others'.
