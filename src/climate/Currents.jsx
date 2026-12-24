@@ -33,7 +33,7 @@ export const Currents = () => (
       {CURRENTS.map((c) => (
         <g key={c.name}>
           <polyline points={c.path.map(pt).join(" ")} fill="none" stroke={c.cold ? COLD : WARM} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" markerEnd={`url(#cur-${c.cold ? "cold" : "warm"})`} />
-          <text x={toMap(c.label, WORLD_FIT)[0]} y={toMap(c.label, WORLD_FIT)[1]} fontSize="14" fontWeight="600" fill={c.cold ? COLD : WARM}
+          <text x={toMap(c.label, WORLD_FIT)[0]} y={toMap(c.label, WORLD_FIT)[1]} fontSize="22" fontWeight="600" fill={c.cold ? COLD : WARM}
             textAnchor="middle" fontFamily="'Source Sans 3', sans-serif">{c.name.replace(" and North Atlantic Drift", "")}</text>
         </g>
       ))}
@@ -56,12 +56,12 @@ export const Currents = () => (
         </g>
       ))}
       <circle cx="600" cy="30" r="12" fill="#F2C94C" />
-      <g fontFamily="'Source Sans 3', sans-serif" fontSize="12">
-        <text x="10" y="140" fill={COLD}>cold water wells up</text>
+      <g fontFamily="'Source Sans 3', sans-serif" fontSize="17">
+        <text x="78" y="173" fill={COLD}>cold water wells up</text>
         <text x="10" y="74" fill={ink.text}>cold sea chills the air: fog</text>
         <text x="300" y="60" fill={COLD}>cool air and fog flow inland through gaps</text>
         <text x="520" y="160" fill={ink.text} textAnchor="middle">vineyards cooled</text>
-        <text x="300" y="172" fill={ink.soft} textAnchor="middle" fontSize="11">coastal hills</text>
+        <text x="300" y="172" fill={ink.soft} textAnchor="middle" fontSize="17">coastal hills</text>
       </g>
     </svg>
     <p style={{ fontSize: "11px", color: ink.faint, margin: "6px 0 0" }}>
