@@ -10,8 +10,8 @@ const Molecule = ({ x, name, taste, spikes, colour }) => (
       const a = (-90 + (i - (spikes - 1) / 2) * 60) * (Math.PI / 180);
       return <path key={i} d={`M${60 + 30 * Math.cos(a)} ${70 + 30 * Math.sin(a)} L${60 + 54 * Math.cos(a)} ${70 + 54 * Math.sin(a)}`} stroke={gold} strokeWidth="5" strokeLinecap="round" />;
     })}
-    <text x="60" y="75" textAnchor="middle" fontSize="14" fontWeight="700" fill="#1a1a1a">{name}</text>
-    <text x="60" y="124" textAnchor="middle" fontSize="12" fill={ink.soft}>{taste}</text>
+    <text x="60" y="75" textAnchor="middle" fontSize="22" fontWeight="700" fill="#1a1a1a">{name}</text>
+    <text x="60" y="124" textAnchor="middle" fontSize="19" fill={ink.soft}>{taste}</text>
   </g>
 );
 
@@ -30,11 +30,11 @@ export const Malolactic = () => {
         <Molecule x={40} name="Malic" taste="sharp, green apple" spikes={2} colour="#A9B86A" />
         <g opacity={after ? 1 : 0.15} style={{ transition: "opacity 0.3s" }}>
           <path d="M190 70 L 290 70" stroke={ink.soft} strokeWidth="2" markerEnd="url(#mlfArrow)" />
-          <text x="240" y="60" textAnchor="middle" fontSize="11" fill={ink.soft}>bacteria</text>
+          <text x="240" y="60" textAnchor="middle" fontSize="18" fill={ink.soft}>bacteria</text>
           <Molecule x={300} name="Lactic" taste="softer, milky" spikes={1} colour="#E8E4D9" />
           <text x="460" y="74" fontSize="22" fill={ink.soft}>+</text>
           {[[510, 50, 9], [540, 76, 12], [575, 48, 7], [585, 92, 9]].map(([cx, cy, r], i) => <circle key={i} cx={cx} cy={cy} r={r} fill="none" stroke="#cfd8dc" strokeWidth="1.5" />)}
-          <text x="550" y="124" textAnchor="middle" fontSize="12" fill={ink.soft}>CO₂</text>
+          <text x="550" y="124" textAnchor="middle" fontSize="19" fill={ink.soft}>CO₂</text>
         </g>
         <defs>
           <marker id="mlfArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill={ink.soft} /></marker>
