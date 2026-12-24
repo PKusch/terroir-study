@@ -26,12 +26,12 @@ export const SPAIN_REGION_PATHS = {
   montsant: {
     // Montsant: a semicircle of mountains around Priorat, open to the south
     d: `M${pt(0.62,41.36)} L${pt(0.98,41.38)} L${pt(1.05,41.08)} L${pt(0.65,41.04)} Z`,
-    label: geoToSvg(0.85, 40.88)
+    label: geoToSvg(0.45, 40.78)
   },
   priorat: {
-    // A small pocket of hills inland from Tarragona; the label sits just above it
+    // A small pocket of hills inland from Tarragona; the label sits to its left
     d: `M${pt(0.6,41.3)} L${pt(0.85,41.35)} L${pt(1.0,41.25)} L${pt(0.95,41.1)} L${pt(0.65,41.1)} Z`,
-    label: geoToSvg(0.8, 41.45)
+    label: geoToSvg(0.2, 41.33)
   },
   sherry: {
     // The sherry triangle: Jerez, Sanlúcar de Barrameda and El Puerto de Santa María
@@ -51,7 +51,7 @@ export const SPAIN_REGION_PATHS = {
   rueda: {
     // The Duero plain south of Valladolid, around Rueda, La Seca and Medina del Campo
     d: `M${pt(-5.1,41.5)} L${pt(-4.8,41.55)} L${pt(-4.65,41.35)} L${pt(-4.8,41.2)} L${pt(-5.15,41.25)} Z`,
-    label: geoToSvg(-4.9, 41.65)
+    label: geoToSvg(-4.9, 40.95)
   },
   toro: {
     // The Duero plain around Toro in Zamora, west of Rueda
@@ -66,7 +66,7 @@ export const SPAIN_REGION_PATHS = {
   calatayud: {
     // Calatayud: west Zaragoza, along the Jalón and Jiloca
     d: `M${pt(-1.9,41.5)} L${pt(-1.45,41.5)} L${pt(-1.4,41.2)} L${pt(-1.85,41.15)} Z`,
-    label: geoToSvg(-1.65, 41.33)
+    label: geoToSvg(-1.9, 40.83)
   },
   carinena: {
     // Cariñena: south-west of Zaragoza, between the Huerva and the Jalón
@@ -86,7 +86,7 @@ export const SPAIN_REGION_PATHS = {
   jumilla: {
     // Jumilla: the Murcia–Albacete border, around Jumilla and Hellín
     d: `M${pt(-1.75,38.65)} L${pt(-1.2,38.65)} L${pt(-1.2,38.35)} L${pt(-1.75,38.35)} Z`,
-    label: geoToSvg(-1.48, 38.5)
+    label: geoToSvg(-1.55, 38.08)
   },
   yecla: {
     // Yecla: a single municipality north-east of Jumilla
