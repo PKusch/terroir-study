@@ -41,7 +41,7 @@ export const ITALY_REGION_PATHS = {
   lazio: {
     // Lazio: the Alban Hills south-east of Rome, where Frascati is grown
     d: `M${pt(12.4,42.0)} L${pt(12.9,42.0)} L${pt(12.9,41.65)} L${pt(12.4,41.65)} Z`,
-    label: geoToSvg(12.65, 41.85)
+    label: geoToSvg(12.5, 41.35)
   },
   friuli: {
     // Friuli: Collio and Colli Orientali on the Slovenian border, with the Grave plain to the west

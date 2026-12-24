@@ -1,3 +1,4 @@
+import { MapLabel, CITY, NEIGHBOUR, RIVER } from "./MapLabel.jsx";
 import { ITALY_REGIONS as REGIONS } from "./data/italy.js";
 import { regionProps, mapProps } from "./a11y.js";
 import { geoToSvgItaly as geoToSvg, ptItaly as pt } from "./geo.js";
@@ -116,7 +117,7 @@ export const ItalyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0
         strokeLinejoin="round"
         opacity="0.5"
       />
-      <text x={geoToSvg(13.3, 36.9)[0]} y={geoToSvg(13.3, 36.9)[1]} fontSize="7" fill="#B8B0A0" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Sicilia</text>
+      <text {...NEIGHBOUR} x={geoToSvg(13.3, 36.9)[0]} y={geoToSvg(13.3, 36.9)[1]} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Sicilia</text>
 
       {/* Sardinia */}
       <path
@@ -127,11 +128,11 @@ export const ItalyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0
         strokeLinejoin="round"
         opacity="0.5"
       />
-      <text x={geoToSvg(8.5, 40.15)[0]} y={geoToSvg(8.5, 40.15)[1]} fontSize="7" fill="#B8B0A0" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Sardegna</text>
+      <text {...NEIGHBOUR} x={geoToSvg(8.5, 40.15)[0]} y={geoToSvg(8.5, 40.15)[1]} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Sardegna</text>
 
       {/* Rome marker */}
-      <circle cx={rome[0]} cy={rome[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
-      <text x={rome[0] + 7} y={rome[1] + 2} fontSize="8" fill="#9c815f" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Rome</text>
+      <circle className="map-note" cx={rome[0]} cy={rome[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
+      <text {...CITY} x={rome[0] + 7} y={rome[1] + 2} fontSize="11" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Rome</text>
 
       {/* Region shapes */}
       {Object.entries(regionPaths).map(([key, { d, label }]) => {
@@ -171,18 +172,7 @@ export const ItalyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0
               }}
             />
             {!quizMode && (
-              <text
-                x={label[0]}
-                y={label[1]}
-                textAnchor="middle"
-                fill={isActive ? "#fff" : "#4A4A4A"}
-                fontSize="8"
-                fontFamily="'Cormorant Garamond', Georgia, serif"
-                fontWeight={isActive ? "700" : "400"}
-                style={{ pointerEvents: "none", textShadow: isActive ? "0 1px 2px rgba(0,0,0,0.5)" : "none" }}
-              >
-                {region.name}
-              </text>
+              <MapLabel at={label} active={isActive}>{region.name}</MapLabel>
             )}
           </g>
         );
@@ -192,7 +182,7 @@ export const ItalyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0
       <path d={`M${pt(7.7,45.05)} Q${pt(9.0,45.15)} ${pt(10.0,45.1)} Q${pt(11.2,44.95)} ${pt(12.4,44.95)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text x={geoToSvg(9.3, 44.95)[0]} y={geoToSvg(9.3, 44.95)[1] + 8} fontSize="7" fill="#7BA3B8" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Po</text>
+      <text {...RIVER} x={geoToSvg(9.3, 44.95)[0]} y={geoToSvg(9.3, 44.95)[1] + 8} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Po</text>
     {children}
     </svg>
   );
