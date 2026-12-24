@@ -6,6 +6,11 @@ is summed up in the README's roadmap.
 
 ## December 2026
 
+### 24 December
+- **Diagrams you can read on a phone:** about half of the diagrams had lettering too small to read on a phone. Any diagram with small lettering now has an "Enlarge the picture" button, which opens it big enough to read.
+- **Bigger lettering** in twelve diagrams: the wine bands, altitude, currents, slope and aspect, maritime or continental, malolactic conversion, parts of the vine, ripening, spring frost, places inside places, when the spirit goes in, and price.
+- **Clearer labels:** "Continental, high and dry" is no longer cut off, and labels on light boxes use dark letters.
+
 ### 20 December
 - **Written answers are kept:** what you typed is still there after a trip to another tab, and moving on from an unfinished answer takes a second press. Before, both wiped it without asking. Closing or reloading the page still clears it.
 - **Full theory paper:** it says when ten minutes and two minutes are left, and how much is blank when you hand in. Missed questions now link to their diagram.
