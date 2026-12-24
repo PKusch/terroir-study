@@ -178,8 +178,8 @@ export const GermanyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
       <path d={`M${pt(6.4,49.5)} L${pt(6.65,49.75)} Q${pt(7.05,49.95)} ${pt(7.15,50.15)} L${pt(7.6,50.35)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text {...RIVER} x={geoToSvg(8.55, 49.4)[0]} y={geoToSvg(8.55, 49.4)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Rhein</text>
-      <text {...RIVER} x={geoToSvg(6.4, 50.55)[0]} y={geoToSvg(6.4, 50.55)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Mosel</text>
+      {!quizMode && <text {...RIVER} x={geoToSvg(8.55, 49.4)[0]} y={geoToSvg(8.55, 49.4)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Rhein</text>}
+      {!quizMode && <text {...RIVER} x={geoToSvg(6.4, 50.55)[0]} y={geoToSvg(6.4, 50.55)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Mosel</text>}
     {children}
     </svg>
   );

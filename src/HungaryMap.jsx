@@ -157,8 +157,8 @@ export const HungaryMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
       <path d={`M${pt(22.3,48.1)} L${pt(21.41,48.12)} L${pt(21.0,47.7)} L${pt(20.4,47.3)} L${pt(20.2,47.18)} L${pt(20.15,46.25)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text {...RIVER} x={geoToSvg(19.1, 47.0)[0]} y={geoToSvg(19.1, 47.0)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Duna</text>
-      <text {...RIVER} x={geoToSvg(20.35, 46.7)[0]} y={geoToSvg(20.35, 46.7)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Tisza</text>
+      {!quizMode && <text {...RIVER} x={geoToSvg(19.1, 47.0)[0]} y={geoToSvg(19.1, 47.0)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Duna</text>}
+      {!quizMode && <text {...RIVER} x={geoToSvg(20.35, 46.7)[0]} y={geoToSvg(20.35, 46.7)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Tisza</text>}
     {children}
     </svg>
   );

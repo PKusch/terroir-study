@@ -185,8 +185,8 @@ export const FranceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
       <path d={`M${pt(4.8,46.2)} Q${pt(4.7,45.5)} ${pt(4.7,44.8)} Q${pt(4.7,44)} ${pt(4.5,43.4)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text {...RIVER} x={geoToSvg(0.8, 47.55)[0]} y={geoToSvg(0.8, 47.55)[1] - 12} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Loire</text>
-      <text {...RIVER} x={geoToSvg(5.1, 45.0)[0]} y={geoToSvg(5.1, 45.0)[1] + 14} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Rhône</text>
+      {!quizMode && <text {...RIVER} x={geoToSvg(0.8, 47.55)[0]} y={geoToSvg(0.8, 47.55)[1] - 12} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Loire</text>}
+      {!quizMode && <text {...RIVER} x={geoToSvg(5.1, 45.0)[0]} y={geoToSvg(5.1, 45.0)[1] + 14} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Rhône</text>}
     {children}
     </svg>
   );

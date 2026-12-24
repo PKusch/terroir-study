@@ -182,7 +182,7 @@ export const ItalyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0
       <path d={`M${pt(7.7,45.05)} Q${pt(9.0,45.15)} ${pt(10.0,45.1)} Q${pt(11.2,44.95)} ${pt(12.4,44.95)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text {...RIVER} x={geoToSvg(9.3, 44.95)[0]} y={geoToSvg(9.3, 44.95)[1] + 8} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Po</text>
+      {!quizMode && <text {...RIVER} x={geoToSvg(9.3, 44.95)[0]} y={geoToSvg(9.3, 44.95)[1] + 8} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Po</text>}
     {children}
     </svg>
   );

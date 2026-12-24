@@ -168,7 +168,7 @@ export const SpainMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0
       <path d={`M${pt(-4.05,43.0)} Q${pt(-3.4,42.75)} ${pt(-2.45,42.45)} Q${pt(-1.5,42.0)} ${pt(-0.9,41.65)} Q${pt(0.0,41.0)} ${pt(0.85,40.7)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text {...RIVER} x={geoToSvg(-1.3, 41.85)[0]} y={geoToSvg(-1.3, 41.85)[1] + 8} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Ebro</text>
+      {!quizMode && <text {...RIVER} x={geoToSvg(-1.3, 41.85)[0]} y={geoToSvg(-1.3, 41.85)[1] + 8} fontSize="11" fontStyle="italic" fontFamily="'Cormorant Garamond', Georgia, serif">Ebro</text>}
     {children}
     </svg>
   );

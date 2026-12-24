@@ -93,12 +93,12 @@ export const PortugalMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "
 
       {/* Capital marker */}
       <circle className="map-note" cx={capital[0]} cy={capital[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
-      <text {...CITY} x={capital[0] + 7} y={capital[1] + 2} fontSize="11" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Lisboa</text>
+      {!quizMode && <text {...CITY} x={capital[0] + 7} y={capital[1] + 2} fontSize="11" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Lisboa</text>}
 
       {/* Madeira inset: the island is far out in the Atlantic, so it gets its own box */}
       <g aria-hidden="true">
         <rect x={MADEIRA_INSET.x} y={MADEIRA_INSET.y} width={MADEIRA_INSET.width} height={MADEIRA_INSET.height} rx="4" fill="#A8C4D4" fillOpacity="0.08" stroke="#B8B0A0" strokeWidth="0.8" strokeDasharray="3,2" />
-        <text className="map-note" x={MADEIRA_INSET.x + 5} y={MADEIRA_INSET.y + 10} fontSize="9.5" fill="#a98d69" fontStyle="italic" fontFamily={serif}>Madeira · 1,000 km away, enlarged</text>
+        <text className="map-note" x={MADEIRA_INSET.x + 5} y={MADEIRA_INSET.y + 10} fontSize="9.5" fill="#a98d69" fontStyle="italic" fontFamily={serif}>{quizMode ? "Island 1,000 km away, enlarged" : "Madeira · 1,000 km away, enlarged"}</text>
         <circle className="map-note" cx={geoToSvgMadeira(-16.91, 32.65)[0]} cy={geoToSvgMadeira(-16.91, 32.65)[1]} r="2" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1" />
         <text {...CITY} x={geoToSvgMadeira(-16.91, 32.65)[0] + 4} y={geoToSvgMadeira(-16.91, 32.65)[1] + 9} fontSize="10" fontFamily="'Source Sans 3', sans-serif">Funchal</text>
       </g>
@@ -154,8 +154,8 @@ export const PortugalMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "
       <path d={`M${pt(-7.0,39.65)} L${pt(-8.2,39.46)} L${pt(-8.9,38.95)} L${pt(-9.15,38.7)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text {...RIVER} x={geoToSvg(-7.3, 41.45)[0]} y={geoToSvg(-7.3, 41.45)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Douro</text>
-      <text {...RIVER} x={geoToSvg(-8.4, 39.3)[0]} y={geoToSvg(-8.4, 39.3)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Tejo</text>
+      {!quizMode && <text {...RIVER} x={geoToSvg(-7.3, 41.45)[0]} y={geoToSvg(-7.3, 41.45)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Douro</text>}
+      {!quizMode && <text {...RIVER} x={geoToSvg(-8.4, 39.3)[0]} y={geoToSvg(-8.4, 39.3)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Tejo</text>}
     {children}
     </svg>
   );

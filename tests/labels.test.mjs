@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { PLACES } from "../src/data/places.js";
 import { pathFor, projectionFor } from "../src/data/projections.js";
 import { zoomViewBox } from "../src/zoom.js";
@@ -25,4 +26,11 @@ test("on every zoomed map, no name overlaps another or runs off the edge", () =>
 test("a long name breaks at its brackets and keeps every word", () => {
   assert.equal(linesOf("Sonoma (Russian River Valley, Dry Creek Valley)").join(" "), "Sonoma (Russian River Valley, Dry Creek Valley)");
   assert.deepEqual(linesOf("Rioja Oriental (Rioja Baja)"), ["Rioja Oriental", "(Rioja Baja)"]);
+});
+
+test("in the quiz, no map prints a river or a name that gives the answer away", () => {
+  for (const m of ["Austria", "France", "Germany", "Hungary", "Italy", "Portugal", "Spain"]) {
+    const lines = readFileSync(new URL(`../src/${m}Map.jsx`, import.meta.url), "utf8").split("\n");
+    for (const line of lines.filter((l) => /<text \{\.\.\.RIVER\}|>Lisboa<|Madeira ·/.test(l))) assert.match(line, /quizMode/, `${m}: ${line.trim().slice(0, 80)}`);
+  }
 });

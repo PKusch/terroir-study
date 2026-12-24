@@ -162,7 +162,7 @@ export const AustriaMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
       <path d={`M${pt(13.45,48.57)} L${pt(14.3,48.3)} L${pt(15.33,48.23)} L${pt(15.6,48.41)} L${pt(16.37,48.21)} L${pt(17.1,48.15)}`} fill="none" stroke="#A8C4D4" strokeWidth="1.2" opacity="0.4" strokeDasharray="3,2" />
 
       {/* River labels */}
-      <text {...RIVER} x={geoToSvg(14.4, 48.1)[0]} y={geoToSvg(14.4, 48.1)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Donau</text>
+      {!quizMode && <text {...RIVER} x={geoToSvg(14.4, 48.1)[0]} y={geoToSvg(14.4, 48.1)[1]} fontSize="11" fontStyle="italic" fontFamily={serif}>Donau</text>}
     {children}
     </svg>
   );
