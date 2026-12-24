@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { NESTS } from "./data.js";
+import { inkOn } from "../readable.js";
 import { Figure, Choice, gold, ink } from "../Figure.jsx";
 
 // Places inside places: each country's system, as boxes inside boxes.
@@ -21,11 +22,14 @@ export const Nested = () => {
         {ex.levels.map((l, i) => {
           const inset = i * 26;
           const last = i === n - 1;
+          const shade = SHADES[Math.min(i + (5 - n), 4)];
+          // Dark letters on the two light boxes, light letters on the rest.
+          const dark = inkOn(shade) !== "#ffffff";
           return (
             <g key={l.name} fontFamily="'Source Sans 3', sans-serif">
-              <rect x={10 + inset * 2.2} y={10 + inset} width={620 - inset * 4.4} height={240 - inset * 2} rx="12" fill={SHADES[Math.min(i + (5 - n), 4)]} stroke={last ? gold : "#101418"} strokeWidth={last ? 2 : 1} />
-              <text x={22 + inset * 2.2} y={28 + inset} fontSize="13" fontWeight="700" fill={i >= n - 1 ? "#1a1a1a" : ink.head}>{l.name}</text>
-              <text x={618 - inset * 2.2} y={28 + inset} textAnchor="end" fontSize="11" fill={i >= n - 1 ? "#2a2418" : ink.soft}>{l.kind}</text>
+              <rect x={10 + inset * 2.2} y={10 + inset} width={620 - inset * 4.4} height={240 - inset * 2} rx="12" fill={shade} stroke={last ? gold : "#101418"} strokeWidth={last ? 2 : 1} />
+              <text x={22 + inset * 2.2} y={28 + inset} fontSize="20" fontWeight="700" fill={dark ? "#1a1a1a" : ink.head}>{l.name}</text>
+              <text x={618 - inset * 2.2} y={28 + inset} textAnchor="end" fontSize={l.kind.length > 18 ? 13 : 16} fill={dark ? "#1a1a1a" : ink.soft}>{l.kind}</text>
             </g>
           );
         })}
