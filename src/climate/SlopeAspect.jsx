@@ -62,10 +62,10 @@ export const SlopeAspect = () => {
           </marker>
         </defs>
         <ellipse cx="600" cy="236" rx="44" ry="9" fill={COLD} opacity="0.35" />
-        <g fontFamily="'Source Sans 3', sans-serif" fontSize="13" fontWeight="600">
+        <g fontFamily="'Source Sans 3', sans-serif" fontSize="20" fontWeight="600">
           <text x="150" y="250" fill={gold} textAnchor="middle">Facing the equator</text>
           <text x="460" y="250" fill={ink.soft} textAnchor="middle">Facing the pole</text>
-          <text x="636" y="222" fill={COLD} textAnchor="end" fontSize="12">Cold air pools</text>
+          <text x="636" y="212" fill={COLD} textAnchor="end" fontSize="15">Cold air pools</text>
         </g>
       </svg>
       <div style={{ fontSize: "11px", color: ink.faint, margin: "8px 0 0" }}>Sunlight per square metre on the slopes drawn, which are steeper than most vineyards:</div>
