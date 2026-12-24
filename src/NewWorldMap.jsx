@@ -1,3 +1,5 @@
+import { textWidth } from "./labels.js";
+import { MapLabel, CITY } from "./MapLabel.jsx";
 import { REGIONS } from "./data/regions.js";
 import { regionProps, mapProps } from "./a11y.js";
 import { NEW_WORLD_TILES } from "./data/newworld-map.js";
@@ -8,6 +10,9 @@ const serif = "'Cormorant Garamond', Georgia, serif";
 // Same props and the same look as the country maps. Each tile is its own small
 // map: a faint outline for orientation, a city, the Andes where they matter,
 // and the wine area as the clickable shape.
+// A city near the right edge of its tile has its name on the left.
+const cityLeft = (t) => t.city.at[0] + 5 + textWidth(t.city.name, 10) > t.x + t.width;
+
 export const NewWorldMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0 500 420", heat, children }) => (
   <svg viewBox={viewBox} style={{ width: "100%", height: "100%", maxHeight: "520px" }} {...mapProps({ country: "New World", quizMode })}>
     <defs>
@@ -47,8 +52,6 @@ export const NewWorldMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "
               <path key={i} d={d} fill="url(#newWorldFill)" stroke="#B8B0A0" strokeWidth="1" strokeLinejoin="round" opacity="0.5" filter="url(#shadowNewWorld)" />
             ))}
             {t.line && <path d={t.line} fill="none" stroke="#B8B0A0" strokeWidth="0.8" strokeDasharray="2,2" opacity="0.7" />}
-            <circle cx={t.city.at[0]} cy={t.city.at[1]} r="2.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.2" />
-            <text x={t.city.at[0] + 5} y={t.city.at[1] + 3} fontSize="6.5" fill="#9c815f" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">{t.city.name}</text>
             <path
               d={t.wine}
               fill={isActive ? tone : tone + dim}
@@ -72,18 +75,10 @@ export const NewWorldMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "
               }}
             />
           </g>
+          <circle className="map-note" cx={t.city.at[0]} cy={t.city.at[1]} r="2.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.2" />
+          <text {...CITY} x={t.city.at[0] + (cityLeft(t) ? -5 : 5)} y={t.city.at[1] + 3} textAnchor={cityLeft(t) ? "end" : "start"} fontSize="10" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">{t.city.name}</text>
           {!quizMode && (
-            <text
-              x={t.label[0]}
-              y={t.label[1]}
-              fill={isActive ? region.color : "#9c815f"}
-              fontSize="10"
-              fontFamily={serif}
-              fontWeight={isActive ? "700" : "500"}
-              style={{ pointerEvents: "none" }}
-            >
-              {region.name}
-            </text>
+            <MapLabel at={t.label} active={isActive} middle={false}>{region.name}</MapLabel>
           )}
         </g>
       );
