@@ -26,7 +26,7 @@ export const SpiritTiming = () => {
           <linearGradient id="stSweet" x1="0" x2="1"><stop offset="0" stopColor={gold} /><stop offset="1" stopColor="#7E2F4E" /></linearGradient>
         </defs>
         <rect x={L} y="14" width={W - L - R} height="12" rx="6" fill="url(#stSweet)" />
-        <g fontFamily="'Source Sans 3', sans-serif" fontSize="11" fill={ink.soft}>
+        <g fontFamily="'Source Sans 3', sans-serif" fontSize="16" fill={ink.soft}>
           <text x={L} y="42">start: all sugar</text>
           <text x={W - R} y="42" textAnchor="end">end: dry, all sugar fermented</text>
         </g>
@@ -37,7 +37,7 @@ export const SpiritTiming = () => {
             <g key={v.id} role="button" tabIndex={0} aria-pressed={sel} aria-label={`${v.name}: ${v.say}`} style={{ cursor: "pointer" }}
               onClick={() => setOn(v.id)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setOn(v.id); } }}>
               <rect x="0" y={y - 14} width={W} height="30" fill={sel ? "#C4A96215" : "transparent"} />
-              <text x="12" y={y + 5} fontSize="13" fill={sel ? gold : ink.head} fontFamily="'Source Sans 3', sans-serif">{v.name}</text>
+              <text x="12" y={y + 5} fontSize="17" fill={sel ? gold : ink.head} fontFamily="'Source Sans 3', sans-serif">{v.name}</text>
               <line x1={L} x2={W - R} y1={y} y2={y} stroke="#2a2520" strokeWidth="2" />
               {v.at[0] === v.at[1]
                 ? <circle cx={x(v.at[0])} cy={y} r="8" fill={sel ? gold : "#9c815f"} />
