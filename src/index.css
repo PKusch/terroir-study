@@ -219,3 +219,6 @@ g[role="button"]:focus-visible {
     box-sizing: border-box;
   }
 }
+
+/* City, river and neighbour names belong to the whole-country map. */
+.zoomed-map .map-note { display: none; }
