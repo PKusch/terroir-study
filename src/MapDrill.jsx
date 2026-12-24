@@ -338,7 +338,7 @@ export const MapDrill = ({ onStudyRegion }) => {
         {drill === "place" ? "Zoomed map" : countryOf(regionKey)}
       </div>
 
-      <div ref={mapBox} onClick={drill === "place" ? onPlaceClick : undefined} style={{
+      <div ref={mapBox} className={viewBox ? "zoomed-map" : undefined} onClick={drill === "place" ? onPlaceClick : undefined} style={{
         maxWidth: "400px", margin: "0 auto 12px", cursor: drill === "place" && !answer ? "crosshair" : "default"
       }}>
         <CountryMap activeRegion={activeRegion} onRegionClick={onRegionClick} quizMode viewBox={viewBox}>
