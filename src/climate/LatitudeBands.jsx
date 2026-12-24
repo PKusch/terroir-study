@@ -22,7 +22,7 @@ export const LatitudeBands = () => (
       {[50, 30, 0, -30, -50].map((lat) => (
         <g key={lat}>
           <line x1="0" x2="1000" y1={y(lat)} y2={y(lat)} stroke={lat === 0 ? ink.faint : gold} strokeWidth="0.8" strokeDasharray={lat === 0 ? "4 4" : "none"} opacity="0.8" />
-          <text x="6" y={y(lat) - 3} fontSize="11" fill={lat === 0 ? ink.soft : gold} fontFamily="'Source Sans 3', sans-serif">
+          <text x="6" y={y(lat) - 3} fontSize="25" fill={lat === 0 ? ink.soft : gold} fontFamily="'Source Sans 3', sans-serif">
             {lat === 0 ? "Equator" : `${Math.abs(lat)}° ${lat > 0 ? "N" : "S"}`}
           </text>
         </g>
