@@ -1,3 +1,4 @@
+import { MapLabel, CITY, NEIGHBOUR } from "./MapLabel.jsx";
 import { GREECE_REGIONS as REGIONS } from "./data/greece.js";
 import { regionProps, mapProps } from "./a11y.js";
 import { geoToSvgGreece as geoToSvg, ptGreece as pt } from "./geo.js";
@@ -100,8 +101,8 @@ export const GreeceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
   const neighbours = [
     { name: "Shqipëria", label: [19.7, 40.6], points: [[20.0, 39.7], [20.5, 40.0], [20.8, 40.3], [21.05, 40.75], [21.05, 41.9], [19.45, 41.9], [19.45, 41.3], [19.45, 40.45], [19.9, 39.85]] },
     { name: "Северна Македонија", label: [21.9, 41.5], points: [[21.05, 40.75], [21.1, 40.85], [21.7, 40.93], [22.3, 41.15], [22.9, 41.34], [22.95, 41.9], [21.05, 41.9]] },
-    { name: "България", label: [24.4, 41.75], points: [[22.9, 41.34], [23.0, 41.4], [23.4, 41.4], [24.0, 41.5], [24.6, 41.4], [25.25, 41.25], [25.9, 41.35], [26.0, 41.6], [26.33, 41.71], [26.4, 41.9], [22.95, 41.9]] },
-    { name: "Türkiye", label: [27.3, 40.6], points: [[26.33, 41.71], [26.6, 41.35], [26.4, 40.95], [26.2, 40.8], [29.3, 40.8], [29.3, 41.9], [26.4, 41.9]] },
+    { name: "България", label: [24.4, 41.62], points: [[22.9, 41.34], [23.0, 41.4], [23.4, 41.4], [24.0, 41.5], [24.6, 41.4], [25.25, 41.25], [25.9, 41.35], [26.0, 41.6], [26.33, 41.71], [26.4, 41.9], [22.95, 41.9]] },
+    { name: "Türkiye", label: [27.3, 41.2], points: [[26.33, 41.71], [26.6, 41.35], [26.4, 40.95], [26.2, 40.8], [29.3, 40.8], [29.3, 41.9], [26.4, 41.9]] },
   ];
 
   // Athína coordinates
@@ -132,7 +133,7 @@ export const GreeceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
         return (
           <g key={name}>
             <path d={toPath(points)} fill="url(#greeceFill)" stroke="#B8B0A0" strokeWidth="1" strokeLinejoin="round" opacity="0.35" />
-            <text x={lx} y={ly} fontSize="7" fill="#B8B0A0" fontStyle="italic" fontFamily={serif}>{name}</text>
+            <text {...NEIGHBOUR} x={lx} y={ly} fontSize="11" fontStyle="italic" fontFamily={serif}>{name}</text>
           </g>
         );
       })}
@@ -148,8 +149,8 @@ export const GreeceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
       />
 
       {/* Capital marker */}
-      <circle cx={capital[0]} cy={capital[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
-      <text x={capital[0] + 7} y={capital[1] + 2} fontSize="8" fill="#9c815f" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Athína</text>
+      <circle className="map-note" cx={capital[0]} cy={capital[1]} r="3.5" fill="#1a1a1a" stroke="#C4A962" strokeWidth="1.5" />
+      <text {...CITY} x={capital[0] + 7} y={capital[1] + 2} fontSize="11" fontFamily="'Source Sans 3', sans-serif" fontWeight="500">Athína</text>
 
       {/* Region shapes */}
       {Object.entries(regionPaths).map(([key, { d, label }]) => {
@@ -189,26 +190,15 @@ export const GreeceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
               }}
             />
             {!quizMode && (
-              <text
-                x={label[0]}
-                y={label[1]}
-                textAnchor="middle"
-                fill={isActive ? "#fff" : "#4A4A4A"}
-                fontSize="8"
-                fontFamily={serif}
-                fontWeight={isActive ? "700" : "400"}
-                style={{ pointerEvents: "none", textShadow: isActive ? "0 1px 2px rgba(0,0,0,0.5)" : "none" }}
-              >
-                {region.name}
-              </text>
+              <MapLabel at={label} active={isActive}>{region.name}</MapLabel>
             )}
           </g>
         );
       })}
 
       {/* Rivers and seas */}
-      <text x={geoToSvg(19.0, 37.8)[0]} y={geoToSvg(19.0, 37.8)[1]} fontSize="8" fill="#7BA3B8" fontStyle="italic" fontFamily={serif}>Ionian Sea</text>
-      <text x={geoToSvg(24.8, 39.4)[0]} y={geoToSvg(24.8, 39.4)[1]} fontSize="8" fill="#7BA3B8" fontStyle="italic" fontFamily={serif}>Aegean Sea</text>
+      <text className="map-note" x={geoToSvg(19.0, 37.8)[0]} y={geoToSvg(19.0, 37.8)[1]} fontSize="11" fill="#7BA3B8" fontStyle="italic" fontFamily={serif}>Ionian Sea</text>
+      <text className="map-note" x={geoToSvg(24.8, 39.4)[0]} y={geoToSvg(24.8, 39.4)[1]} fontSize="11" fill="#7BA3B8" fontStyle="italic" fontFamily={serif}>Aegean Sea</text>
     {children}
     </svg>
   );
