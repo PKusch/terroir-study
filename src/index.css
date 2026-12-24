@@ -26,6 +26,23 @@ button {
   color: #E8E4D9;
 }
 
+/* ── Map size: phone-sized by default, bigger on a computer. The width follows
+   the window's height, so the whole map always fits on screen. Explore gets the
+   largest. The quiz keeps the small one, so the question under it stays in view. ── */
+.map-frame {
+  width: 100%;
+  max-width: 400px;
+}
+
+@media screen and (min-width: 700px) {
+  .map-frame-medium {
+    max-width: clamp(400px, 65vh, 620px);
+  }
+  .map-frame-large {
+    max-width: clamp(400px, 85vh, 760px);
+  }
+}
+
 /* ── Narrow screens: five mode tabs must fit, so drop the icons and tighten ── */
 .mode-tab {
   min-width: 0;

@@ -77,7 +77,7 @@ export const SpainMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0
   const madrid = geoToSvg(-3.7, 40.4);
 
   return (
-    <svg viewBox={viewBox} style={{ width: "100%", height: "100%", maxHeight: "520px" }} {...mapProps({ country: "Spain", quizMode })}>
+    <svg viewBox={viewBox} style={{ width: "100%", height: "auto", display: "block" }} {...mapProps({ country: "Spain", quizMode })}>
       <defs>
         <filter id="glowSpain">
           <feGaussianBlur stdDeviation="3" result="blur" />

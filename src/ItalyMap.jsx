@@ -80,7 +80,7 @@ export const ItalyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0
   const rome = geoToSvg(12.5, 41.9);
 
   return (
-    <svg viewBox={viewBox} style={{ width: "100%", height: "100%", maxHeight: "520px" }} {...mapProps({ country: "Italy", quizMode })}>
+    <svg viewBox={viewBox} style={{ width: "100%", height: "auto", display: "block" }} {...mapProps({ country: "Italy", quizMode })}>
       <defs>
         <filter id="glowItaly">
           <feGaussianBlur stdDeviation="3" result="blur" />

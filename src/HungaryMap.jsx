@@ -64,7 +64,7 @@ export const HungaryMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
   const capital = geoToSvg(19.04, 47.5);
 
   return (
-    <svg viewBox={viewBox} style={{ width: "100%", height: "100%", maxHeight: "520px" }} {...mapProps({ country: "Hungary", quizMode })}>
+    <svg viewBox={viewBox} style={{ width: "100%", height: "auto", display: "block" }} {...mapProps({ country: "Hungary", quizMode })}>
       <defs>
         <filter id="glowHungary">
           <feGaussianBlur stdDeviation="3" result="blur" />

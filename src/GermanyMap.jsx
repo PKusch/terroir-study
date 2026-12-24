@@ -84,7 +84,7 @@ export const GermanyMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0
   const berlin = geoToSvg(13.4, 52.52);
 
   return (
-    <svg viewBox={viewBox} style={{ width: "100%", height: "100%", maxHeight: "520px" }} {...mapProps({ country: "Germany", quizMode })}>
+    <svg viewBox={viewBox} style={{ width: "100%", height: "auto", display: "block" }} {...mapProps({ country: "Germany", quizMode })}>
       <defs>
         <filter id="glowGermany">
           <feGaussianBlur stdDeviation="3" result="blur" />

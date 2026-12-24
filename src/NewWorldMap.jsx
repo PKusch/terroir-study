@@ -14,7 +14,7 @@ const serif = "'Cormorant Garamond', Georgia, serif";
 const cityLeft = (t) => t.city.at[0] + 5 + textWidth(t.city.name, 10) > t.x + t.width;
 
 export const NewWorldMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 0 500 420", heat, children }) => (
-  <svg viewBox={viewBox} style={{ width: "100%", height: "100%", maxHeight: "520px" }} {...mapProps({ country: "New World", quizMode })}>
+  <svg viewBox={viewBox} style={{ width: "100%", height: "auto", display: "block" }} {...mapProps({ country: "New World", quizMode })}>
     <defs>
       <filter id="glowNewWorld">
         <feGaussianBlur stdDeviation="3" result="blur" />

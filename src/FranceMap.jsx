@@ -93,7 +93,7 @@ export const FranceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
   const paris = geoToSvg(2.35, 48.86);
 
   return (
-    <svg viewBox={viewBox} style={{ width: "100%", height: "100%", maxHeight: "520px" }} {...mapProps({ country: "France", quizMode })}>
+    <svg viewBox={viewBox} style={{ width: "100%", height: "auto", display: "block" }} {...mapProps({ country: "France", quizMode })}>
       <defs>
         <filter id="glow">
           <feGaussianBlur stdDeviation="3" result="blur" />

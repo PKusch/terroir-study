@@ -52,7 +52,7 @@ export const PortugalMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "
   const capital = geoToSvg(-9.14, 38.72);
 
   return (
-    <svg viewBox={viewBox} style={{ width: "100%", height: "100%", maxHeight: "520px" }} {...mapProps({ country: "Portugal", quizMode })}>
+    <svg viewBox={viewBox} style={{ width: "100%", height: "auto", display: "block" }} {...mapProps({ country: "Portugal", quizMode })}>
       <defs>
         <filter id="glowPortugal">
           <feGaussianBlur stdDeviation="3" result="blur" />

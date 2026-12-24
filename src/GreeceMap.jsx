@@ -109,7 +109,7 @@ export const GreeceMap = ({ activeRegion, onRegionClick, quizMode, viewBox = "0 
   const capital = geoToSvg(23.73, 37.98);
 
   return (
-    <svg viewBox={viewBox} style={{ width: "100%", height: "100%", maxHeight: "520px" }} {...mapProps({ country: "Greece", quizMode })}>
+    <svg viewBox={viewBox} style={{ width: "100%", height: "auto", display: "block" }} {...mapProps({ country: "Greece", quizMode })}>
       <defs>
         <filter id="glowGreece">
           <feGaussianBlur stdDeviation="3" result="blur" />

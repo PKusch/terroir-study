@@ -11,6 +11,7 @@ is summed up in the README's roadmap.
 - **Bigger lettering** in twelve diagrams: the wine bands, altitude, currents, slope and aspect, maritime or continental, malolactic conversion, parts of the vine, ripening, spring frost, places inside places, when the spirit goes in, and price.
 - **Clearer labels:** "Continental, high and dry" is no longer cut off, and labels on light boxes use dark letters.
 - **Country maps:** names of regions, cities and rivers are bigger and have a pale outline, so they read on land and sea. Names that sat on top of each other are moved apart, and neighbouring countries are no longer cut off.
+- **Bigger maps on a computer:** country and zoomed maps now grow with the window, largest on Explore, so names are easier to read. Phones and the quiz are unchanged.
 - **Zoomed maps:** place names no longer overlap or run off the edge. Where places are packed together, a thin line joins each name to its dot.
 - **Map quiz and drill:** the map no longer prints the answer. River names such as Mosel and Loire, and the names Lisboa and Madeira, are hidden while you are being asked.
 

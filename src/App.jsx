@@ -289,7 +289,7 @@ export default function WsetStudyApp() {
           display: noMap ? "none" : "flex",
           justifyContent: "center"
         }}>
-          <div style={{ width: "100%", maxWidth: "400px" }}>
+          <div className={`map-frame${mode === "explore" ? " map-frame-large" : mode === "quiz" ? "" : " map-frame-medium"}`}>
             <SafetyNet key={`${mode}-${mapCountry}-${showDetail}`}>
             {showDetail ? (
               <Suspense fallback={null}><DetailMap regionKey={activeRegion} /></Suspense>
