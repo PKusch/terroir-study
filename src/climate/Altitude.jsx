@@ -39,18 +39,18 @@ export const Altitude = () => {
         <rect x="0" y="40" width="640" height="190" fill="url(#altAir)" />
         <polygon points={`0,230 60,230 ${xOf(TOP)},${yOf(TOP)} 560,120 640,150 640,250 0,250`} fill="#3b3326" />
         {[0, 500, 1000, 1500, 2000].map((h) => (
-          <g key={h} fontFamily="'Source Sans 3', sans-serif" fontSize="11">
+          <g key={h} fontFamily="'Source Sans 3', sans-serif" fontSize="18">
             <line x1="0" x2="640" y1={yOf(h)} y2={yOf(h)} stroke={ink.faint} strokeDasharray="2 5" opacity="0.6" />
             <text x="6" y={yOf(h) - 3} fill={ink.soft}>{h.toLocaleString("en-GB")} m · {tempAt(SEA, h)} °C</text>
           </g>
         ))}
         <line x1={xOf(600)} y1={yOf(600)} x2={xOf(1520)} y2={yOf(1520)} stroke="#9B7EDE" strokeWidth="6" strokeLinecap="round" opacity="0.8" />
-        <text x={xOf(1520) + 10} y={yOf(1520) + 14} fill="#9B7EDE" fontSize="11" fontFamily="'Source Sans 3', sans-serif">Mendoza's vineyards</text>
+        <text x={xOf(1520) + 10} y={yOf(1520) + 14} fill="#9B7EDE" fontSize="18" fontFamily="'Source Sans 3', sans-serif">Mendoza's vineyards</text>
         <g transform={`translate(${xOf(m)},${yOf(m)})`}>
           <line x1="5" y1="0" x2="5" y2="-22" stroke="#9c815f" strokeWidth="2" />
           {[[-2, -14], [6, -14], [14, -14], [2, -7], [10, -7], [6, 0]].map(([cx, cy], i) => <circle key={i} cx={cx - 1} cy={cy - 2} r="4.5" fill="#7E3F6B" stroke="#1a1a1a" />)}
           <rect x="-26" y="-56" width="62" height="24" rx="4" fill={colour} />
-          <text x="5" y="-39" textAnchor="middle" fontFamily="'Source Sans 3', sans-serif" fontWeight="700" fontSize="14" fill="#1a1a1a">{t} °C</text>
+          <text x="5" y="-39" textAnchor="middle" fontFamily="'Source Sans 3', sans-serif" fontWeight="700" fontSize="18" fill="#1a1a1a">{t} °C</text>
         </g>
       </svg>
       <p style={{ fontSize: "11px", color: ink.faint, margin: "6px 0 0" }}>
