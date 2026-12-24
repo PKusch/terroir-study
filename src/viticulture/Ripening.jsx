@@ -35,7 +35,7 @@ export const Ripening = () => {
           </g>
         ))}
         <line x1={x(t)} x2={x(t)} y1={T} y2={H - B} stroke={ink.faint} strokeDasharray="3 4" />
-        <g fontFamily="'Source Sans 3', sans-serif" fontSize="12" fill={ink.soft}>
+        <g fontFamily="'Source Sans 3', sans-serif" fontSize="19" fill={ink.soft}>
           <text x={L} y={H - 16}>Véraison</text>
           <text x={W - R} y={H - 16} textAnchor="end">Harvest</text>
         </g>

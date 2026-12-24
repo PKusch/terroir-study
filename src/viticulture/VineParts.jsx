@@ -64,7 +64,7 @@ export const VineParts = () => {
               </g>
             ))}
           </g>
-          <text x="96" y="322" fontSize="11" fill={ink.soft} fontFamily="'Source Sans 3', sans-serif">soil</text>
+          <text x="96" y="322" fontSize="16" fill={ink.soft} fontFamily="'Source Sans 3', sans-serif">soil</text>
         </svg>
         <div aria-live="polite">
           <div role="group" aria-label="Parts" style={{ display: "flex", flexWrap: "wrap", gap: "5px", marginBottom: "10px" }}>
