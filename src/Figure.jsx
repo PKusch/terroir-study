@@ -1,6 +1,7 @@
 import { regionsFor } from "./data/regionDiagrams.js";
 import { REGIONS } from "./data/regions.js";
 import { figureId } from "./figureId.js";
+import { Enlarge } from "./Enlarge.jsx";
 
 // A card for one diagram (climate, winemaking): a title, the idea in a sentence, the
 // picture, and what to remember for the exam.
@@ -16,7 +17,7 @@ export const Figure = ({ title, idea, remember, source, children }) => (
   <figure id={figureId(title)} style={{ scrollMarginTop: "80px", minWidth: 0, margin: 0, background: "#1f1c18", border: "1px solid #2a2520", borderRadius: "8px", padding: "14px 16px" }}>
     <h3 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "22px", color: ink.head, margin: "0 0 4px", fontWeight: 600 }}>{title}</h3>
     <p style={{ color: ink.soft, fontSize: "13px", lineHeight: 1.55, margin: "0 0 10px" }}>{idea}</p>
-    {children}
+    <Enlarge title={title}>{children}</Enlarge>
     {remember && (
       <figcaption style={{ marginTop: "10px", fontSize: "13px", color: ink.text, lineHeight: 1.55, borderLeft: `2px solid ${gold}`, paddingLeft: "10px" }}>
         <span style={{ fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: gold, display: "block" }}>Remember</span>
